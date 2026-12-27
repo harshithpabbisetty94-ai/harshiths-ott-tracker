@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T03:37:39.682438+05:30",
+  "lastUpdated": "2026-12-28T03:41:03.855573+05:30",
   "releases": [
     {
       "id": "animal-oddballs",
@@ -22,7 +22,8 @@
       ],
       "genre": [
         "Documentary"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "fixer-upper-chip-bought-a-mansion",
@@ -50,7 +51,8 @@
       ],
       "genre": [
         "Reality"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "the-trust",
@@ -78,7 +80,8 @@
       ],
       "genre": [
         "Documentary"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "aakasamlo-oka-tara",
@@ -136,7 +139,8 @@
       "genre": [
         "Drama",
         "Romance"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "vrushakarma",
@@ -195,7 +199,8 @@
         "Mystery",
         "Thriller",
         "Adventure"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "haiwaan",
@@ -253,7 +258,8 @@
       "genre": [
         "Crime",
         "Thriller"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "harry-potter-philosophers-stone",
@@ -312,7 +318,8 @@
       "genre": [
         "Adventure",
         "Fantasy"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "mission-cross-2",
@@ -371,7 +378,8 @@
       "genre": [
         "Action",
         "Comedy"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "harry-potter",
@@ -431,7 +439,8 @@
       "genre": [
         "Sci-Fi & Fantasy",
         "Action & Adventure"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "nfl-netflix-gameday-christmas-bills-vs-broncos",
@@ -456,7 +465,8 @@
           "character": "Himself",
           "photo": ""
         }
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "nfl-netflix-gameday-christmas-packers-vs-bears",
@@ -470,7 +480,8 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/37o6nhrTarmeATmYyBYy3ds4uhh.jpg",
       "synopsis": "Packers vs. Bears",
       "runtime": "323 min",
-      "cast": []
+      "cast": [],
+      "isToday": false
     },
     {
       "id": "adhure-hum-adhure-tum",
@@ -524,7 +535,8 @@
       "genre": [
         "Comedy",
         "Romance"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "gabriel-iglesias-lone-star-fluffy",
@@ -548,7 +560,8 @@
       "tagline": "This Christmas, Santa isn’t the only fluffy one in town",
       "genre": [
         "Comedy"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "untold-one-giant-upset",
@@ -606,7 +619,8 @@
       ],
       "genre": [
         "Documentary"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "chiranjeevi-s-megaverse",
@@ -629,7 +643,8 @@
       ],
       "genre": [
         "Talk"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "love-scam-aur-dhokha-the-sukesh-chandrashekhar-story",
@@ -653,7 +668,8 @@
       "genre": [
         "Documentary",
         "Crime"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "frisco-king",
@@ -699,7 +715,8 @@
         "Crime",
         "Drama",
         "Comedy"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "gary-gulman-grandiloquent",
@@ -722,7 +739,8 @@
       ],
       "genre": [
         "Comedy"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "raising-the-cannons",
@@ -765,7 +783,8 @@
       ],
       "genre": [
         "Reality"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "living-the-dream",
@@ -824,7 +843,8 @@
       "genre": [
         "Animation",
         "Comedy"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "chor-nikal-ke-bhaga-2",
@@ -883,7 +903,8 @@
       "genre": [
         "Action",
         "Drama"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "unaccustomed-earth",
@@ -942,7 +963,8 @@
       "tagline": "What we inherit. What we choose. What we must let go.",
       "genre": [
         "Drama"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "give-me-some-sugah",
@@ -1001,7 +1023,8 @@
       "tagline": "Based on the inspiring true story.",
       "genre": [
         "Drama"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "a-deadly-affair-the-pamela-smart-story",
@@ -1059,7 +1082,8 @@
       ],
       "genre": [
         "Documentary"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "madam-police",
@@ -1109,7 +1133,8 @@
         "Crime",
         "Drama",
         "Comedy"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "rayavalasa",
@@ -1167,7 +1192,8 @@
       ],
       "genre": [
         "Drama"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "itihasa-ramayana-beyond-borders-with-shashi-tharoor",
@@ -1190,7 +1216,8 @@
       ],
       "genre": [
         "Documentary"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "srimathi",
@@ -1249,7 +1276,8 @@
       "genre": [
         "Family",
         "Drama"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "o-saathi-re",
@@ -1307,7 +1335,8 @@
       ],
       "genre": [
         "Drama"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "melbourne-mates",
@@ -1361,7 +1390,8 @@
       "tagline": "An Abroad Love And Chaos",
       "genre": [
         "Drama"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "shubh-shagun-shehnaaiyan",
@@ -1405,7 +1435,8 @@
       "genre": [
         "Drama",
         "Family"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "bhogi",
@@ -1464,7 +1495,8 @@
       "genre": [
         "Action",
         "Drama"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "cosmic-samson",
@@ -1526,7 +1558,8 @@
         "Fantasy",
         "Comedy",
         "Action"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "chitukurinji",
@@ -1570,7 +1603,8 @@
       "genre": [
         "Romance",
         "Fantasy"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "delivery-boy",
@@ -1629,7 +1663,8 @@
       "genre": [
         "Action",
         "Drama"
-      ]
+      ],
+      "isToday": false
     },
     {
       "id": "signal-at-11-30",
@@ -1678,7 +1713,9 @@
       "genre": [
         "Mystery",
         "Thriller"
-      ]
+      ],
+      "isToday": false
     }
-  ]
+  ],
+  "todayDate": "2026-12-28"
 }
