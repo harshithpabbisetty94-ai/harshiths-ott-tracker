@@ -8,7 +8,7 @@ from pathlib import Path
 
 DATA_FILE = Path("releases.json")
 TMDB_KEY = os.environ.get("TMDB_API_KEY", "").strip()
-IMG_BASE = "https://image.tmdb.org/t/p"  # w500 poster, w780 backdrop, w185 cast photo
+IMG_BASE = "https://image.tmdb.org/t/p"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 
 LANG_MAP = {
@@ -30,14 +30,14 @@ def tmdb_get(path, params=None):
         query.update(params)
     url = f"https://api.themoviedb.org/3{path}?{urllib.parse.urlencode(query)}"
     req = urllib.request.Request(
-        url, headers={"User-Agent": "HarshithsOTTTracker/1.0"}
+        url, headers={"User-Agent": "HarshithsOTTTracker/2.0"}
     )
     with urllib.request.urlopen(req, timeout=15) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 
 def get_watch_provider(media_type, tmdb_id):
-    """Return confirmed Indian subscription OTT platform, or None if not streaming."""
+    """Fetch the live Indian flatrate OTT platform from TMDB."""
     try:
         providers = tmdb_get(f"/{media_type}/{tmdb_id}/watch/providers")
         in_data = providers.get("results", {}).get("IN", {})
@@ -49,157 +49,138 @@ def get_watch_provider(media_type, tmdb_id):
     return None
 
 
+def resolve_best_match(title, expected_year):
+    """Search BOTH movie and TV on TMDB and pick the closest match by year."""
+    candidates = []
+    for media_type in ("movie", "tv"):
+        try:
+            results = tmdb_get(
+                f"/search/{media_type}",
+                {"query": title, "include_adult": "false"},
+            ).get("results", [])
+            for r in results[:5]:
+                date_str = r.get("release_date") or r.get("first_air_date") or ""
+                r_year = int(date_str[:4]) if date_str[:4].isdigit() else 0
+                year_diff = abs(r_year - expected_year) if (r_year and expected_year) else 99
+                # Prefer exact/close year match, then popularity
+                score = (year_diff * 1000) - r.get("popularity", 0)
+                candidates.append((score, media_type, r["id"], r_year))
+        except Exception:
+            continue
+
+    if not candidates:
+        return None, None
+    candidates.sort(key=lambda x: x[0])
+    _, best_type, best_id, _ = candidates[0]
+    return best_type, best_id
+
+
 def discover_window(existing_ids, existing_titles, start_date, end_date, label):
     """Discover already-released titles actively streaming on OTT in India."""
     if not TMDB_KEY:
         return []
 
     discovered = []
-
     for lang_code, lang_name in LANG_MAP.items():
-        # Movies
-        try:
-            movies = tmdb_get(
-                "/discover/movie",
-                {
-                    "with_original_language": lang_code,
-                    "watch_region": "IN",
-                    "with_watch_monetization_types": "flatrate",
-                    "primary_release_date.gte": start_date,
-                    "primary_release_date.lte": end_date,
-                    "sort_by": "primary_release_date.desc",
-                    "include_adult": "false",
-                    "page": 1,
-                },
-            ).get("results", [])
-
-            for m in movies[:8]:
-                title = (m.get("title") or "").strip()
-                if not title or title.lower() in existing_titles:
-                    continue
-                item_id = slugify(title)
-                if item_id in existing_ids:
-                    continue
-
-                platform = get_watch_provider("movie", m["id"])
-                if not platform:
-                    continue
-
-                rel_date = m.get("release_date") or end_date
-                discovered.append(
+        for media_type, type_label, date_key, title_key, limit in (
+            ("movie", "Movie", "primary_release_date", "title", 8),
+            ("tv", "Web Series", "first_air_date", "name", 5),
+        ):
+            try:
+                results = tmdb_get(
+                    f"/discover/{media_type}",
                     {
-                        "id": item_id,
-                        "tmdbId": m["id"],
-                        "title": title,
-                        "type": "Movie",
-                        "originalLanguage": lang_name,
-                        "platform": platform,
-                        "releaseDate": rel_date,
-                        "isToday": rel_date == end_date if label == "daily" else False,
-                        "poster": "",
-                        "backdrop": "",
-                        "synopsis": "",
-                        "runtime": "",
-                        "cast": [],
-                    }
-                )
-                existing_ids.add(item_id)
-                existing_titles.add(title.lower())
-        except Exception as exc:
-            print(f"[{label}] Discover OTT movies failed for {lang_name}: {exc}")
+                        "with_original_language": lang_code,
+                        "watch_region": "IN",
+                        "with_watch_monetization_types": "flatrate",
+                        f"{date_key}.gte": start_date,
+                        f"{date_key}.lte": end_date,
+                        "sort_by": f"{date_key}.desc",
+                        "include_adult": "false",
+                        "page": 1,
+                    },
+                ).get("results", [])
 
-        # Web Series / TV
-        try:
-            shows = tmdb_get(
-                "/discover/tv",
-                {
-                    "with_original_language": lang_code,
-                    "watch_region": "IN",
-                    "with_watch_monetization_types": "flatrate",
-                    "first_air_date.gte": start_date,
-                    "first_air_date.lte": end_date,
-                    "sort_by": "first_air_date.desc",
-                    "include_adult": "false",
-                    "page": 1,
-                },
-            ).get("results", [])
+                for r in results[:limit]:
+                    title = (r.get(title_key) or "").strip()
+                    if not title or title.lower() in existing_titles:
+                        continue
+                    item_id = slugify(title)
+                    if item_id in existing_ids:
+                        continue
 
-            for s in shows[:5]:
-                title = (s.get("name") or "").strip()
-                if not title or title.lower() in existing_titles:
-                    continue
-                item_id = slugify(title)
-                if item_id in existing_ids:
-                    continue
+                    platform = get_watch_provider(media_type, r["id"])
+                    if not platform:
+                        continue
 
-                platform = get_watch_provider("tv", s["id"])
-                if not platform:
-                    continue
-
-                rel_date = s.get("first_air_date") or end_date
-                discovered.append(
-                    {
-                        "id": item_id,
-                        "tmdbId": s["id"],
-                        "title": title,
-                        "type": "Web Series",
-                        "originalLanguage": lang_name,
-                        "platform": platform,
-                        "releaseDate": rel_date,
-                        "isToday": rel_date == end_date if label == "daily" else False,
-                        "poster": "",
-                        "backdrop": "",
-                        "synopsis": "",
-                        "runtime": "",
-                        "cast": [],
-                    }
-                )
-                existing_ids.add(item_id)
-                existing_titles.add(title.lower())
-        except Exception as exc:
-            print(f"[{label}] Discover OTT TV failed for {lang_name}: {exc}")
+                    rel_date = r.get("release_date") or r.get("first_air_date") or end_date
+                    discovered.append(
+                        {
+                            "id": item_id,
+                            "tmdbId": r["id"],
+                            "mediaType": media_type,
+                            "title": title,
+                            "type": type_label,
+                            "originalLanguage": lang_name,
+                            "platform": platform,
+                            "releaseDate": rel_date,
+                            "isToday": rel_date == end_date if label == "daily" else False,
+                            "poster": "",
+                            "backdrop": "",
+                            "synopsis": "",
+                            "runtime": "",
+                            "cast": [],
+                        }
+                    )
+                    existing_ids.add(item_id)
+                    existing_titles.add(title.lower())
+            except Exception as exc:
+                print(f"[{label}] Discover {media_type} failed for {lang_name}: {exc}")
 
     print(f"[{label}] Discovered {len(discovered)} verified streaming OTT releases.")
     return discovered
 
 
-def enrich_with_tmdb(item):
+def enrich_and_verify(item):
+    """Verify TMDB match (by year across movie+TV), refresh platform, and enrich metadata."""
     if not TMDB_KEY:
         return item
 
-    media_type = (
-        "tv"
-        if item.get("type", "").lower() in ("series", "web series", "tv")
-        else "movie"
-    )
     title = item.get("title", "")
-    year = item.get("releaseDate", "")[:4]
+    rel_date = item.get("releaseDate", "")
+    expected_year = int(rel_date[:4]) if rel_date[:4].isdigit() else 0
+
+    media_type = item.get("mediaType")
+    tmdb_id = item.get("tmdbId")
+
+    # Resolve or re-verify if missing ID/type
+    if not tmdb_id or not media_type:
+        media_type, tmdb_id = resolve_best_match(title, expected_year)
+        if not tmdb_id:
+            print(f"No TMDB match found for '{title}'")
+            return item
+        item["tmdbId"] = tmdb_id
+        item["mediaType"] = media_type
+        item["type"] = "Web Series" if media_type == "tv" else "Movie"
 
     try:
-        tmdb_id = item.get("tmdbId")
-        if not tmdb_id:
-            search_params = {"query": title, "include_adult": "false"}
-            if year.isdigit():
-                search_params[
-                    "first_air_date_year" if media_type == "tv" else "year"
-                ] = year
-            results = tmdb_get(f"/search/{media_type}", search_params).get(
-                "results", []
-            )
-            if not results and year.isdigit():
-                results = tmdb_get(
-                    f"/search/{media_type}",
-                    {"query": title, "include_adult": "false"},
-                ).get("results", [])
-            if not results:
-                print(f"No TMDB match found for '{title}'")
-                return item
-            tmdb_id = results[0]["id"]
-            item["tmdbId"] = tmdb_id
-
         details = tmdb_get(
             f"/{media_type}/{tmdb_id}", {"append_to_response": "credits"}
         )
+
+        # Self-heal: if stored match year is way off (>2 yrs), re-resolve across movie+tv
+        actual_date = details.get("release_date") or details.get("first_air_date") or ""
+        actual_year = int(actual_date[:4]) if actual_date[:4].isdigit() else 0
+        if expected_year and actual_year and abs(actual_year - expected_year) > 2:
+            new_type, new_id = resolve_best_match(title, expected_year)
+            if new_id and (new_id != tmdb_id or new_type != media_type):
+                media_type, tmdb_id = new_type, new_id
+                item["tmdbId"] = tmdb_id
+                item["mediaType"] = media_type
+                item["type"] = "Web Series" if media_type == "tv" else "Movie"
+                details = tmdb_get(
+                    f"/{media_type}/{tmdb_id}", {"append_to_response": "credits"}
+                )
 
         if details.get("poster_path"):
             item["poster"] = f"{IMG_BASE}/w500{details['poster_path']}"
@@ -207,8 +188,6 @@ def enrich_with_tmdb(item):
             item["backdrop"] = f"{IMG_BASE}/w780{details['backdrop_path']}"
         if details.get("overview"):
             item["synopsis"] = details["overview"].strip()
-        if details.get("tagline"):
-            item["tagline"] = details["tagline"].strip()
         if details.get("genres"):
             item["genre"] = [g["name"] for g in details["genres"]]
         if details.get("runtime"):
@@ -216,10 +195,10 @@ def enrich_with_tmdb(item):
         elif details.get("number_of_seasons"):
             item["runtime"] = f"{details['number_of_seasons']} Season(s)"
 
-        if not item.get("platform") or item.get("platform") == "OTT":
-            provider = get_watch_provider(media_type, tmdb_id)
-            if provider:
-                item["platform"] = provider
+        # Always refresh platform from TMDB India watch providers if available
+        live_provider = get_watch_provider(media_type, tmdb_id)
+        if live_provider:
+            item["platform"] = live_provider
 
         cast_raw = details.get("credits", {}).get("cast", [])[:8]
         item["cast"] = [
@@ -234,9 +213,9 @@ def enrich_with_tmdb(item):
             }
             for c in cast_raw
         ]
-        print(f"Enriched '{title}' successfully.")
+        print(f"Verified & enriched '{title}' ({item['type']} · {item.get('platform')}).")
     except Exception as exc:
-        print(f"TMDB enrich skipped for '{title}': {exc}")
+        print(f"TMDB verify skipped for '{title}': {exc}")
 
     return item
 
@@ -254,7 +233,7 @@ def main():
     today_iso = today_ist.isoformat()
     start_30d = (today_ist - datetime.timedelta(days=30)).isoformat()
 
-    # Keep only already-released titles with a confirmed Indian OTT platform
+    # Keep only already-released titles with a platform
     releases = [
         r
         for r in data.get("releases", [])
@@ -265,26 +244,19 @@ def main():
     existing_ids = {r.get("id", "") for r in releases}
     existing_titles = {r.get("title", "").strip().lower() for r in releases}
 
-    # 1. Daily pass: check specifically for today's IST drops
+    # 1. Daily pass: exact IST date
     releases.extend(
         discover_window(existing_ids, existing_titles, today_iso, today_iso, "daily")
     )
-
-    # 2. Weekly/recent pass: backfill last 30 days of verified OTT releases
+    # 2. Recent 30-day rolling pass
     releases.extend(
         discover_window(existing_ids, existing_titles, start_30d, today_iso, "recent")
     )
 
-    # 3. Enrich any missing posters, cast, or synopsis + sync isToday flag
+    # 3. Verify & enrich every item (self-heals wrong movie/TV matches & stale platforms)
     for i, item in enumerate(releases):
         item["isToday"] = item.get("releaseDate") == today_iso
-        needs_enrich = (
-            not item.get("poster")
-            or not item.get("cast")
-            or not item.get("synopsis")
-        )
-        if needs_enrich:
-            releases[i] = enrich_with_tmdb(item)
+        releases[i] = enrich_and_verify(item)
 
     releases.sort(key=lambda r: r.get("releaseDate", ""), reverse=True)
     data["lastUpdated"] = now_ist.isoformat()
