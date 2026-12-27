@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "",
+  "lastUpdated": "2026-12-28T03:26:42.087319+05:30",
   "releases": [
     {
       "id": "aakasamlo-oka-tara",
@@ -8,11 +8,56 @@
       "originalLanguage": "Telugu",
       "platform": "Netflix",
       "releaseDate": "2026-12-25",
-      "poster": "",
-      "backdrop": "",
-      "synopsis": "",
-      "runtime": "",
-      "cast": []
+      "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
+      "synopsis": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+      "runtime": "159 min",
+      "cast": [
+        {
+          "name": "Dulquer Salmaan",
+          "character": "Krishna 'Kannan'",
+          "photo": "https://image.tmdb.org/t/p/w185/cKngC3leAnZRXTzg0N8N2DYn4HY.jpg"
+        },
+        {
+          "name": "Satvika Veeravalli",
+          "character": "Kalpana 'Ammu'",
+          "photo": "https://image.tmdb.org/t/p/w185/eZGEJlJlmhTxydBdXeesvKlfve0.jpg"
+        },
+        {
+          "name": "Shruti Haasan",
+          "character": "Rohini Cariappa",
+          "photo": "https://image.tmdb.org/t/p/w185/1zYJuSccSA45VVBdgozpRcL99Rd.jpg"
+        },
+        {
+          "name": "Ruhani Sharma",
+          "character": "Bijili",
+          "photo": "https://image.tmdb.org/t/p/w185/qHqcCQuchi6GmeNYubE9VhDRptz.jpg"
+        },
+        {
+          "name": "Swasika",
+          "character": "Saraswati",
+          "photo": "https://image.tmdb.org/t/p/w185/8yK9hU5mHsDZykKwwefuo1ZvgWd.jpg"
+        },
+        {
+          "name": "Murali Sharma",
+          "character": "Shankar Narayan",
+          "photo": "https://image.tmdb.org/t/p/w185/8m4L7L9lK4Z2YK4Jg97pMbA0Le5.jpg"
+        },
+        {
+          "name": "Gautham Vasudev Menon",
+          "character": "Dean Viswanath",
+          "photo": "https://image.tmdb.org/t/p/w185/qOFycWPpr3Hi4kVXKWnTTKCAnGk.jpg"
+        },
+        {
+          "name": "Nassar",
+          "character": "Space Expo Teacher",
+          "photo": "https://image.tmdb.org/t/p/w185/p3I0tSQY3C5qZW3NzFfbpjKPNL6.jpg"
+        }
+      ],
+      "genre": [
+        "Drama",
+        "Romance"
+      ]
     },
     {
       "id": "vrushakarma",
@@ -21,11 +66,57 @@
       "originalLanguage": "Telugu",
       "platform": "Prime Video",
       "releaseDate": "2026-12-25",
-      "poster": "",
-      "backdrop": "",
-      "synopsis": "",
-      "runtime": "",
-      "cast": []
+      "poster": "https://image.tmdb.org/t/p/w500/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/dMfP4SWW2PlSqE3MOI51o4e3Via.jpg",
+      "synopsis": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+      "runtime": "174 min",
+      "cast": [
+        {
+          "name": "Naga Chaitanya Akkineni",
+          "character": "Arjun",
+          "photo": "https://image.tmdb.org/t/p/w185/tV82v41Mj5rkIKWR5ryNFonAQKw.jpg"
+        },
+        {
+          "name": "Meenakshi Chaudhary",
+          "character": "Daksha",
+          "photo": "https://image.tmdb.org/t/p/w185/hfqnuuaLyz4BM7zc5UXKMhf4lJV.jpg"
+        },
+        {
+          "name": "Sparsh Shrivastava",
+          "character": "Roshan",
+          "photo": "https://image.tmdb.org/t/p/w185/d123XZfocCLnc5LAjrlBifffYFf.jpg"
+        },
+        {
+          "name": "Jayaram",
+          "character": "Professor Ranganath",
+          "photo": "https://image.tmdb.org/t/p/w185/cc1SfVFctuYH353NgxXNBoAFX2d.jpg"
+        },
+        {
+          "name": "Satya",
+          "character": "Arjun's friend",
+          "photo": "https://image.tmdb.org/t/p/w185/fWHqfjiqnORU6R2fqwiJnowujdP.jpg"
+        },
+        {
+          "name": "Baby Kiara Khanna",
+          "character": "Isha",
+          "photo": "https://image.tmdb.org/t/p/w185/uFMxAQ0B6vbkk4EE7BzDiKr7szp.jpg"
+        },
+        {
+          "name": "Zarina Wahab",
+          "character": "Musore Queen",
+          "photo": "https://image.tmdb.org/t/p/w185/fGXl6iGwppYM8rkA1q1c8jubISE.jpg"
+        },
+        {
+          "name": "Darbha Appaji Ambarisha",
+          "character": "Archeologist",
+          "photo": "https://image.tmdb.org/t/p/w185/xloua8ADzktCAq4BVTC6XvLEfjE.jpg"
+        }
+      ],
+      "genre": [
+        "Mystery",
+        "Thriller",
+        "Adventure"
+      ]
     },
     {
       "id": "haiwaan",
@@ -34,11 +125,56 @@
       "originalLanguage": "Hindi",
       "platform": "JioHotstar",
       "releaseDate": "2026-12-25",
-      "poster": "",
-      "backdrop": "",
-      "synopsis": "",
-      "runtime": "",
-      "cast": []
+      "poster": "https://image.tmdb.org/t/p/w500/sPlCu6R8DHEld8dtOQXFOobnmTK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/zZgRsklJ46oGcHOwPnhtuiQ3NHH.jpg",
+      "synopsis": "A retired judge faces difficulty keeping his daughter safe from a convict he imprisoned. Later, when he gets murdered, a man with visual impairment who was loyal to him tries to defend his daughter.",
+      "runtime": "164 min",
+      "cast": [
+        {
+          "name": "Saif Ali Khan",
+          "character": "Shyam",
+          "photo": "https://image.tmdb.org/t/p/w185/85uKiFDEcIqzLh0GwqYvecXw4uA.jpg"
+        },
+        {
+          "name": "Akshay Kumar",
+          "character": "Parshuram",
+          "photo": "https://image.tmdb.org/t/p/w185/sR8nASRtTpiwXqkFHjG2jdRBZ7a.jpg"
+        },
+        {
+          "name": "Boman Irani",
+          "character": "Judge Pradhan",
+          "photo": "https://image.tmdb.org/t/p/w185/5J7GiiNar9bg9rGYeA2L30JXE2W.jpg"
+        },
+        {
+          "name": "Shriya Pilgaonkar",
+          "character": "Naina",
+          "photo": "https://image.tmdb.org/t/p/w185/XhfCTuNJHkH1irx1cWE1gVVrn9.jpg"
+        },
+        {
+          "name": "Saiyami Kher",
+          "character": "Inspector Varsha Joshi",
+          "photo": "https://image.tmdb.org/t/p/w185/iOQGK0DFuC5E6c1ZZsrWwNhjDqn.jpg"
+        },
+        {
+          "name": "Rajpal Yadav",
+          "character": "Chandu",
+          "photo": "https://image.tmdb.org/t/p/w185/aJJAU9EPiiXRsWDuy60mXE8U6lT.jpg"
+        },
+        {
+          "name": "Sharib Hashmi",
+          "character": "Ashok Shinde",
+          "photo": "https://image.tmdb.org/t/p/w185/S3J1QbSDE7wqvlQjVKVF5jLHT.jpg"
+        },
+        {
+          "name": "Rajesh Sharma",
+          "character": "SP Rohit Vardhan",
+          "photo": "https://image.tmdb.org/t/p/w185/cBmZY1EICMD1q16Fx7GqpHkc6A1.jpg"
+        }
+      ],
+      "genre": [
+        "Crime",
+        "Thriller"
+      ]
     },
     {
       "id": "harry-potter-philosophers-stone",
@@ -47,11 +183,57 @@
       "originalLanguage": "English",
       "platform": "JioHotstar",
       "releaseDate": "2026-12-25",
-      "poster": "",
-      "backdrop": "",
-      "synopsis": "",
-      "runtime": "",
-      "cast": []
+      "poster": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "synopsis": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
+      "runtime": "152 min",
+      "cast": [
+        {
+          "name": "Daniel Radcliffe",
+          "character": "Harry Potter",
+          "photo": "https://image.tmdb.org/t/p/w185/uUFfo8RANo7tuckB6AZAnESne55.jpg"
+        },
+        {
+          "name": "Rupert Grint",
+          "character": "Ron Weasley",
+          "photo": "https://image.tmdb.org/t/p/w185/hYSX3RIxe2nA6A9EBfEDYZ36mYF.jpg"
+        },
+        {
+          "name": "Emma Watson",
+          "character": "Hermione Granger",
+          "photo": "https://image.tmdb.org/t/p/w185/mf0OANvWYSzU1d8yggrhyw8IbIz.jpg"
+        },
+        {
+          "name": "Richard Harris",
+          "character": "Albus Dumbledore",
+          "photo": "https://image.tmdb.org/t/p/w185/oJIS8QUOCfLUhsfK7kROkLHVyJh.jpg"
+        },
+        {
+          "name": "Tom Felton",
+          "character": "Draco Malfoy",
+          "photo": "https://image.tmdb.org/t/p/w185/etmtUBzJ1i1XJTLS6MkotJFE1se.jpg"
+        },
+        {
+          "name": "Alan Rickman",
+          "character": "Severus Snape",
+          "photo": "https://image.tmdb.org/t/p/w185/1EearzPgXkmYFKvECfWNrctIFT9.jpg"
+        },
+        {
+          "name": "Robbie Coltrane",
+          "character": "Hagrid",
+          "photo": "https://image.tmdb.org/t/p/w185/kK4YIz7SUdhbPndApdi12CsZ43K.jpg"
+        },
+        {
+          "name": "Maggie Smith",
+          "character": "Professor McGonagall",
+          "photo": "https://image.tmdb.org/t/p/w185/i7vcF4KzJTgH6kO0TqURuEEfoU3.jpg"
+        }
+      ],
+      "tagline": "Let the magic begin.",
+      "genre": [
+        "Adventure",
+        "Fantasy"
+      ]
     },
     {
       "id": "mission-cross-2",
@@ -60,11 +242,57 @@
       "originalLanguage": "English",
       "platform": "Netflix",
       "releaseDate": "2026-12-25",
-      "poster": "",
-      "backdrop": "",
-      "synopsis": "",
-      "runtime": "",
-      "cast": []
+      "poster": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
+      "synopsis": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "runtime": "113 min",
+      "cast": [
+        {
+          "name": "Hwang Jung-min",
+          "character": "Kang-mu",
+          "photo": "https://image.tmdb.org/t/p/w185/hKF1uh0iEfuZlBE79CXPw415qyn.jpg"
+        },
+        {
+          "name": "Yum Jung-ah",
+          "character": "Mi-seon",
+          "photo": "https://image.tmdb.org/t/p/w185/5qIkgP0VcfF0YhO3bixzBtA1jH2.jpg"
+        },
+        {
+          "name": "Jeong Man-sik",
+          "character": "Sang-ung",
+          "photo": "https://image.tmdb.org/t/p/w185/uW7hAs6t6ucVNpTBE5skFVHCoqx.jpg"
+        },
+        {
+          "name": "Yoon Kyung-ho",
+          "character": "In-hak",
+          "photo": "https://image.tmdb.org/t/p/w185/217cVZqyvJypi4OR1uvxoaJxvLm.jpg"
+        },
+        {
+          "name": "Im Sung-jae",
+          "character": "Du-chil",
+          "photo": "https://image.tmdb.org/t/p/w185/ncRZs8msrPP3oS8KbZsvsXeq4VJ.jpg"
+        },
+        {
+          "name": "Cha In-pyo",
+          "character": "President",
+          "photo": "https://image.tmdb.org/t/p/w185/6jEKHfZLxB0KWur27iDZ7O1TQVK.jpg"
+        },
+        {
+          "name": "Kim Guk-hee",
+          "character": "Chief secretary",
+          "photo": "https://image.tmdb.org/t/p/w185/vbcRnt6e81ZG2Hrqb10my8jK5jq.jpg"
+        },
+        {
+          "name": "Cha Rae-hyung",
+          "character": "Hun-ki",
+          "photo": "https://image.tmdb.org/t/p/w185/bqChXxA6gkjhkxoZ5qxU8fbwas9.jpg"
+        }
+      ],
+      "tagline": "Teamwork, leveled up. The action couple returns.",
+      "genre": [
+        "Action",
+        "Comedy"
+      ]
     }
   ]
 }
