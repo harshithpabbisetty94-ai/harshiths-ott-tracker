@@ -1,6 +1,507 @@
 {
-  "lastUpdated": "2026-12-28T03:26:42.087319+05:30",
+  "lastUpdated": "2026-12-28T03:33:47.203902+05:30",
   "releases": [
+    {
+      "id": "manichitrathazhu",
+      "tmdbId": 343961,
+      "title": "Manichitrathazhu",
+      "type": "Web Series",
+      "originalLanguage": "Malayalam",
+      "platform": "OTT",
+      "releaseDate": "2027-01-02",
+      "poster": "https://image.tmdb.org/t/p/w500/w8J7SgQ1vVV1XfLFDwAQHACVVA9.jpg",
+      "backdrop": "",
+      "synopsis": "",
+      "runtime": "1 Season(s)",
+      "cast": []
+    },
+    {
+      "id": "mysaa",
+      "tmdbId": 1504630,
+      "title": "Mysaa",
+      "type": "Movie",
+      "originalLanguage": "Telugu",
+      "platform": "OTT",
+      "releaseDate": "2027-01-01",
+      "poster": "https://image.tmdb.org/t/p/w500/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/9izlbZYeFAciUgUFRY1hrXPEDc2.jpg",
+      "synopsis": "A fearless young police officer faces institutional corruption and political unrest in her pursuit of a serial killer with links to her own tragic past.",
+      "runtime": "150 min",
+      "cast": [
+        {
+          "name": "Rashmika Mandanna",
+          "character": "Mysaa",
+          "photo": "https://image.tmdb.org/t/p/w185/lj16BGfdqygHF8PZVt2KO8GUXn1.jpg"
+        },
+        {
+          "name": "Easwari Rao",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/fjyvQ45YZcovy2Egj2eux8UiuHU.jpg"
+        },
+        {
+          "name": "Rahul Ravindran",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/ejAiUB2QUhiOaGfDPgAM505R5uY.jpg"
+        },
+        {
+          "name": "Samuthirakani",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/z8mU71yAUfVLgKWHorsTIsyQwnt.jpg"
+        },
+        {
+          "name": "Rao Ramesh",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/jzO0wN21tEcmz0haekvliQU91JM.jpg"
+        },
+        {
+          "name": "Shiva Kandukuri",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/AlMXJvZE1Td0KlF2FQCUrQxdEZl.jpg"
+        },
+        {
+          "name": "Karthik Ranjini",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Tarak Ponnappa",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/aDIglGyZgmTbrLbva0vtgy96K3X.jpg"
+        }
+      ],
+      "genre": [
+        "Action",
+        "Drama",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "visa-vintara-saradaga",
+      "tmdbId": 1403738,
+      "title": "VISA - Vintara Saradaga",
+      "type": "Movie",
+      "originalLanguage": "Telugu",
+      "platform": "OTT",
+      "releaseDate": "2027-01-01",
+      "poster": "https://image.tmdb.org/t/p/w500/xFtZJlvvdYn4sU7YyoxQNpLdpua.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/hEM5xBJhcAZO0M42pN7UySg973Z.jpg",
+      "synopsis": "",
+      "runtime": "",
+      "cast": [
+        {
+          "name": "Ashok Galla",
+          "character": "Dhanunjay",
+          "photo": "https://image.tmdb.org/t/p/w185/yiJJ796qIU2Y3clVt2Hrvpt7pvM.jpg"
+        },
+        {
+          "name": "Sri Gouri Priya Reddy",
+          "character": "Chitrangada",
+          "photo": "https://image.tmdb.org/t/p/w185/aLUBrLtig6XjNltUXRQyNXbTCiV.jpg"
+        },
+        {
+          "name": "Rahul Vijay",
+          "character": "Vasu",
+          "photo": "https://image.tmdb.org/t/p/w185/nXXExiT5Bjgj0cN0Ob0hXTRQLck.jpg"
+        },
+        {
+          "name": "Shivathmika",
+          "character": "Priya",
+          "photo": "https://image.tmdb.org/t/p/w185/mKkHVX5xAEDxK0kpEn8QjxfOPGh.jpg"
+        },
+        {
+          "name": "Satya",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/fWHqfjiqnORU6R2fqwiJnowujdP.jpg"
+        },
+        {
+          "name": "Harsha Chemudu",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/be0atwoQTudy7WaVCNwWbQuxjvG.jpg"
+        },
+        {
+          "name": "Gundu Sudarshan",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/cuOnqGLUlO3A3bkhilC8B2xTqkC.jpg"
+        },
+        {
+          "name": "Rohini Reddy",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/85ZKckTl36xMSZhmpgapAnvxcl0.jpg"
+        }
+      ],
+      "genre": [
+        "Romance",
+        "Drama"
+      ]
+    },
+    {
+      "id": "jahaan-tu-le-chale",
+      "tmdbId": 345606,
+      "title": "Jahaan Tu Le Chale",
+      "type": "Web Series",
+      "originalLanguage": "Hindi",
+      "platform": "OTT",
+      "releaseDate": "2027-01-01",
+      "poster": "",
+      "backdrop": "",
+      "synopsis": "Ayaan and Tejas were college sweethearts, madly in love with each other. Until one morning, Ayaan suddenly disappeared from Tejas's life without an explanation.",
+      "runtime": "1 Season(s)",
+      "cast": [
+        {
+          "name": "Fahad Ali",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Aryan Kashyap",
+          "character": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "id": "vazhithirivu",
+      "tmdbId": 1831050,
+      "title": "VAZHITHIRIVU",
+      "type": "Movie",
+      "originalLanguage": "Malayalam",
+      "platform": "OTT",
+      "releaseDate": "2027-01-01",
+      "poster": "https://image.tmdb.org/t/p/w500/ciixULCc7CBCpMaGopl06vWHcJX.jpg",
+      "backdrop": "",
+      "synopsis": "Financial struggles push a delivery rider into accepting a mysterious job, only to discover that he has unknowingly become part of a deadly crime.",
+      "runtime": "12 min",
+      "cast": [
+        {
+          "name": "S.J. Rahul",
+          "character": "Vishnu",
+          "photo": "https://image.tmdb.org/t/p/w185/kD0uKEXEqEdBiQW1GGhXhSAcBcZ.jpg"
+        },
+        {
+          "name": "Ananthakrishnan",
+          "character": "Arun (Customer)",
+          "photo": ""
+        },
+        {
+          "name": "Nazeem",
+          "character": "Masked Man",
+          "photo": ""
+        },
+        {
+          "name": "Kiran Lal",
+          "character": "Unknown Voice",
+          "photo": ""
+        }
+      ],
+      "genre": [
+        "Thriller",
+        "Crime",
+        "Mystery",
+        "Drama"
+      ]
+    },
+    {
+      "id": "asareeri",
+      "tmdbId": 1544033,
+      "title": "Asareeri",
+      "type": "Movie",
+      "originalLanguage": "Tamil",
+      "platform": "OTT",
+      "releaseDate": "2027-01-01",
+      "poster": "https://image.tmdb.org/t/p/w500/lUJARoXhW8kL5elZC11bLJP4OI2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/c4fzKxps8Xy3mlGdxCBGWcXdoNU.jpg",
+      "synopsis": "As Raja approaches fifty, an eerie phone call sets off a dark unraveling where his violent impulses and erratic acts escalate until a heavy breakdown leads to shock treatment leaving the real force behind his ruin still a mystery.",
+      "runtime": "156 min",
+      "cast": [
+        {
+          "name": "Fahadh Faasil",
+          "character": "Raja Manickyam",
+          "photo": "https://image.tmdb.org/t/p/w185/wmkwZWFHqMptqdt4HacMIAe8OBP.jpg"
+        },
+        {
+          "name": "Sshivada",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/wfXsqcfCdrQFdzxPSwNVNCsojFO.jpg"
+        },
+        {
+          "name": "Chetan",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/jE66LoKC6ctmSLitdtIQUOrpTkI.jpg"
+        },
+        {
+          "name": "Harish Uthaman",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/eR3Ua6CxacxPnfUijasCEKhNqAt.jpg"
+        },
+        {
+          "name": "Saran Shakthi",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/wggtMYbkCfCsfZvUDKC6jXuweJ9.jpg"
+        },
+        {
+          "name": "Karunakaran",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/3unnOmeQ0r4GhAY1EDbZaCdt1N.jpg"
+        },
+        {
+          "name": "Geetha",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/lSLF837hWXPWAvMAmO157113r4j.jpg"
+        },
+        {
+          "name": "Sumithra",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/jekiy36Kf8k5iK4MLbVQl6PhX5V.jpg"
+        }
+      ],
+      "genre": [
+        "Thriller",
+        "Action",
+        "Crime"
+      ]
+    },
+    {
+      "id": "marriage-story",
+      "tmdbId": 1692461,
+      "title": "Marriage Story",
+      "type": "Movie",
+      "originalLanguage": "Tamil",
+      "platform": "OTT",
+      "releaseDate": "2027-01-01",
+      "poster": "https://image.tmdb.org/t/p/w500/mm9oKhCR58y3NiKYach1lP1o5MI.jpg",
+      "backdrop": "",
+      "synopsis": "The film delves into the depths of friendship, love, relationships, and the journey of marriage.",
+      "runtime": "117 min",
+      "cast": [
+        {
+          "name": "S. P. Siddharth",
+          "character": "Dharshan",
+          "photo": ""
+        },
+        {
+          "name": "Shabanaa Shahjahan",
+          "character": "Kavi",
+          "photo": "https://image.tmdb.org/t/p/w185/ruzDCZ7p8wjp8Al4mQCdII3m6SF.jpg"
+        },
+        {
+          "name": "Deepika Venkatachalam",
+          "character": "Rinisha",
+          "photo": "https://image.tmdb.org/t/p/w185/oBzg3FZ3b63IH05DHJMCqFsEX05.jpg"
+        },
+        {
+          "name": "Nassar",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/p3I0tSQY3C5qZW3NzFfbpjKPNL6.jpg"
+        },
+        {
+          "name": "Nizhalgal Ravi",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/g62k2PPCRcet0PhagJxS3rFTpdK.jpg"
+        },
+        {
+          "name": "Vatsan M Natarajan",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Ayaz Khan",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "RJ Amuthan",
+          "character": "",
+          "photo": ""
+        }
+      ],
+      "genre": [
+        "Drama",
+        "Comedy"
+      ]
+    },
+    {
+      "id": "the-angry-birds-movie-3",
+      "tmdbId": 1300926,
+      "title": "The Angry Birds Movie 3",
+      "type": "Movie",
+      "originalLanguage": "English",
+      "platform": "OTT",
+      "releaseDate": "2027-01-01",
+      "poster": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+      "synopsis": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+      "runtime": "98 min",
+      "cast": [
+        {
+          "name": "Jason Sudeikis",
+          "character": "Red (voice)",
+          "photo": "https://image.tmdb.org/t/p/w185/uuacnP9DOHMsmj8FhBi0cWWDgrn.jpg"
+        },
+        {
+          "name": "Josh Gad",
+          "character": "Chuck (voice)",
+          "photo": "https://image.tmdb.org/t/p/w185/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
+        },
+        {
+          "name": "Rachel Bloom",
+          "character": "Silver (voice)",
+          "photo": "https://image.tmdb.org/t/p/w185/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg"
+        },
+        {
+          "name": "Emma Myers",
+          "character": "June (voice)",
+          "photo": "https://image.tmdb.org/t/p/w185/v1Y8RP39135ZOary9M4MbkrCAdn.jpg"
+        },
+        {
+          "name": "Walker Scobell",
+          "character": "Glider (voice)",
+          "photo": "https://image.tmdb.org/t/p/w185/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg"
+        },
+        {
+          "name": "Danny McBride",
+          "character": "Bomb (voice)",
+          "photo": "https://image.tmdb.org/t/p/w185/sVFPzl2t5QlGudQKWAszIWZCXZv.jpg"
+        },
+        {
+          "name": "Marcello Hernández",
+          "character": "Kurt (voice)",
+          "photo": "https://image.tmdb.org/t/p/w185/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
+        },
+        {
+          "name": "Tim Robinson",
+          "character": "Porkchop (voice)",
+          "photo": "https://image.tmdb.org/t/p/w185/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
+        }
+      ],
+      "tagline": "One big angry family.",
+      "genre": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Science Fiction"
+      ]
+    },
+    {
+      "id": "jumanji-open-world",
+      "tmdbId": 1260649,
+      "title": "Jumanji: Open World",
+      "type": "Movie",
+      "originalLanguage": "English",
+      "platform": "OTT",
+      "releaseDate": "2026-12-31",
+      "poster": "https://image.tmdb.org/t/p/w500/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "synopsis": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "runtime": "121 min",
+      "cast": [
+        {
+          "name": "Dwayne Johnson",
+          "character": "Dr. Smolder Bravestone",
+          "photo": "https://image.tmdb.org/t/p/w185/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
+        },
+        {
+          "name": "Kevin Hart",
+          "character": "Franklin 'Mouse' Finbar",
+          "photo": "https://image.tmdb.org/t/p/w185/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
+        },
+        {
+          "name": "Jack Black",
+          "character": "Professor Sheldon 'Shelly' Oberon",
+          "photo": "https://image.tmdb.org/t/p/w185/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
+        },
+        {
+          "name": "Karen Gillan",
+          "character": "Ruby Roundhouse",
+          "photo": "https://image.tmdb.org/t/p/w185/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg"
+        },
+        {
+          "name": "Alex Wolff",
+          "character": "Spencer Gilpin",
+          "photo": "https://image.tmdb.org/t/p/w185/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
+        },
+        {
+          "name": "Morgan Turner",
+          "character": "Martha Kaply",
+          "photo": "https://image.tmdb.org/t/p/w185/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg"
+        },
+        {
+          "name": "Madison Iseman",
+          "character": "Bethany",
+          "photo": "https://image.tmdb.org/t/p/w185/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg"
+        },
+        {
+          "name": "Ser'Darius Blain",
+          "character": "Anthony 'Fridge' Johnson",
+          "photo": "https://image.tmdb.org/t/p/w185/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
+        }
+      ],
+      "tagline": "Two worlds collide. One final game.",
+      "genre": [
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Action"
+      ]
+    },
+    {
+      "id": "the-audition",
+      "tmdbId": 1604487,
+      "title": "The Audition",
+      "type": "Movie",
+      "originalLanguage": "Hindi",
+      "platform": "OTT",
+      "releaseDate": "2026-12-27",
+      "poster": "https://image.tmdb.org/t/p/w500/2gfU7rNQopquBFyuAU4Cdt0gbuj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/hB1t79Cm2tcKdy1YSNrxvZCd8vS.jpg",
+      "synopsis": "A struggling actor, Nikhil Dagga , 31 stands at the brink of surrender. Broke and beaten down, he retreats to a claustrophobic Mumbai apartment where intrusive neighbors and mounting debts test his resolve. When his final chance at redemption collapses, one desperate, late-night performance becomes an unexpected act of rebellion.",
+      "runtime": "91 min",
+      "cast": [
+        {
+          "name": "Vishal Vashishtha",
+          "character": "Nikhil Daga",
+          "photo": "https://image.tmdb.org/t/p/w185/gxvmaEsTW1HnhnHLZOb7CNQmJIp.jpg"
+        },
+        {
+          "name": "Prashanti Talpankar",
+          "character": "Josephine",
+          "photo": ""
+        },
+        {
+          "name": "Parimal Aloke",
+          "character": "Paresh Bhai",
+          "photo": ""
+        },
+        {
+          "name": "Pururava Rao",
+          "character": "Yatharth",
+          "photo": ""
+        },
+        {
+          "name": "Seema Waghmare",
+          "character": "Mrs Ajgaonkar",
+          "photo": ""
+        },
+        {
+          "name": "Yash Thakur",
+          "character": "Nirmal",
+          "photo": ""
+        },
+        {
+          "name": "Disha Thakur",
+          "character": "Amrita (Voice)",
+          "photo": ""
+        },
+        {
+          "name": "Baya",
+          "character": "Sister",
+          "photo": ""
+        }
+      ],
+      "genre": [
+        "Drama"
+      ]
+    },
     {
       "id": "aakasamlo-oka-tara",
       "title": "Aakasamlo Oka Tara",
@@ -293,6 +794,1658 @@
         "Action",
         "Comedy"
       ]
+    },
+    {
+      "id": "reality",
+      "tmdbId": 1443139,
+      "title": "Reality",
+      "type": "Movie",
+      "originalLanguage": "Telugu",
+      "platform": "OTT",
+      "releaseDate": "2026-12-25",
+      "poster": "https://image.tmdb.org/t/p/w500/1VrFikUySGShzuUauSqn3Y2yNQK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/sDTTL36XJvoaMbhFMoJ5n7hXYC4.jpg",
+      "synopsis": "",
+      "runtime": "",
+      "cast": [
+        {
+          "name": "Kiran Abbavaram",
+          "character": "Anandham",
+          "photo": "https://image.tmdb.org/t/p/w185/zzmj6hKSQCp9T8naWs01Fk4dfLk.jpg"
+        },
+        {
+          "name": "Devika Bhat",
+          "character": "Aalochana",
+          "photo": "https://image.tmdb.org/t/p/w185/p3Qg9shMeRRQW2u8RlGSddzhLnr.jpg"
+        },
+        {
+          "name": "Sai Kumar",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/Xq5VNf8rPgQF0tuQLjl5YwHPoc.jpg"
+        },
+        {
+          "name": "Ramesh Indira",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/5Vq2jrYVPviTqe7s7DcLrrq57Rx.jpg"
+        },
+        {
+          "name": "Annapoorna",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/8yFs4CeF7SoiW5j0BTtZXP2jZ9H.jpg"
+        },
+        {
+          "name": "Rohini",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/oeT5DXeqsTY17DtJLTGpQec91fr.jpg"
+        },
+        {
+          "name": "R. Sarathkumar",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/z9hCUd4jzSF1WQS4qOCefOcdLwV.jpg"
+        },
+        {
+          "name": "Vennela Kishore",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/8a0mcxMPjD4KR15gyE5QmbDeTub.jpg"
+        }
+      ],
+      "genre": [
+        "Family",
+        "Drama"
+      ]
+    },
+    {
+      "id": "vishakha",
+      "tmdbId": 346767,
+      "title": "Vishakha",
+      "type": "Web Series",
+      "originalLanguage": "Telugu",
+      "platform": "OTT",
+      "releaseDate": "2026-12-25",
+      "poster": "https://image.tmdb.org/t/p/w500/2JJF63fC0HjlIoesAa4VcHO7lso.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/aGHE2xkMQdHlFNCI8197fmfzJ3I.jpg",
+      "synopsis": "A widow discovers her late husband's secret drug empire and must navigate the criminal underworld to protect her children, transforming from homemaker to ruthless leader.",
+      "runtime": "1 Season(s)",
+      "cast": [
+        {
+          "name": "Kajal Aggarwal",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/wDzYjnDRNzyigCPBEwc9gf1hZ0Q.jpg"
+        },
+        {
+          "name": "Siva Balaji",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/3ODFwBuWQAz8IpxACNIlFgxw4hX.jpg"
+        },
+        {
+          "name": "Subbaraju",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/upq4ba9D8GgejWkI5tRVzze2yZV.jpg"
+        },
+        {
+          "name": "Suman",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/p8hY2ZtAuZRx7LMpimQa5wCYG60.jpg"
+        },
+        {
+          "name": "Ajay Ghosh",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/bvexSjSRhZM8ke753Sq1oZf5pxY.jpg"
+        },
+        {
+          "name": "Seetha",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/gMIqg8c4gnP9mO40rCW7Sc0ei8D.jpg"
+        }
+      ],
+      "genre": [
+        "Crime",
+        "Drama"
+      ]
+    },
+    {
+      "id": "irandu-vaanam",
+      "tmdbId": 1318314,
+      "title": "Irandu Vaanam",
+      "type": "Movie",
+      "originalLanguage": "Tamil",
+      "platform": "OTT",
+      "releaseDate": "2026-12-25",
+      "poster": "https://image.tmdb.org/t/p/w500/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/9dhHV72WZUeYnYn59KNL0ocuXSA.jpg",
+      "synopsis": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
+      "runtime": "159 min",
+      "cast": [
+        {
+          "name": "Vishnu Vishal",
+          "character": "Jeevananth",
+          "photo": "https://image.tmdb.org/t/p/w185/AgCMnU0MdzJe7f0OdVahJgDPbQx.jpg"
+        },
+        {
+          "name": "Mamitha Baiju",
+          "character": "Kayal",
+          "photo": "https://image.tmdb.org/t/p/w185/qc3WDRcaUCMFhFOPy1SxruBRenG.jpg"
+        },
+        {
+          "name": "Munishkanth",
+          "character": "Thandapani",
+          "photo": "https://image.tmdb.org/t/p/w185/n2SjFPNv3EN1ziqfdpyjiEvoqt7.jpg"
+        },
+        {
+          "name": "Vetri",
+          "character": "Varun",
+          "photo": "https://image.tmdb.org/t/p/w185/26ToRyzqNd4lelkKLyGZcuSdrCC.jpg"
+        },
+        {
+          "name": "Yazar Arafath",
+          "character": "Selva",
+          "photo": "https://image.tmdb.org/t/p/w185/eYxCdXl3dPtJRiiOsfaGfCqBkbJ.jpg"
+        },
+        {
+          "name": "Kaali Venkat",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/5TPRkYe5sQ2vx8UG4K2U4vm2UIm.jpg"
+        },
+        {
+          "name": "Haritha Mutharasan",
+          "character": "Librarian",
+          "photo": "https://image.tmdb.org/t/p/w185/m9SAP2GXtvVNg3DxZGcSKqPsS0o.jpg"
+        },
+        {
+          "name": "Gayathri Krishnan",
+          "character": "Selvi",
+          "photo": "https://image.tmdb.org/t/p/w185/vJB2acUbbsN4Pfvfq09c9VloXGZ.jpg"
+        }
+      ],
+      "genre": [
+        "Fantasy",
+        "Romance",
+        "Drama"
+      ]
+    },
+    {
+      "id": "og-tenali",
+      "tmdbId": 346927,
+      "title": "OG Tenali",
+      "type": "Web Series",
+      "originalLanguage": "Tamil",
+      "platform": "OTT",
+      "releaseDate": "2026-12-25",
+      "poster": "https://image.tmdb.org/t/p/w500/utffxm5mQ5fBf4ENlvB8WBckSOk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/nqoAiY8fj0JYTquDtT0X3d1IpNE.jpg",
+      "synopsis": "Struggling to keep Darbar Now, her late father's news media company, afloat, Veni faces mounting pressure from creditors. Her grandfather's unexpected decision to appoint a young reporter named Tenali Raman only adds to her frustration.",
+      "runtime": "1 Season(s)",
+      "cast": [
+        {
+          "name": "Eniyan S",
+          "character": "Tenali Raman",
+          "photo": ""
+        },
+        {
+          "name": "Dharshna Sripal",
+          "character": "Veni",
+          "photo": "https://image.tmdb.org/t/p/w185/9R5vBlq2IRKk48AdVf1JqpYBlv0.jpg"
+        },
+        {
+          "name": "Dharani Reddy",
+          "character": "Geetha",
+          "photo": "https://image.tmdb.org/t/p/w185/t3uY2cqRumHAHsivjfqEfdw4nOO.jpg"
+        },
+        {
+          "name": "Priyadharshini Elangovan",
+          "character": "Taara",
+          "photo": ""
+        },
+        {
+          "name": "Kiran Konda",
+          "character": "Vinoth",
+          "photo": "https://image.tmdb.org/t/p/w185/wtmv0tTzEAc18TvdWzDzbLndTfG.jpg"
+        },
+        {
+          "name": "Bibian Nishanth",
+          "character": "Arun",
+          "photo": ""
+        },
+        {
+          "name": "Sangeetha Balan",
+          "character": "Security Thangam",
+          "photo": "https://image.tmdb.org/t/p/w185/AeTdWlw97g8Sj39oVH8EuPXYOEm.jpg"
+        },
+        {
+          "name": "Sarithran",
+          "character": "Kanagavel",
+          "photo": "https://image.tmdb.org/t/p/w185/5IjWkyhf9SubNCKwZxMf95eGbX8.jpg"
+        }
+      ],
+      "genre": [
+        "Comedy",
+        "Drama"
+      ]
+    },
+    {
+      "id": "harry-potter",
+      "tmdbId": 224377,
+      "title": "Harry Potter",
+      "type": "Web Series",
+      "originalLanguage": "English",
+      "platform": "JioHotstar",
+      "releaseDate": "2026-12-25",
+      "poster": "https://image.tmdb.org/t/p/w500/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "synopsis": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+      "runtime": "1 Season(s)",
+      "cast": [
+        {
+          "name": "Dominic McLaughlin",
+          "character": "Harry Potter",
+          "photo": "https://image.tmdb.org/t/p/w185/bwowrScWZtW7L3gDMFHxdOPEcsc.jpg"
+        },
+        {
+          "name": "Arabella Stanton",
+          "character": "Hermione Granger",
+          "photo": "https://image.tmdb.org/t/p/w185/xbX7L0K6tRMoJmUx7Bbk6ffpGSH.jpg"
+        },
+        {
+          "name": "Alastair Stout",
+          "character": "Ron Weasley",
+          "photo": "https://image.tmdb.org/t/p/w185/nd5iZ1KgsycYR3j7iKna9qA31cC.jpg"
+        },
+        {
+          "name": "Paapa Essiedu",
+          "character": "Severus Snape",
+          "photo": "https://image.tmdb.org/t/p/w185/qOPbY9zD3DHXzLnu0U9aNKT6Y7t.jpg"
+        },
+        {
+          "name": "Nick Frost",
+          "character": "Rubeus Hagrid",
+          "photo": "https://image.tmdb.org/t/p/w185/2CHS4t6miNGLgMQAjhFqb4fFuKS.jpg"
+        },
+        {
+          "name": "John Lithgow",
+          "character": "Albus Dumbledore",
+          "photo": "https://image.tmdb.org/t/p/w185/ajfuBSm1HuVqFJlbTmAlza62Xxr.jpg"
+        },
+        {
+          "name": "Janet McTeer",
+          "character": "Minerva McGonagall",
+          "photo": "https://image.tmdb.org/t/p/w185/qOKAI6aunD4J5MXiwwomAhI3jI2.jpg"
+        },
+        {
+          "name": "Daniel Rigby",
+          "character": "Vernon Dursley",
+          "photo": "https://image.tmdb.org/t/p/w185/5pQdysKKzd9anFDvoxxHGLMJ5K5.jpg"
+        }
+      ],
+      "tagline": "The first year begins.",
+      "genre": [
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ]
+    },
+    {
+      "id": "call-the-midwife-sisters-in-arms",
+      "tmdbId": 334919,
+      "title": "Call the Midwife: Sisters in Arms",
+      "type": "Web Series",
+      "originalLanguage": "English",
+      "platform": "OTT",
+      "releaseDate": "2026-12-25",
+      "poster": "https://image.tmdb.org/t/p/w500/YCH3NPIVeJW9eK2JSnIwv5KEjY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/9nWDXHTIAkfVxJzfrb05osMntAL.jpg",
+      "synopsis": "In September 1939, Nonnatus House is the beating heart of the East End community of Poplar. The nurses and nuns dedicate their lives to mothers, babies and the poor. But there is no gas and air, no penicillin, no cure for TB, and no welfare state. Then war is declared — and life gets even harder. While bombs rain from the sky, women give birth underground, families are shattered and whole streets are reduced to ruins. But courage and resilience triumphs as the community unites to survive.",
+      "runtime": "2 Season(s)",
+      "cast": [
+        {
+          "name": "Julie Hesmondhalgh",
+          "character": "Sister Alice",
+          "photo": "https://image.tmdb.org/t/p/w185/c9UMHw21ToZHPriWFSKMQQR9ptO.jpg"
+        },
+        {
+          "name": "Amy Booth-Steel",
+          "character": "Sister Evangelina",
+          "photo": "https://image.tmdb.org/t/p/w185/A6a6z1HQHj6SuQRpzPEpoAWJNSG.jpg"
+        },
+        {
+          "name": "Helen Schlesinger",
+          "character": "Sister Monica Joan",
+          "photo": "https://image.tmdb.org/t/p/w185/mVM3auPV9wDPl7oRGep2cAb0kNq.jpg"
+        },
+        {
+          "name": "Helena Wilson",
+          "character": "Sister Julienne",
+          "photo": "https://image.tmdb.org/t/p/w185/a1NxPOPuYmgQmV6cLrIwf3PmmVl.jpg"
+        },
+        {
+          "name": "Bally Gill",
+          "character": "Dr Kit Malhotra",
+          "photo": "https://image.tmdb.org/t/p/w185/kjlgABGFfYHwFmZwc7fBwckngMG.jpg"
+        },
+        {
+          "name": "Liv Andrusier",
+          "character": "Nurse Marianne Siegler",
+          "photo": "https://image.tmdb.org/t/p/w185/bFcBLBwmnmuQq08MugU7qk2iXL8.jpg"
+        },
+        {
+          "name": "Lizzie Back",
+          "character": "Nurse Sybil Maxted",
+          "photo": ""
+        },
+        {
+          "name": "Ellie McKay",
+          "character": "Nurse Olive Dobbs",
+          "photo": "https://image.tmdb.org/t/p/w185/vt7XMvkmSHCh2xfTBZzFGjGkam3.jpg"
+        }
+      ],
+      "genre": [
+        "Drama",
+        "War & Politics"
+      ]
+    },
+    {
+      "id": "dada",
+      "tmdbId": 1494621,
+      "title": "Dada",
+      "type": "Movie",
+      "originalLanguage": "Telugu",
+      "platform": "OTT",
+      "releaseDate": "2026-12-24",
+      "poster": "https://image.tmdb.org/t/p/w500/uE3exzMcZxMW4ExaeQH4sdUCLnO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/exuq2mg08YKcQnYp8dslj6P4VnK.jpg",
+      "synopsis": "A stylish and uncompromising underworld don aggressively conquers the lawless Mumbai streets, weaponizing his fierce trademark justice to systematically dismantle a lethal corporate criminal syndicate.",
+      "runtime": "160 min",
+      "cast": [
+        {
+          "name": "Nandamuri Balakrishna",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/vOqW5ByakRQOUOn6ipupgioxsM9.jpg"
+        },
+        {
+          "name": "Manchu Manoj",
+          "character": "Ajay Vardhan Kalinga",
+          "photo": "https://image.tmdb.org/t/p/w185/eNIxi8fVrv97VAhwPFiw6iSU2Y1.jpg"
+        },
+        {
+          "name": "Kajal Aggarwal",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/wDzYjnDRNzyigCPBEwc9gf1hZ0Q.jpg"
+        },
+        {
+          "name": "Samuthirakani",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/z8mU71yAUfVLgKWHorsTIsyQwnt.jpg"
+        },
+        {
+          "name": "R. Sarathkumar",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/z9hCUd4jzSF1WQS4qOCefOcdLwV.jpg"
+        },
+        {
+          "name": "Abhimanyu Singh",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/ucGZIeHvG9SsW9B94InteMyOlpD.jpg"
+        },
+        {
+          "name": "Upendra Limaye",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/vFELR5TiBfc6LkLvI5kC5lpEnHv.jpg"
+        },
+        {
+          "name": "Manish Wadhwa",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/dtYKUHR1kZuOBX2Ud2mEhpnTS3x.jpg"
+        }
+      ],
+      "genre": [
+        "Action",
+        "Drama"
+      ]
+    },
+    {
+      "id": "king",
+      "tmdbId": 1145110,
+      "title": "King",
+      "type": "Movie",
+      "originalLanguage": "Hindi",
+      "platform": "OTT",
+      "releaseDate": "2026-12-24",
+      "poster": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "synopsis": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
+      "runtime": "197 min",
+      "cast": [
+        {
+          "name": "Shah Rukh Khan",
+          "character": "King / Vijay",
+          "photo": "https://image.tmdb.org/t/p/w185/tKeQhSyXyzlzxNtxFq24iIvzXrC.jpg"
+        },
+        {
+          "name": "Suhana Khan",
+          "character": "Mahek",
+          "photo": "https://image.tmdb.org/t/p/w185/iOwA7DenXjNqF9CpUnPoKeAZrRm.jpg"
+        },
+        {
+          "name": "Deepika Padukone",
+          "character": "Ginny",
+          "photo": "https://image.tmdb.org/t/p/w185/rzvvBQ0r6oiqDdzcsdTRB7jN4Rx.jpg"
+        },
+        {
+          "name": "Anil Kapoor",
+          "character": "Vikram Raizada",
+          "photo": "https://image.tmdb.org/t/p/w185/dwvnpiwg9m2zj0VHzlgzEotFl0G.jpg"
+        },
+        {
+          "name": "Jackie Shroff",
+          "character": "Papa Don",
+          "photo": "https://image.tmdb.org/t/p/w185/1UNJypgEyuihUW2avLLVYj76jie.jpg"
+        },
+        {
+          "name": "Kareena Kapoor Khan",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/kp9xnwDALUt6nuPBGuJHlvnxGnM.jpg"
+        },
+        {
+          "name": "Abhishek Bachchan",
+          "character": "Samar",
+          "photo": "https://image.tmdb.org/t/p/w185/cALtfAvfUtS0Luf8MZaSiLfFRwd.jpg"
+        },
+        {
+          "name": "Rani Mukerji",
+          "character": "Pooja",
+          "photo": "https://image.tmdb.org/t/p/w185/t82PAPb2ZGicWvHco72V2XEh0Lo.jpg"
+        }
+      ],
+      "tagline": "In the world of KING, everyone has a game to play!",
+      "genre": [
+        "Action",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "adhure-hum-adhure-tum",
+      "tmdbId": 1395907,
+      "title": "Adhure Hum Adhure Tum",
+      "type": "Movie",
+      "originalLanguage": "Hindi",
+      "platform": "Netflix",
+      "releaseDate": "2026-12-24",
+      "poster": "https://image.tmdb.org/t/p/w500/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/rfe521QoAHqZteElMuI0PSOQEIb.jpg",
+      "synopsis": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+      "runtime": "119 min",
+      "cast": [
+        {
+          "name": "Imran Khan",
+          "character": "Raghav Dhawan",
+          "photo": "https://image.tmdb.org/t/p/w185/1LAZWVBxzB3L5vKfwAeTSYaqSox.jpg"
+        },
+        {
+          "name": "Bhumi Pednekar",
+          "character": "Rhea Saldania",
+          "photo": "https://image.tmdb.org/t/p/w185/bdTjdiCRdnQJOUFoLcAsZKhcb64.jpg"
+        },
+        {
+          "name": "Gurfateh Pirzada",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/gfeOmcTUCPoAJytEjxo5SvkKObb.jpg"
+        },
+        {
+          "name": "Cyrus Sahukar",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/pbWpYLBK6xlG4OkHXPTJGHFn36f.jpg"
+        },
+        {
+          "name": "Preeti Mamgain",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Gauahar Khan",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/95PB71HAHg8sVXA6aPzVqAURKkl.jpg"
+        },
+        {
+          "name": "Genelia D'Souza Deshmukh",
+          "character": "Aditi (Cameo)",
+          "photo": "https://image.tmdb.org/t/p/w185/q4g6maGv227VuxGQdtNfyJ1SKXR.jpg"
+        }
+      ],
+      "genre": [
+        "Comedy",
+        "Romance"
+      ]
+    },
+    {
+      "id": "athimanoharam",
+      "tmdbId": 1504729,
+      "title": "Athimanoharam",
+      "type": "Movie",
+      "originalLanguage": "Malayalam",
+      "platform": "OTT",
+      "releaseDate": "2026-12-24",
+      "poster": "https://image.tmdb.org/t/p/w500/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/tGcLjQm3ZhScvdYIlUSygm3SoIb.jpg",
+      "synopsis": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+      "runtime": "180 min",
+      "cast": [
+        {
+          "name": "Mohanlal",
+          "character": "SI T.S. Lovelajan",
+          "photo": "https://image.tmdb.org/t/p/w185/wvoBULQimwguAGPOHZ8TDoy7jBJ.jpg"
+        },
+        {
+          "name": "Meera Jasmine",
+          "character": "Naicy 'Naicamma'",
+          "photo": "https://image.tmdb.org/t/p/w185/8qCDXQY8GuYcy1bEjlUgl8lcap4.jpg"
+        },
+        {
+          "name": "Manoj K Jayan",
+          "character": "CI Issac Pothan",
+          "photo": "https://image.tmdb.org/t/p/w185/fMab8GC6imzyIzdNncaFRuYGxKj.jpg"
+        },
+        {
+          "name": "Jagadish",
+          "character": "Majeed M.",
+          "photo": "https://image.tmdb.org/t/p/w185/ml3XX5bWPIdHUPvqhW2MYYZ8H7Y.jpg"
+        },
+        {
+          "name": "Lalu Alex",
+          "character": "DYSP Bakkar Fakrudeen",
+          "photo": "https://image.tmdb.org/t/p/w185/vK4aDoB3W68Ln730mNY9TuYcaTP.jpg"
+        },
+        {
+          "name": "Mukesh",
+          "character": "Vijayan Panicker",
+          "photo": "https://image.tmdb.org/t/p/w185/pr71Cnvv2ouNKGDRmfPoMnSgWlh.jpg"
+        },
+        {
+          "name": "Manju Pillai",
+          "character": "Geetha Vijayan Panikar",
+          "photo": "https://image.tmdb.org/t/p/w185/8f6ieQcvTM1Mi28SWG2HnXz2a4q.jpg"
+        },
+        {
+          "name": "Prarthana Sandeep",
+          "character": "Rachel Mary 'Thankamma'",
+          "photo": "https://image.tmdb.org/t/p/w185/lASCcxy029Wl28B8hWrB4FdbKPO.jpg"
+        }
+      ],
+      "genre": [
+        "Drama",
+        "Thriller",
+        "Comedy",
+        "Crime",
+        "Action"
+      ]
+    },
+    {
+      "id": "merikutty-joseph-case",
+      "tmdbId": 346854,
+      "title": "Merikutty Joseph Case",
+      "type": "Web Series",
+      "originalLanguage": "Malayalam",
+      "platform": "OTT",
+      "releaseDate": "2026-12-24",
+      "poster": "https://image.tmdb.org/t/p/w500/671yCKBW6BDSt0zpTTIHIX0uOSO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/oVs5a5fLYbARCdHECdrctSKBiJ9.jpg",
+      "synopsis": "A young police clerk in Thalassery is tasked with closing the case file of a dead elderly couple, only to find odd gaps that point to a hidden past.",
+      "runtime": "1 Season(s)",
+      "cast": [
+        {
+          "name": "Amrutha Krishnakumar",
+          "character": "Merikutty Joseph",
+          "photo": ""
+        }
+      ],
+      "genre": [
+        "Crime"
+      ]
+    },
+    {
+      "id": "thagappan",
+      "tmdbId": 1713187,
+      "title": "Thagappan",
+      "type": "Movie",
+      "originalLanguage": "Tamil",
+      "platform": "OTT",
+      "releaseDate": "2026-12-24",
+      "poster": "https://image.tmdb.org/t/p/w500/rzQUNZKKO7HM1mwsnK1QOv2jAqL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/daViq4iPd00i9lkUAlBdXPysu2n.jpg",
+      "synopsis": "",
+      "runtime": "143 min",
+      "cast": [
+        {
+          "name": "Jiiva",
+          "character": "Mookkan",
+          "photo": "https://image.tmdb.org/t/p/w185/2WWVp0eQZs1BqGl4NdhElifrcc9.jpg"
+        },
+        {
+          "name": "Rajisha Vijayan",
+          "character": "Kanmani",
+          "photo": "https://image.tmdb.org/t/p/w185/u5Oq0XHQeHeZLg0NbPZCyCo3Uc6.jpg"
+        },
+        {
+          "name": "Lakshmy Ramakrishnan",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/uoVZg9ERltH9WI7Qe9xSnL8PJPW.jpg"
+        },
+        {
+          "name": "Master Keshav",
+          "character": "Prem",
+          "photo": ""
+        },
+        {
+          "name": "Gajaraj",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/gCne3VndSODoFuqAfmW4xxizSty.jpg"
+        },
+        {
+          "name": "Singampuli",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/aB5dVUeJU64IAatguQgbHHbUZsj.jpg"
+        },
+        {
+          "name": "P.L. Thenappan",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/o8rgqmXKku1Vu8n2T5FePNsHUbB.jpg"
+        },
+        {
+          "name": "Rajendran",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/jgIYDgHQVg1ZPbpK1P2r51W3G7M.jpg"
+        }
+      ],
+      "genre": [
+        "Action",
+        "Drama",
+        "Family"
+      ]
+    },
+    {
+      "id": "moon-walk",
+      "tmdbId": 1306500,
+      "title": "Moon Walk",
+      "type": "Movie",
+      "originalLanguage": "Tamil",
+      "platform": "OTT",
+      "releaseDate": "2026-12-24",
+      "poster": "https://image.tmdb.org/t/p/w500/r6tHsCtTnLJ7aK6B8yl25jY49Jq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/7htVHBuIFkxzQXfXJjp5JM0BKza.jpg",
+      "synopsis": "",
+      "runtime": "",
+      "cast": [
+        {
+          "name": "Prabhu Deva",
+          "character": "Babooty",
+          "photo": "https://image.tmdb.org/t/p/w185/lfVxoyweEPkIu6zFa44ajPuSJA1.jpg"
+        },
+        {
+          "name": "Yogi Babu",
+          "character": "Doctor Muthuvel Pandian/Nolan Kumar/95 Ram/Beedalal/Shreyas Iyer/Dhodanna/Bavaji/Bureau Babu/Pappu/Dubai Mathew/Kamalam",
+          "photo": "https://image.tmdb.org/t/p/w185/4UMOPd8NqGfKp19VQHsnIzlSRUl.jpg"
+        },
+        {
+          "name": "A.R. Rahman",
+          "character": "A.R. Rahman",
+          "photo": "https://image.tmdb.org/t/p/w185/3po8IwdtONY72BuXr7ZhZZ0ugxQ.jpg"
+        },
+        {
+          "name": "Aju Varghese",
+          "character": "Lord Djokovic",
+          "photo": "https://image.tmdb.org/t/p/w185/1kP34TpAdUt174VZWCaxHua2sy1.jpg"
+        },
+        {
+          "name": "Arjun Ashokan",
+          "character": "Luna",
+          "photo": "https://image.tmdb.org/t/p/w185/3uynYipF0acOdIz1cthnfabOs1r.jpg"
+        },
+        {
+          "name": "Sathish Kumar",
+          "character": "Jasmine",
+          "photo": ""
+        },
+        {
+          "name": "Nishma Chengappa",
+          "character": "Nagma",
+          "photo": "https://image.tmdb.org/t/p/w185/tAoGB8HnY9EZCCZy1ZQhhLKRmbw.jpg"
+        },
+        {
+          "name": "Sushmitha Nayak",
+          "character": "Silk",
+          "photo": ""
+        }
+      ],
+      "genre": [
+        "Comedy",
+        "Drama"
+      ]
+    },
+    {
+      "id": "werwulf",
+      "tmdbId": 1421903,
+      "title": "Werwulf",
+      "type": "Movie",
+      "originalLanguage": "English",
+      "platform": "OTT",
+      "releaseDate": "2026-12-24",
+      "poster": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+      "synopsis": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
+      "runtime": "121 min",
+      "cast": [
+        {
+          "name": "Aaron Taylor-Johnson",
+          "character": "Man",
+          "photo": "https://image.tmdb.org/t/p/w185/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
+        },
+        {
+          "name": "Willem Dafoe",
+          "character": "Old Hunter",
+          "photo": "https://image.tmdb.org/t/p/w185/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
+        },
+        {
+          "name": "Lily-Rose Depp",
+          "character": "Woman",
+          "photo": "https://image.tmdb.org/t/p/w185/9aMdogNDAHEbbB8suqRTdTN5loF.jpg"
+        },
+        {
+          "name": "Vidal Arzoni",
+          "character": "Young Man",
+          "photo": "https://image.tmdb.org/t/p/w185/dKyVt8FvccmqrMcP19aKGlnZykI.jpg"
+        },
+        {
+          "name": "Ralph Ineson",
+          "character": "Tall Hunter",
+          "photo": "https://image.tmdb.org/t/p/w185/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
+        },
+        {
+          "name": "Ned Dennehy",
+          "character": "Cave-Dwelling Friar",
+          "photo": "https://image.tmdb.org/t/p/w185/gSEtkD9YwYnIPbnagDc797kMVJ2.jpg"
+        },
+        {
+          "name": "Jack Morris",
+          "character": "Young Hunter",
+          "photo": "https://image.tmdb.org/t/p/w185/dQbK7ZBX1ERN2zxMnyWAkBmYAfX.jpg"
+        },
+        {
+          "name": "Bodhi Rae Breathnach",
+          "character": "Girl",
+          "photo": "https://image.tmdb.org/t/p/w185/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
+        }
+      ],
+      "tagline": "Every nightmare has a beginning.",
+      "genre": [
+        "Horror"
+      ]
+    },
+    {
+      "id": "pyaar-ka-pressure-cooker",
+      "tmdbId": 346490,
+      "title": "Pyaar Ka Pressure Cooker",
+      "type": "Web Series",
+      "originalLanguage": "Hindi",
+      "platform": "OTT",
+      "releaseDate": "2026-12-21",
+      "poster": "https://image.tmdb.org/t/p/w500/dZwhUMSJCuBldVVRlwWhGKaL51m.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/swLrIKDOWnTzgHRoG9kHGdAh939.jpg",
+      "synopsis": "Ten couples share one house for seven weeks, testing their relationships under pressure as parents enter the picture. Will love survive the challenges or will tensions explode?",
+      "runtime": "1 Season(s)",
+      "cast": [
+        {
+          "name": "Shilpa Shetty Kundra",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/qEU2hFsnKYdjPp4LNYvqmfRFNeP.jpg"
+        }
+      ]
+    },
+    {
+      "id": "yadhbhavam-thadbhavathi",
+      "tmdbId": 1881195,
+      "title": "Yadhbhavam Thadbhavathi",
+      "type": "Movie",
+      "originalLanguage": "Telugu",
+      "platform": "OTT",
+      "releaseDate": "2026-12-18",
+      "poster": "",
+      "backdrop": "",
+      "synopsis": "",
+      "runtime": "",
+      "cast": [
+        {
+          "name": "Suman",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/p8hY2ZtAuZRx7LMpimQa5wCYG60.jpg"
+        },
+        {
+          "name": "Varun Sandesh",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/ivdqRWq1L2olXJtWjSajnkXhYGc.jpg"
+        },
+        {
+          "name": "Inaya Sultana",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/dV6TgIICL2XhF6DsAUWzrgXsCQC.jpg"
+        },
+        {
+          "name": "Renu Sri",
+          "character": "",
+          "photo": ""
+        }
+      ],
+      "genre": [
+        "Thriller",
+        "Comedy",
+        "Action"
+      ]
+    },
+    {
+      "id": "tholi-prema-katha",
+      "tmdbId": 1881182,
+      "title": "Tholi Prema Katha",
+      "type": "Movie",
+      "originalLanguage": "Telugu",
+      "platform": "OTT",
+      "releaseDate": "2026-12-18",
+      "poster": "https://image.tmdb.org/t/p/w500/8VG1tTPCcUqxcXM0DdZ6hIQ0sFt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/n9sf0ti3dsnoNdVrhBDaBT7gGQO.jpg",
+      "synopsis": "A couple on the same bus are caught in a crash after a diary slips from one of their hands. When the man wakes from a coma nearly a month later, the woman from his village acts as if she has never met him. As family pressure mounts and old memories clash with new suspicions, the truth behind the mystery slowly comes to light.",
+      "runtime": "",
+      "cast": [
+        {
+          "name": "Sathvik Varma",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/61GWgnQ3qTeULLhMHbdHVlZ2xg.jpg"
+        },
+        {
+          "name": "Annie Zaidi",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Pramodini Pammi",
+          "character": "saatha",
+          "photo": "https://image.tmdb.org/t/p/w185/5678celBmFlkvoaUbRf5fUnBNHx.jpg"
+        },
+        {
+          "name": "Tanikella Bharani",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/zRjr0F64Eznbliz1RvN9icj3Lq1.jpg"
+        },
+        {
+          "name": "Guru Charan",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Ravi Varma Adduri",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/uWlqKGOgjXj9YOAXKcAcuo2bimw.jpg"
+        }
+      ],
+      "genre": [
+        "Drama",
+        "Family",
+        "Romance",
+        "Music"
+      ]
+    },
+    {
+      "id": "chiranjeevi-s-megaverse",
+      "tmdbId": 340391,
+      "title": "Chiranjeevi's Megaverse",
+      "type": "Web Series",
+      "originalLanguage": "Telugu",
+      "platform": "Netflix",
+      "releaseDate": "2026-12-18",
+      "poster": "https://image.tmdb.org/t/p/w500/67MbrgXNABnxDLjlUnhuwZZ6sUJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/rWITTWzAFe71WanMicnz6tgdXaE.jpg",
+      "synopsis": "Megastar Chiranjeevi hosts icons across generations for candid conversations, then rewinds with AI companion Siru to the stories behind the headlines.",
+      "runtime": "1 Season(s)",
+      "cast": [
+        {
+          "name": "Chiranjeevi",
+          "character": "Self - Host",
+          "photo": "https://image.tmdb.org/t/p/w185/jRCxnhftb7NprH92cdfah8KoAHg.jpg"
+        }
+      ],
+      "genre": [
+        "Talk"
+      ]
+    },
+    {
+      "id": "love-scam-aur-dhokha-the-sukesh-chandrashekhar-story",
+      "tmdbId": 1852796,
+      "title": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story",
+      "type": "Movie",
+      "originalLanguage": "Hindi",
+      "platform": "Netflix",
+      "releaseDate": "2026-12-18",
+      "poster": "https://image.tmdb.org/t/p/w500/5xy8p1vZnBDIIAxT0Z6VBnV1Pbh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/8zJ7pMb4puV9ocJlrG0Y1yBD4y4.jpg",
+      "synopsis": "A love story, a ₹200-crore scam and a trail of broken trust. This documentary tracks the Sukesh Chandrashekhar case and a system that let him thrive.",
+      "runtime": "96 min",
+      "cast": [
+        {
+          "name": "Jacqueline Fernandez",
+          "character": "Self",
+          "photo": "https://image.tmdb.org/t/p/w185/h5RzNa2MHi4rmXvD1CbFFL9JXTk.jpg"
+        }
+      ],
+      "genre": [
+        "Documentary",
+        "Crime"
+      ]
+    },
+    {
+      "id": "tera-hone-wala-hoon",
+      "tmdbId": 345921,
+      "title": "Tera Hone Wala Hoon",
+      "type": "Web Series",
+      "originalLanguage": "Hindi",
+      "platform": "OTT",
+      "releaseDate": "2026-12-18",
+      "poster": "",
+      "backdrop": "",
+      "synopsis": "Some stories are not just about finding someone; they are about discovering emotions, facing realities, and understanding the connections that change our lives forever.",
+      "runtime": "1 Season(s)",
+      "cast": []
+    },
+    {
+      "id": "kuruppinte-kuzhimadam",
+      "tmdbId": 1883308,
+      "title": "Kuruppinte Kuzhimadam",
+      "type": "Movie",
+      "originalLanguage": "Malayalam",
+      "platform": "OTT",
+      "releaseDate": "2026-12-18",
+      "poster": "https://image.tmdb.org/t/p/w500/6z1fj4fqRqq3QASV2zMYTx40Glq.jpg",
+      "backdrop": "",
+      "synopsis": "",
+      "runtime": "",
+      "cast": [
+        {
+          "name": "Nazar Latheef",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Asha Murali",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Neha Akhil",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Jayashankar",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/hv6G1xpYjROtovmIieNw9VQ4iPz.jpg"
+        },
+        {
+          "name": "Sudhi Koppa",
+          "character": "Venu",
+          "photo": "https://image.tmdb.org/t/p/w185/h1Tvm7G2tuSLef3hCNdBZmBc3pe.jpg"
+        },
+        {
+          "name": "Alencier Ley Lopez",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/gWammRTzSJiyK9TROHWkoM9AqzS.jpg"
+        },
+        {
+          "name": "Pramod Veliyanad",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/ny9jQwPULaSUesCQBWWherDq7dd.jpg"
+        },
+        {
+          "name": "Nithin Thomas",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/5WwwFgOAaKyOtLsuEXow1MtjQyU.jpg"
+        }
+      ],
+      "genre": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "love-bite",
+      "tmdbId": 1675315,
+      "title": "Love Bite",
+      "type": "Movie",
+      "originalLanguage": "Tamil",
+      "platform": "OTT",
+      "releaseDate": "2026-12-18",
+      "poster": "https://image.tmdb.org/t/p/w500/mgCiVla1zKYB7AUuBF0vZOtdNkc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/rs5htsauP2Ht274fKOiaIqITJuu.jpg",
+      "synopsis": "An ancient virus sparks a zombie outbreak in the village of Kadiyur, pushing everyday locals including Kathir and Amirtha into chaotic survival.",
+      "runtime": "141 min",
+      "cast": [
+        {
+          "name": "Santhanam",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/6OoqLm0jzC1Ko6jMGdIJrVWM9nk.jpg"
+        },
+        {
+          "name": "Aparna Das",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/eLcg4bZfNVOW0h0T7AWonpSpu3g.jpg"
+        },
+        {
+          "name": "Anandaraj",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/gZxzckfurzV0oQOME8b1ATNoMHD.jpg"
+        },
+        {
+          "name": "Rajendran",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/jgIYDgHQVg1ZPbpK1P2r51W3G7M.jpg"
+        },
+        {
+          "name": "VTV Ganesh",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/5JomvpPx6PrExYcZAbHM1MoHjoZ.jpg"
+        },
+        {
+          "name": "Redin Kingsley",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/JX9ukTnXCNBlsbQeHGY85qf3du.jpg"
+        },
+        {
+          "name": "Adithya Kathir",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/yLg6XTpKRra164XLYypPlnn0owR.jpg"
+        },
+        {
+          "name": "Bjorn Surrao",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/6hduPM0sHGKMhgBgqGg0bPPC1Fr.jpg"
+        }
+      ],
+      "genre": [
+        "Horror",
+        "Comedy"
+      ]
+    },
+    {
+      "id": "dune-part-three",
+      "tmdbId": 1170608,
+      "title": "Dune: Part Three",
+      "type": "Movie",
+      "originalLanguage": "English",
+      "platform": "OTT",
+      "releaseDate": "2026-12-18",
+      "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "runtime": "151 min",
+      "cast": [
+        {
+          "name": "Timothée Chalamet",
+          "character": "Paul Atreides",
+          "photo": "https://image.tmdb.org/t/p/w185/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+        },
+        {
+          "name": "Zendaya",
+          "character": "Chani",
+          "photo": "https://image.tmdb.org/t/p/w185/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
+        },
+        {
+          "name": "Jason Momoa",
+          "character": "Hayt / Duncan Idaho",
+          "photo": "https://image.tmdb.org/t/p/w185/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg"
+        },
+        {
+          "name": "Florence Pugh",
+          "character": "Empress Irulan",
+          "photo": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+        },
+        {
+          "name": "Anya Taylor-Joy",
+          "character": "Alia Atreides",
+          "photo": "https://image.tmdb.org/t/p/w185/jxAbDJWvz4p1hoFpJYG5vY2dQmq.jpg"
+        },
+        {
+          "name": "Robert Pattinson",
+          "character": "Scytale",
+          "photo": "https://image.tmdb.org/t/p/w185/cyzRERgdQO1qXDRN8vWnaDXdIi4.jpg"
+        },
+        {
+          "name": "Dave Whitehead",
+          "character": "Guild Navigator (voice)",
+          "photo": "https://image.tmdb.org/t/p/w185/gz9c12TKVvIyAxnDZXic6JGxoVg.jpg"
+        },
+        {
+          "name": "Ida Brooke",
+          "character": "Ghanima",
+          "photo": "https://image.tmdb.org/t/p/w185/e9kGzuYnYRMvRcPo0tBmIV2Phhy.jpg"
+        }
+      ],
+      "tagline": "The epic conclusion.",
+      "genre": [
+        "Science Fiction",
+        "Drama",
+        "Action"
+      ]
+    },
+    {
+      "id": "frisco-king",
+      "tmdbId": 296244,
+      "title": "Frisco King",
+      "type": "Web Series",
+      "originalLanguage": "English",
+      "platform": "JioHotstar",
+      "releaseDate": "2026-12-18",
+      "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "synopsis": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "runtime": "1 Season(s)",
+      "cast": [
+        {
+          "name": "Samuel L. Jackson",
+          "character": "Russell Lee Washington Jr.",
+          "photo": "https://image.tmdb.org/t/p/w185/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg"
+        },
+        {
+          "name": "Asa Germann",
+          "character": "Teddy",
+          "photo": "https://image.tmdb.org/t/p/w185/ggtAKelkVGw5jAhcuZDN5QA2ntI.jpg"
+        },
+        {
+          "name": "Kai Caster",
+          "character": "Keith",
+          "photo": "https://image.tmdb.org/t/p/w185/nxsuGKOCMt76OetH6J0txStYGjY.jpg"
+        },
+        {
+          "name": "Savanna Gann",
+          "character": "Avery",
+          "photo": "https://image.tmdb.org/t/p/w185/blu3hhK2fV0XOjcm4Lq7d7LsG0Z.jpg"
+        },
+        {
+          "name": "Lilah Pate",
+          "character": "London",
+          "photo": "https://image.tmdb.org/t/p/w185/3b7iVk86SRKrOL0FETBUVf6AKIl.jpg"
+        }
+      ],
+      "tagline": "All hail the new king.",
+      "genre": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ]
+    },
+    {
+      "id": "chor-nikal-ke-bhaga-2",
+      "tmdbId": 1417487,
+      "title": "Chor Nikal Ke Bhaga 2",
+      "type": "Movie",
+      "originalLanguage": "Hindi",
+      "platform": "Netflix",
+      "releaseDate": "2026-12-17",
+      "poster": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+      "synopsis": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+      "runtime": "113 min",
+      "cast": [
+        {
+          "name": "Yami Gautam Dhar",
+          "character": "Neha Grover",
+          "photo": "https://image.tmdb.org/t/p/w185/wQwYuofypdW7JnglmyFbeWKu33j.jpg"
+        },
+        {
+          "name": "Sunny Kaushal",
+          "character": "Ankit Sethi",
+          "photo": "https://image.tmdb.org/t/p/w185/joZ9wth0ize3hZonqv7zuSmF8gZ.jpg"
+        },
+        {
+          "name": "Shreyaa Chaudhry",
+          "character": "Farah Bin Rosnah",
+          "photo": "https://image.tmdb.org/t/p/w185/ciPWWyNxfqw5rkO7t5YxqbwVWNO.jpg"
+        },
+        {
+          "name": "Sharad Kelkar",
+          "character": "Parvez Shaikh",
+          "photo": "https://image.tmdb.org/t/p/w185/9UWI0fQUW5JRCS4tOb2w4ugmgJ2.jpg"
+        },
+        {
+          "name": "Indraneil Sengupta",
+          "character": "Sudhanshu Roy",
+          "photo": "https://image.tmdb.org/t/p/w185/vjigFQVRuIHMd6ztGsR0jeDAT92.jpg"
+        },
+        {
+          "name": "Shruti Pandey",
+          "character": "Sreeja Roy",
+          "photo": "https://image.tmdb.org/t/p/w185/dYFACuRuX8840LIXRdZj4JJhcoh.jpg"
+        },
+        {
+          "name": "Mark Bennington",
+          "character": "ICB Chief Ridlock",
+          "photo": "https://image.tmdb.org/t/p/w185/kr1Nv0Q2cZEO4wVRFrUzdoXtM01.jpg"
+        },
+        {
+          "name": "Dhanisha Bhavsar",
+          "character": "Nupur Roy",
+          "photo": ""
+        }
+      ],
+      "genre": [
+        "Action",
+        "Drama"
+      ]
+    },
+    {
+      "id": "avengers-doomsday",
+      "tmdbId": 1003596,
+      "title": "Avengers: Doomsday",
+      "type": "Movie",
+      "originalLanguage": "English",
+      "platform": "OTT",
+      "releaseDate": "2026-12-17",
+      "poster": "https://image.tmdb.org/t/p/w500/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "runtime": "152 min",
+      "cast": [
+        {
+          "name": "Robert Downey Jr.",
+          "character": "Victor von Doom",
+          "photo": "https://image.tmdb.org/t/p/w185/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
+        },
+        {
+          "name": "Chris Evans",
+          "character": "Steve Rogers",
+          "photo": "https://image.tmdb.org/t/p/w185/3bOGNsHlrswhyW79uvIHH1V43JI.jpg"
+        },
+        {
+          "name": "Chris Hemsworth",
+          "character": "Thor",
+          "photo": "https://image.tmdb.org/t/p/w185/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg"
+        },
+        {
+          "name": "Pedro Pascal",
+          "character": "Reed Richards / Mr. Fantastic",
+          "photo": "https://image.tmdb.org/t/p/w185/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
+        },
+        {
+          "name": "Paul Rudd",
+          "character": "Scott Lang / Ant-Man",
+          "photo": "https://image.tmdb.org/t/p/w185/6jtwNOLKy0LdsRAKwZqgYMAfd5n.jpg"
+        },
+        {
+          "name": "Anthony Mackie",
+          "character": "Sam Wilson / Captain America",
+          "photo": "https://image.tmdb.org/t/p/w185/vecvTm7SimizluJkyIwBxeLbvRm.jpg"
+        },
+        {
+          "name": "Florence Pugh",
+          "character": "Yelena Belova",
+          "photo": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+        },
+        {
+          "name": "Vanessa Kirby",
+          "character": "Sue Storm / Invisible Woman",
+          "photo": "https://image.tmdb.org/t/p/w185/a8a9U00KL2JJkkekzhNnueIGKKF.jpg"
+        }
+      ],
+      "tagline": "Meet your doom.",
+      "genre": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "unaccustomed-earth",
+      "tmdbId": 289729,
+      "title": "Unaccustomed Earth",
+      "type": "Web Series",
+      "originalLanguage": "English",
+      "platform": "Netflix",
+      "releaseDate": "2026-12-17",
+      "poster": "https://image.tmdb.org/t/p/w500/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/2W6rxhgnn4aG8zyIcUK1FUHcCC5.jpg",
+      "synopsis": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
+      "runtime": "1 Season(s)",
+      "cast": [
+        {
+          "name": "Freida Pinto",
+          "character": "Parul Chaudhury",
+          "photo": "https://image.tmdb.org/t/p/w185/tub18dfDNMxlempVIuPXh8fmZVs.jpg"
+        },
+        {
+          "name": "Siddharth",
+          "character": "Amit",
+          "photo": "https://image.tmdb.org/t/p/w185/9XrTuJp9lnB1rsBPzTaoXdp1ig8.jpg"
+        },
+        {
+          "name": "Indraneil Sengupta",
+          "character": "Jai",
+          "photo": "https://image.tmdb.org/t/p/w185/vjigFQVRuIHMd6ztGsR0jeDAT92.jpg"
+        },
+        {
+          "name": "Parveen Kaur",
+          "character": "Nina",
+          "photo": "https://image.tmdb.org/t/p/w185/cWhTfiVgxh526JPusxGOPa4cqkE.jpg"
+        },
+        {
+          "name": "Sarayu Blue",
+          "character": "Ruma",
+          "photo": "https://image.tmdb.org/t/p/w185/zW1G9wSJ03iaSDToFxkMJaqGZLs.jpg"
+        },
+        {
+          "name": "Justin Bartha",
+          "character": "Adam",
+          "photo": "https://image.tmdb.org/t/p/w185/AalKjN8nR8RZ8g6ZdWV2smnQq4d.jpg"
+        },
+        {
+          "name": "Adi Roy",
+          "character": "Kaushik",
+          "photo": "https://image.tmdb.org/t/p/w185/rSAxA9tJluPEWevY9vzbTwRM4UN.jpg"
+        },
+        {
+          "name": "Iyla Sundarsingh McKaig",
+          "character": "Hema",
+          "photo": "https://image.tmdb.org/t/p/w185/lIIpRkIyF3jues0rt9Bbk2iDo0U.jpg"
+        }
+      ],
+      "tagline": "What we inherit. What we choose. What we must let go.",
+      "genre": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "ot-8-mrityulok",
+      "tmdbId": 345917,
+      "title": "OT-8 Mrityulok",
+      "type": "Web Series",
+      "originalLanguage": "Hindi",
+      "platform": "OTT",
+      "releaseDate": "2026-12-16",
+      "poster": "https://image.tmdb.org/t/p/w500/b6CFckbpE61p3fpaRwyhGn7mVKX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/oY8wFdCAYrMLXO6WsMyHr1lJPhe.jpg",
+      "synopsis": "In Season 1, Gopi infiltrates City Hospital as a ward boy to hunt down the five masked doctors who murdered his sister Jyoti inside OT-8. Caught between rival surgeons, political kingpins, and a lethal designer drug network, Gopi manipulates allies and enemies alike to dismantle the syndicate and expose the final killer.",
+      "runtime": "1 Season(s)",
+      "cast": [
+        {
+          "name": "Dhaval Thakur",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Khushi Misra",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Twinkle Arora",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/2iY4i4w1YnR1HWxcdl4TRvJA1mk.jpg"
+        },
+        {
+          "name": "Chetan Hansraj",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Akshay Anand",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/ju8Q7tSqBRZYSvsavd3Lm3Y7d6U.jpg"
+        },
+        {
+          "name": "Shakti Kumar",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Deepak Qazir",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/5Cz3QE0iy81nX4pyp3VyqM7d8JZ.jpg"
+        }
+      ],
+      "genre": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "domestic-circus",
+      "tmdbId": 1775689,
+      "title": "Domestic Circus",
+      "type": "Movie",
+      "originalLanguage": "Malayalam",
+      "platform": "OTT",
+      "releaseDate": "2026-12-16",
+      "poster": "https://image.tmdb.org/t/p/w500/5gKzsevYA8YZKzclqD3QcMsUuIp.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/vimmbMLeBsDoFLBNWfVmvTGEH4n.jpg",
+      "synopsis": "Domestic Circus: A seemingly small argument between a married couple over the sale of their flat sets off a chain of events that reverberates through the lives of various individuals, illustrating the profound interconnectedness of our actions.",
+      "runtime": "92 min",
+      "cast": [
+        {
+          "name": "Anoop Mohandas",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/qR3ppAgjqfwhTUL6UNFAeTc4e4g.jpg"
+        },
+        {
+          "name": "Jitin Puthanchery",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/pWuP8zXu4554yLpryGE6DPIr6ev.jpg"
+        },
+        {
+          "name": "Prashant Madhavan",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Noorudheen Ali Ahamed",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/fNBefjQ5WMq6LeBSRuty8JKv1zv.jpg"
+        },
+        {
+          "name": "Devaki Bhagi",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Kenshin",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/28rTT4JLfPXfz8om9LraKXn1tw7.jpg"
+        },
+        {
+          "name": "Pradeep Kumar",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Ajay Ajikumar",
+          "character": "",
+          "photo": ""
+        }
+      ],
+      "genre": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "mosco",
+      "tmdbId": 1825240,
+      "title": "Mosco",
+      "type": "Movie",
+      "originalLanguage": "Malayalam",
+      "platform": "OTT",
+      "releaseDate": "2026-12-16",
+      "poster": "https://image.tmdb.org/t/p/w500/6dFEeewrXBnhhGFufBKElcMvqcI.jpg",
+      "backdrop": "",
+      "synopsis": "",
+      "runtime": "",
+      "cast": [],
+      "genre": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "give-me-some-sugah",
+      "tmdbId": 1559982,
+      "title": "Give Me Some Sugah",
+      "type": "Movie",
+      "originalLanguage": "English",
+      "platform": "Netflix",
+      "releaseDate": "2026-12-16",
+      "poster": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "synopsis": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+      "runtime": "99 min",
+      "cast": [
+        {
+          "name": "Taraji P. Henson",
+          "character": "Lenore Lindsey",
+          "photo": "https://image.tmdb.org/t/p/w185/jUU2X9mDwJaAniEmJOfvImBS9qb.jpg"
+        },
+        {
+          "name": "Joey Bada$$",
+          "character": "Vamarr Hunter",
+          "photo": "https://image.tmdb.org/t/p/w185/uwT51NJL2Dnx03p7wGKlkzdsUkp.jpg"
+        },
+        {
+          "name": "Aunjanue Ellis-Taylor",
+          "character": "Angie",
+          "photo": "https://image.tmdb.org/t/p/w185/e54DfgDyS67xdtomYODFule6Ofa.jpg"
+        },
+        {
+          "name": "Russell Hornsby",
+          "character": "Robert",
+          "photo": "https://image.tmdb.org/t/p/w185/lA2XCK2GgwVoboX3NskkKp5rxOF.jpg"
+        },
+        {
+          "name": "Tasha Smith",
+          "character": "Toni",
+          "photo": "https://image.tmdb.org/t/p/w185/viJnHL3BjQ5oqisXklQWGlh29Hx.jpg"
+        },
+        {
+          "name": "DeVon Franklin",
+          "character": "Eric Johnson",
+          "photo": "https://image.tmdb.org/t/p/w185/4thAI3Sz2vVcLvryCBFTbfQspOH.jpg"
+        },
+        {
+          "name": "Alexis Louder",
+          "character": "Monique",
+          "photo": "https://image.tmdb.org/t/p/w185/fCLuN1yyzMYPIuw7WndyYQ02cfv.jpg"
+        },
+        {
+          "name": "Semaj Prather",
+          "character": "Mayson",
+          "photo": ""
+        }
+      ],
+      "tagline": "Based on the inspiring true story.",
+      "genre": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "rivo-rukaiah",
+      "tmdbId": 1825229,
+      "title": "Rivo Rukaiah",
+      "type": "Movie",
+      "originalLanguage": "Malayalam",
+      "platform": "OTT",
+      "releaseDate": "2026-12-14",
+      "poster": "https://image.tmdb.org/t/p/w500/1XeFmXmAsbtpOywLz5vmlz9vgEw.jpg",
+      "backdrop": "",
+      "synopsis": "RIVO: RUkiyah follows a single day in the life of Rukiyah , a young woman working as a driver for RIVO, an online taxi and ride-hailing service. From the early hours of the morning until late at night, she drives through the city, picking up passengers and taking them to their destinations. But every ride becomes more than just a journey. Each passenger brings with them a different story, attitude, desire, and perception of society, gradually revealing the many faces of the world.",
+      "runtime": "",
+      "cast": [],
+      "genre": [
+        "Drama"
+      ]
+    },
+    {
+      "id": "kireedam",
+      "tmdbId": 341964,
+      "title": "Kireedam",
+      "type": "Web Series",
+      "originalLanguage": "Malayalam",
+      "platform": "OTT",
+      "releaseDate": "2026-12-14",
+      "poster": "https://image.tmdb.org/t/p/w500/u4PzCIWiuGk8sKDVavJhZIaOwcE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/eRxNGAHRV3OVTZnoDMRFcZYv9kO.jpg",
+      "synopsis": "",
+      "runtime": "1 Season(s)",
+      "cast": [
+        {
+          "name": "Abhai",
+          "character": "Joy",
+          "photo": ""
+        },
+        {
+          "name": "Malavika madhavu",
+          "character": "",
+          "photo": ""
+        }
+      ],
+      "tagline": "Vilkkappetta Swapnangal"
+    },
+    {
+      "id": "madam-police",
+      "tmdbId": 339001,
+      "title": "Madam Police",
+      "type": "Web Series",
+      "originalLanguage": "Tamil",
+      "platform": "Sonyliv Amazon Channel",
+      "releaseDate": "2026-12-14",
+      "poster": "https://image.tmdb.org/t/p/w500/dP8af4b7nCb1TK7utlp7MvhYl8q.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/oFX68k3mtNZx7Zrm8zmnJASrdg7.jpg",
+      "synopsis": "Meet the silly and strict cops of Maddam Police as they crack cases their own way.",
+      "runtime": "1 Season(s)",
+      "cast": [
+        {
+          "name": "Divya Ganesh",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/jgYw97BsB1H1IckLqU5DlooJ5wV.jpg"
+        },
+        {
+          "name": "Sreethu Krishnan",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/crUgSWTDSfuEqHufip62mMCgFET.jpg"
+        },
+        {
+          "name": "Premika sekar",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/ejzVi4AMtWqkluz5ASrnTVDb228.jpg"
+        },
+        {
+          "name": "Deepan Selvam",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Tamizh Arasan",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "M. Soundarya Saravanan",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/cOa5w5K1wHaxqkpanAllPX54BLq.jpg"
+        }
+      ],
+      "genre": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ]
+    },
+    {
+      "id": "narayan-pustika-2-endless",
+      "tmdbId": 951687,
+      "title": "Narayan Pustika 2 - Endless",
+      "type": "Movie",
+      "originalLanguage": "Hindi",
+      "platform": "OTT",
+      "releaseDate": "2026-12-08",
+      "poster": "",
+      "backdrop": "",
+      "synopsis": "This movie is the second part of the Narayana Pustika trilogy. In which there is a description of the troubles arising from the opening of the unimaginable door revealed by the great sages.",
+      "runtime": "201 min",
+      "cast": [],
+      "tagline": "Unrevealed The Revealed Unknown Energy What is open by the unimaginable door"
     }
   ]
 }
