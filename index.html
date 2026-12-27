@@ -1,25 +1,209 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="liquid">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Harshith's OTT Tracker</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #07070c;
-      --text: #f5f5f7;
-      --muted: rgba(245, 245, 247, 0.65);
-      --glass-bg: rgba(255, 255, 255, 0.08);
-      --glass-border: rgba(255, 255, 255, 0.18);
-      --glass-highlight: rgba(255, 255, 255, 0.28);
-      --accent: #a78bfa;
-      --accent-2: #60a5fa;
-      --card-radius: 18px;
+<script>
+    const STORAGE_KEY = "harshiths_ott_tracker_states";
+    let releases = [];
+    let todayDateIso = new Date().toISOString().slice(0, 10);
+    let activeTab = "today";
+    let activeLang = "All";
+    let selectedItem = null;
+    let userStates = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+
+    function saveStates() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(userStates));
     }
-    [data-theme="dark"] {
-      --bg: #0b0b0f;
-      --glass-bg: rgba(22, 22, 30, 0.92);
-      --glass-border: rgba(255, 255, 255, 0.
+
+    function toggleTheme() {
+      const html = document.documentElement;
+      const next = html.getAttribute("data-theme") === "liquid" ? "dark" : "liquid";
+      html.setAttribute("data-theme", next);
+      document.getElementById("themeToggle").textContent = next === "liquid" ? "Glass" : "Dark";
+    }
+
+    function setTab(tab) {
+      activeTab = tab;
+      document.querySelectorAll("[data-tab]").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+      render();
+    }
+
+    document.querySelectorAll("[data-tab]").forEach(btn => {
+      btn.addEventListener("click", () => setTab(btn.dataset.tab));
+    });
+
+    document.querySelectorAll("[data-lang]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeLang = btn.dataset.lang;
+        document.querySelectorAll("[data-lang]").forEach(b => b.classList.toggle("active", b.dataset.lang === activeLang));
+        render();
+      });
+    });
+
+    function getFriThuRange(dateStr) {
+      const d = new Date(dateStr + "T00:00:00");
+      if (isNaN(d)) return "Upcoming";
+      const day = d.getDay();
+      const diffToFri = (day + 2) % 7;
+      const fri = new Date(d);
+      fri.setDate(d.getDate() - diffToFri);
+      const thu = new Date(fri);
+      thu.setDate(fri.getDate() + 6);
+      const fmt = x => x.toLocaleDateString("en-IN", { day: "numeric", month: "short" });
+      return `${fmt(fri)} – ${fmt(thu)}`;
+    }
+
+    function renderCard(item) {
+      const posterHtml = item.poster
+        ? `<img src="${item.poster}" alt="${item.title}" loading="lazy" />`
+        : `<div class="poster-fallback"><span>${item.title}</span></div>`;
+      const badgeText = item.releaseDate === todayDateIso ? "TODAY" : (item.platform || "OTT");
+      return `
+        <div class="card" onclick='openModal(${JSON.stringify(item.id)})'>
+          <div class="poster-wrap">
+            ${posterHtml}
+            <div class="poster-badge">${badgeText}</div>
+          </div>
+          <div class="card-title">${item.title}</div>
+          <div class="card-meta">${item.originalLanguage} · ${item.platform || "OTT"} · ${item.releaseDate || ""}</div>
+        </div>
+      `;
+    }
+
+    function render() {
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+
+      let list = releases.filter(r => {
+        if (activeLang !== "All" && r.originalLanguage !== activeLang) return false;
+        if (q) {
+          const hay = `${r.title} ${r.platform} ${r.originalLanguage} ${(r.cast||[]).map(c=>c.name).join(" ")}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        if (activeTab === "movies" && r.type !== "Movie") return false;
+        if (activeTab === "series" && r.type !== "Web Series") return false;
+        if (activeTab === "watchlist") {
+          const st = userStates[r.id];
+          if (!st || (!st.saved && !st.watched)) return false;
+        }
+        return true;
+      });
+
+      const content = document.getElementById("content");
+      document.getElementById("resultCount").textContent = `${list.length} title(s)`;
+
+      if (activeTab === "today") {
+        const todays = list.filter(r => r.releaseDate === todayDateIso || r.isToday);
+        const recent = list.filter(r => !(r.releaseDate === todayDateIso || r.isToday)).slice(0, 24);
+        content.innerHTML =
+          `<div class="section-title">Today's Releases (${todayDateIso}) <span>${todays.length}</span></div>` +
+          (todays.length
+            ? `<div class="grid">${todays.map(renderCard).join("")}</div>`
+            : `<div class="card-meta" style="margin-bottom:16px;">No new verified OTT drops dated ${todayDateIso} yet — the updater checks 5x daily. Showing latest confirmed releases below.</div>`) +
+          `<div class="section-title">Latest Verified OTT Releases <span>${recent.length}</span></div>` +
+          `<div class="grid">${recent.map(renderCard).join("")}</div>`;
+        return;
+      }
+
+      if (activeTab === "weekly") {
+        const groups = {};
+        list.forEach(r => {
+          const key = getFriThuRange(r.releaseDate);
+          (groups[key] = groups[key] || []).push(r);
+        });
+        content.innerHTML = Object.entries(groups).map(([week, items]) =>
+          `<div class="section-title">${week} <span>${items.length}</span></div><div class="grid">${items.map(renderCard).join("")}</div>`
+        ).join("");
+        return;
+      }
+
+      content.innerHTML = `<div class="grid">${list.map(renderCard).join("")}</div>`;
+    }
+
+    function openModal(id) {
+      selectedItem = releases.find(r => r.id === id);
+      if (!selectedItem) return;
+
+      const hero = document.getElementById("modalHero");
+      hero.style.backgroundImage = selectedItem.backdrop || selectedItem.poster
+        ? `url('${selectedItem.backdrop || selectedItem.poster}')`
+        : "linear-gradient(135deg, #4f46e5, #db2777)";
+
+      document.getElementById("modalTitle").textContent = selectedItem.title;
+      document.getElementById("modalTags").innerHTML = [
+        selectedItem.originalLanguage,
+        selectedItem.type,
+        selectedItem.platform,
+        selectedItem.releaseDate,
+        selectedItem.runtime
+      ].filter(Boolean).map(t => `<span class="glass-pill">${t}</span>`).join("");
+
+      document.getElementById("modalSynopsis").textContent =
+        selectedItem.synopsis || "Synopsis will populate automatically on the next TMDB sync.";
+
+      updateModalButtons();
+
+      const castGrid = document.getElementById("castGrid");
+      const castBtn = document.getElementById("revealCastBtn");
+      castGrid.hidden = true;
+      castBtn.textContent = "Reveal Cast";
+
+      if (selectedItem.cast && selectedItem.cast.length) {
+        castBtn.style.display = "inline-flex";
+        castGrid.innerHTML = selectedItem.cast.map(c => `
+          <div class="cast-card">
+            ${c.photo ? `<img src="${c.photo}" alt="${c.name}" loading="lazy" />` : ""}
+            <div>
+              <div class="cast-name">${c.name}</div>
+              <div class="cast-role">${c.character || ""}</div>
+            </div>
+          </div>
+        `).join("");
+      } else {
+        castBtn.style.display = "none";
+      }
+
+      document.getElementById("modalBackdrop").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("modalBackdrop").classList.remove("open");
+    }
+
+    function toggleCast() {
+      const grid = document.getElementById("castGrid");
+      const btn = document.getElementById("revealCastBtn");
+      const willShow = grid.hidden;
+      grid.hidden = !willShow;
+      btn.textContent = willShow ? "Hide Cast" : "Reveal Cast";
+    }
+
+    function updateModalButtons() {
+      if (!selectedItem) return;
+      const st = userStates[selectedItem.id] || { saved: false, watched: false };
+      const wlBtn = document.getElementById("modalWatchlistBtn");
+      const wdBtn = document.getElementById("modalWatchedBtn");
+      wlBtn.textContent = st.saved ? "In Watchlist" : "+ Watchlist";
+      wdBtn.textContent = st.watched ? "✓ Watched" : "Mark Watched";
+      wlBtn.onclick = () => {
+        userStates[selectedItem.id] = { ...st, saved: !st.saved };
+        saveStates(); updateModalButtons(); render();
+      };
+      wdBtn.onclick = () => {
+        userStates[selectedItem.id] = { ...st, watched: !st.watched };
+        saveStates(); updateModalButtons(); render();
+      };
+    }
+
+    async function loadLiveCatalog() {
+      try {
+        const res = await fetch(`./releases.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("releases.json not found");
+        const data = await res.json();
+        releases = data.releases || [];
+        if (data.todayDate) todayDateIso = data.todayDate;
+        const dt = data.lastUpdated ? new Date(data.lastUpdated).toLocaleString("en-IN") : "Just now";
+        document.getElementById("lastUpdated").textContent = `Updated: ${dt}`;
+      } catch (e) {
+        document.getElementById("lastUpdated").textContent = "Run Daily OTT Update workflow to load live data";
+      }
+      render();
+    }
+
+    loadLiveCatalog();
+  </script>
