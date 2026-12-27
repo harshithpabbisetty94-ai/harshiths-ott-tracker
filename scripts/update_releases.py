@@ -10,6 +10,7 @@ DATA_FILE = Path("releases.json")
 TMDB_KEY = os.environ.get("TMDB_API_KEY", "").strip()
 IMG_BASE = "https://image.tmdb.org/t/p"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+APPLE_TV_PROVIDER_ID = "350"  # Apple TV+ subscription in TMDB
 
 LANG_MAP = {
     "te": "Telugu",
@@ -62,7 +63,6 @@ def resolve_best_match(title, expected_year):
                 date_str = r.get("release_date") or r.get("first_air_date") or ""
                 r_year = int(date_str[:4]) if date_str[:4].isdigit() else 0
                 year_diff = abs(r_year - expected_year) if (r_year and expected_year) else 99
-                # Prefer exact/close year match, then popularity
                 score = (year_diff * 1000) - r.get("popularity", 0)
                 candidates.append((score, media_type, r["id"], r_year))
         except Exception:
@@ -141,6 +141,68 @@ def discover_window(existing_ids, existing_titles, start_date, end_date, label):
     return discovered
 
 
+def discover_apple_tv(existing_ids, existing_titles, start_date, end_date):
+    """Dedicated pass for Apple TV+ Originals & streaming releases in India."""
+    if not TMDB_KEY:
+        return []
+
+    discovered = []
+    for media_type, type_label, date_key, title_key in (
+        ("movie", "Movie", "primary_release_date", "title"),
+        ("tv", "Web Series", "first_air_date", "name"),
+    ):
+        try:
+            results = tmdb_get(
+                f"/discover/{media_type}",
+                {
+                    "watch_region": "IN",
+                    "with_watch_providers": APPLE_TV_PROVIDER_ID,
+                    "with_watch_monetization_types": "flatrate",
+                    f"{date_key}.gte": start_date,
+                    f"{date_key}.lte": end_date,
+                    "sort_by": f"{date_key}.desc",
+                    "include_adult": "false",
+                    "page": 1,
+                },
+            ).get("results", [])
+
+            for r in results[:10]:
+                title = (r.get(title_key) or "").strip()
+                if not title or title.lower() in existing_titles:
+                    continue
+                item_id = slugify(title)
+                if item_id in existing_ids:
+                    continue
+
+                rel_date = r.get("release_date") or r.get("first_air_date") or end_date
+                lang_code = r.get("original_language", "en")
+                discovered.append(
+                    {
+                        "id": item_id,
+                        "tmdbId": r["id"],
+                        "mediaType": media_type,
+                        "title": title,
+                        "type": type_label,
+                        "originalLanguage": LANG_MAP.get(lang_code, "English"),
+                        "platform": "Apple TV+",
+                        "releaseDate": rel_date,
+                        "isToday": rel_date == end_date,
+                        "poster": "",
+                        "backdrop": "",
+                        "synopsis": "",
+                        "runtime": "",
+                        "cast": [],
+                    }
+                )
+                existing_ids.add(item_id)
+                existing_titles.add(title.lower())
+        except Exception as exc:
+            print(f"[apple_tv] Discover {media_type} failed: {exc}")
+
+    print(f"[apple_tv] Discovered {len(discovered)} Apple TV+ releases.")
+    return discovered
+
+
 def enrich_and_verify(item):
     """Verify TMDB match (by year across movie+TV), refresh platform, and enrich metadata."""
     if not TMDB_KEY:
@@ -153,7 +215,6 @@ def enrich_and_verify(item):
     media_type = item.get("mediaType")
     tmdb_id = item.get("tmdbId")
 
-    # Resolve or re-verify if missing ID/type
     if not tmdb_id or not media_type:
         media_type, tmdb_id = resolve_best_match(title, expected_year)
         if not tmdb_id:
@@ -168,7 +229,7 @@ def enrich_and_verify(item):
             f"/{media_type}/{tmdb_id}", {"append_to_response": "credits"}
         )
 
-        # Self-heal: if stored match year is way off (>2 yrs), re-resolve across movie+tv
+        # Self-heal if stored match year is off by >2 years
         actual_date = details.get("release_date") or details.get("first_air_date") or ""
         actual_year = int(actual_date[:4]) if actual_date[:4].isdigit() else 0
         if expected_year and actual_year and abs(actual_year - expected_year) > 2:
@@ -195,7 +256,6 @@ def enrich_and_verify(item):
         elif details.get("number_of_seasons"):
             item["runtime"] = f"{details['number_of_seasons']} Season(s)"
 
-        # Always refresh platform from TMDB India watch providers if available
         live_provider = get_watch_provider(media_type, tmdb_id)
         if live_provider:
             item["platform"] = live_provider
@@ -233,7 +293,6 @@ def main():
     today_iso = today_ist.isoformat()
     start_30d = (today_ist - datetime.timedelta(days=30)).isoformat()
 
-    # Keep only already-released titles with a platform
     releases = [
         r
         for r in data.get("releases", [])
@@ -252,8 +311,12 @@ def main():
     releases.extend(
         discover_window(existing_ids, existing_titles, start_30d, today_iso, "recent")
     )
+    # 3. Dedicated Apple TV+ pass
+    releases.extend(
+        discover_apple_tv(existing_ids, existing_titles, start_30d, today_iso)
+    )
 
-    # 3. Verify & enrich every item (self-heals wrong movie/TV matches & stale platforms)
+    # 4. Verify & enrich every item
     for i, item in enumerate(releases):
         item["isToday"] = item.get("releaseDate") == today_iso
         releases[i] = enrich_and_verify(item)
