@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="liquid">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -19,12 +19,6 @@
       --accent-2: #60a5fa;
       --card-radius: 18px;
     }
-    [data-theme="dark"] {
-      --bg: #0b0b0f;
-      --glass-bg: rgba(22, 22, 30, 0.92);
-      --glass-border: rgba(255, 255, 255, 0.09);
-      --glass-highlight: rgba(255, 255, 255, 0.05);
-    }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -43,9 +37,7 @@
       z-index: -1;
       overflow: hidden;
       pointer-events: none;
-      transition: opacity 0.4s ease;
     }
-    [data-theme="dark"] .aurora-bg { opacity: 0.15; }
     .orb {
       position: absolute;
       border-radius: 50%;
@@ -68,7 +60,7 @@
       z-index: 100;
       display: flex;
       align-items: center;
-      justify-content: space-between;
+      justify-content: center;
       padding: 0 16px;
       background: rgba(12, 12, 18, 0.52);
       backdrop-filter: blur(26px) saturate(180%);
@@ -76,9 +68,6 @@
       border-bottom: 1px solid var(--glass-border);
     }
     .brand-center {
-      position: absolute;
-      left: 50%;
-      transform: translateX(-50%);
       display: inline-flex;
       align-items: center;
       gap: 9px;
@@ -87,7 +76,6 @@
     .brand-logo { filter: drop-shadow(0 2px 8px rgba(167, 139, 250, 0.4)); }
     .brand-title { font-size: 16px; font-weight: 700; letter-spacing: -0.02em; }
 
-    .header-actions { margin-left: auto; display: flex; gap: 8px; align-items: center; }
     .glass-pill {
       display: inline-flex;
       align-items: center;
@@ -370,9 +358,6 @@
       </svg>
       <span class="brand-title">Harshith's OTT Tracker</span>
     </div>
-    <div class="header-actions">
-      <button class="glass-pill" id="themeToggle" onclick="toggleTheme()">Glass</button>
-    </div>
   </header>
 
   <main class="container">
@@ -381,7 +366,7 @@
       <div id="resultCount"></div>
     </div>
 
-    <!-- Row 1: View Tabs (clean, no Apple TV+ here) -->
+    <!-- Row 1: View Tabs -->
     <div class="desktop-tabs" id="desktopTabs">
       <button class="glass-pill active" data-tab="today">Today's Updates</button>
       <button class="glass-pill" data-tab="weekly">Weekly (Fri–Thu)</button>
@@ -420,7 +405,7 @@
     <div id="content"></div>
 
     <footer>
-      Harshith's OTT Tracker · Updated 5x daily via GitHub Actions<br>
+      Harshith's OTT Tracker<br>
       Includes Netflix, Prime Video, JioHotstar, ZEE5, Aha, SonyLIV & Apple TV+ · Metadata & cast powered by TMDB
     </footer>
   </main>
@@ -465,14 +450,6 @@
       localStorage.setItem(STORAGE_KEY, JSON.stringify(userStates));
     }
 
-    function toggleTheme() {
-      const html = document.documentElement;
-      const next = html.getAttribute("data-theme") === "liquid" ? "dark" : "liquid";
-      html.setAttribute("data-theme", next);
-      const toggleBtn = document.getElementById("themeToggle");
-      if (toggleBtn) toggleBtn.textContent = next === "liquid" ? "Glass" : "Dark";
-    }
-
     function setTab(tab) {
       activeTab = tab;
       document.querySelectorAll("[data-tab]").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
@@ -497,7 +474,6 @@
         const p = (r.platform || "").trim();
         if (!p || p.toLowerCase() === "ott") return;
         const pLower = p.toLowerCase();
-        // Avoid duplicating slight naming variants like "Apple TV" vs "Apple TV+" or "Amazon Prime Video" vs "Prime Video"
         const alreadyCovered = [...existing].some(e => e !== "all" && (pLower.includes(e) || e.includes(pLower)));
         if (!alreadyCovered) {
           const btn = document.createElement("button");
@@ -591,7 +567,6 @@
       if (countEl) countEl.textContent = `${list.length} title(s)${scopeLabel}`;
       if (!content) return;
 
-      // Selecting an OTT platform always shows Today's Section + Weekly Updates for that platform
       if (activeTab === "today") {
         const todays = list.filter(r => r.releaseDate === todayDateIso || r.isToday);
         const recent = list.filter(r => !(r.releaseDate === todayDateIso || r.isToday));
