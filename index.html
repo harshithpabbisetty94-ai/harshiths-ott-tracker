@@ -1,4 +1,452 @@
-<script>
+<!DOCTYPE html>
+<html lang="en" data-theme="liquid">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Harshith's OTT Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #07070c;
+      --text: #f5f5f7;
+      --muted: rgba(245, 245, 247, 0.65);
+      --glass-bg: rgba(255, 255, 255, 0.08);
+      --glass-border: rgba(255, 255, 255, 0.18);
+      --glass-highlight: rgba(255, 255, 255, 0.28);
+      --accent: #a78bfa;
+      --accent-2: #60a5fa;
+      --card-radius: 18px;
+    }
+    [data-theme="dark"] {
+      --bg: #0b0b0f;
+      --glass-bg: rgba(22, 22, 30, 0.92);
+      --glass-border: rgba(255, 255, 255, 0.09);
+      --glass-highlight: rgba(255, 255, 255, 0.05);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding-top: 72px;
+      padding-bottom: 92px;
+      overflow-x: hidden;
+    }
+
+    /* Animated Aurora Mesh for iOS Liquid Glass */
+    .aurora-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      overflow: hidden;
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+    }
+    [data-theme="dark"] .aurora-bg { opacity: 0.15; }
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: 0.45;
+      animation: drift 18s ease-in-out infinite alternate;
+    }
+    .orb-1 { width: 420px; height: 420px; background: #4f46e5; top: -100px; left: -80px; }
+    .orb-2 { width: 380px; height: 380px; background: #db2777; bottom: 5%; right: -100px; animation-delay: -6s; }
+    .orb-3 { width: 320px; height: 320px; background: #0284c7; top: 45%; left: 30%; animation-delay: -11s; }
+    @keyframes drift {
+      from { transform: translate(0, 0) scale(1); }
+      to { transform: translate(45px, -35px) scale(1.12); }
+    }
+
+    /* Fixed Centered Header with H Logo */
+    .header-bar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: 62px;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 16px;
+      background: rgba(12, 12, 18, 0.52);
+      backdrop-filter: blur(26px) saturate(180%);
+      -webkit-backdrop-filter: blur(26px) saturate(180%);
+      border-bottom: 1px solid var(--glass-border);
+    }
+    .brand-center {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      white-space: nowrap;
+    }
+    .brand-logo { filter: drop-shadow(0 2px 8px rgba(167, 139, 250, 0.4)); }
+    .brand-title { font-size: 16px; font-weight: 700; letter-spacing: -0.02em; }
+
+    .header-actions { margin-left: auto; display: flex; gap: 8px; align-items: center; }
+    .glass-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--glass-border);
+      background: var(--glass-bg);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      backdrop-filter: blur(18px);
+      transition: all 0.2s ease;
+    }
+    .glass-pill:hover, .glass-pill.active {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: var(--glass-highlight);
+    }
+
+    .container { max-width: 1240px; margin: 0 auto; padding: 12px 16px 32px; }
+
+    .status-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .live-dot {
+      display: inline-block;
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: #34d399;
+      margin-right: 6px;
+      box-shadow: 0 0 8px #34d399;
+    }
+
+    /* Controls */
+    .filter-row {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 12px;
+      scrollbar-width: none;
+    }
+    .filter-row::-webkit-scrollbar { display: none; }
+    .search-input {
+      flex: 1;
+      min-width: 200px;
+      padding: 9px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--glass-border);
+      background: var(--glass-bg);
+      color: var(--text);
+      font-size: 13px;
+      outline: none;
+      backdrop-filter: blur(16px);
+    }
+
+    /* Desktop Tabs */
+    .desktop-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    /* Poster Grid */
+    .section-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin: 18px 0 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: transform 0.22s ease;
+    }
+    .card:hover { transform: translateY(-4px); }
+    .poster-wrap {
+      position: relative;
+      aspect-ratio: 2 / 3;
+      border-radius: var(--card-radius);
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--glass-border);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35), inset 0 1px 0 var(--glass-highlight);
+    }
+    .poster-wrap img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .poster-fallback {
+      width: 100%; height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      text-align: center;
+      background: linear-gradient(145deg, rgba(96,165,250,0.22), rgba(167,139,250,0.18), rgba(20,20,30,0.9));
+    }
+    .poster-fallback span { font-size: 14px; font-weight: 700; line-height: 1.3; }
+    .poster-badge {
+      position: absolute;
+      top: 8px; right: 8px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      font-size: 10px;
+      font-weight: 700;
+      background: rgba(10, 10, 16, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(12px);
+    }
+    .card-title {
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .card-meta { font-size: 11px; color: var(--muted); }
+
+    /* Mobile Floating Dock */
+    .mobile-dock {
+      display: none;
+      position: fixed;
+      bottom: 14px; left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 28px);
+      max-width: 440px;
+      z-index: 95;
+      padding: 6px;
+      border-radius: 999px;
+      background: rgba(18, 18, 26, 0.72);
+      backdrop-filter: blur(28px) saturate(180%);
+      -webkit-backdrop-filter: blur(28px) saturate(180%);
+      border: 1px solid var(--glass-border);
+      justify-content: space-around;
+    }
+    .mobile-dock button {
+      flex: 1;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 9px 4px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .mobile-dock button.active {
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+    }
+
+    /* Detail Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(0, 0, 0, 0.72);
+      backdrop-filter: blur(14px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      width: 100%;
+      max-width: 680px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 24px;
+      background: rgba(20, 20, 28, 0.9);
+      border: 1px solid var(--glass-border);
+      box-shadow: 0 24px 64px rgba(0,0,0,0.6), inset 0 1px 0 var(--glass-highlight);
+      position: relative;
+    }
+    .modal-hero {
+      height: 220px;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    .modal-hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(20,20,28,1), rgba(20,20,28,0.2));
+    }
+    .modal-close {
+      position: absolute;
+      top: 14px; right: 14px;
+      z-index: 2;
+      width: 34px; height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--glass-border);
+      background: rgba(0,0,0,0.5);
+      color: #fff;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .modal-body { padding: 0 22px 24px; margin-top: -36px; position: relative; z-index: 1; }
+    .modal-title { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; }
+    .modal-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 14px; }
+    .modal-synopsis { font-size: 14px; line-height: 1.6; color: rgba(245,245,247,0.88); margin-bottom: 16px; }
+    .modal-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+    .cast-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .cast-card {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px;
+      border-radius: 14px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+    .cast-card img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+    .cast-name { font-size: 12px; font-weight: 700; }
+    .cast-role { font-size: 11px; color: var(--muted); }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 32px;
+      padding: 16px;
+      border-top: 1px solid var(--glass-border);
+    }
+
+    @media (max-width: 720px) {
+      .desktop-tabs { display: none; }
+      .mobile-dock { display: flex; }
+      .brand-title { font-size: 14px; }
+      .grid { grid-template-columns: repeat(auto-fill, minmax(136px, 1fr)); gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="aurora-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Fixed Centered Header with Minimal H Logo -->
+  <header class="header-bar">
+    <div class="brand-center">
+      <svg class="brand-logo" width="30" height="30" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Harshith's OTT Tracker logo">
+        <defs>
+          <linearGradient id="hGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#60A5FA"/>
+            <stop offset="50%" stop-color="#A78BFA"/>
+            <stop offset="100%" stop-color="#F472B6"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="32" height="32" rx="10" fill="rgba(255,255,255,0.09)" stroke="rgba(255,255,255,0.24)" stroke-width="1"/>
+        <rect x="9.5" y="8.5" width="4.2" height="19" rx="2.1" fill="url(#hGrad)"/>
+        <rect x="22.3" y="8.5" width="4.2" height="19" rx="2.1" fill="url(#hGrad)"/>
+        <rect x="11.5" y="15.9" width="13" height="4.2" rx="2.1" fill="url(#hGrad)"/>
+        <path d="M16.8 16.2L19.8 18L16.8 19.8V16.2Z" fill="#0B0B0F" fill-opacity="0.88"/>
+      </svg>
+      <span class="brand-title">Harshith's OTT Tracker</span>
+    </div>
+    <div class="header-actions">
+      <button class="glass-pill" id="themeToggle" onclick="toggleTheme()">Glass</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="status-row">
+      <div><span class="live-dot"></span><span id="lastUpdated">Loading live catalog…</span></div>
+      <div id="resultCount"></div>
+    </div>
+
+    <div class="desktop-tabs" id="desktopTabs">
+      <button class="glass-pill active" data-tab="today">Today's Updates</button>
+      <button class="glass-pill" data-tab="weekly">Weekly (Fri–Thu)</button>
+      <button class="glass-pill" data-tab="movies">Movies</button>
+      <button class="glass-pill" data-tab="series">Web Series</button>
+      <button class="glass-pill" data-tab="watchlist">Watchlist</button>
+    </div>
+
+    <div class="filter-row">
+      <input class="search-input" id="searchInput" type="search" placeholder="Search title, actor, or platform…" oninput="render()" />
+    </div>
+
+    <!-- Strict Original-Language Filter -->
+    <div class="filter-row" id="langFilters">
+      <button class="glass-pill active" data-lang="All">All</button>
+      <button class="glass-pill" data-lang="Telugu">Telugu</button>
+      <button class="glass-pill" data-lang="Hindi">Hindi</button>
+      <button class="glass-pill" data-lang="Malayalam">Malayalam</button>
+      <button class="glass-pill" data-lang="Tamil">Tamil</button>
+      <button class="glass-pill" data-lang="English">English</button>
+    </div>
+
+    <div id="content"></div>
+
+    <footer>
+      Harshith's OTT Tracker · Updated 5x daily via GitHub Actions<br>
+      Sources: DailyOTT · OTTplay · Sacnilk · Binged · Posters, synopsis & cast powered by TMDB
+    </footer>
+  </main>
+
+  <!-- Mobile Floating Dock -->
+  <nav class="mobile-dock" id="mobileDock">
+    <button class="active" data-tab="today">Today</button>
+    <button data-tab="weekly">Weekly</button>
+    <button data-tab="movies">Movies</button>
+    <button data-tab="series">Series</button>
+    <button data-tab="watchlist">Saved</button>
+  </nav>
+
+  <!-- Detail Modal (Synopsis + Click-to-Reveal Cast) -->
+  <div class="modal-backdrop" id="modalBackdrop" onclick="if(event.target===this) closeModal()">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">×</button>
+      <div class="modal-hero" id="modalHero"></div>
+      <div class="modal-body">
+        <div class="modal-title" id="modalTitle"></div>
+        <div class="modal-tags" id="modalTags"></div>
+        <p class="modal-synopsis" id="modalSynopsis"></p>
+        <div class="modal-actions">
+          <button class="glass-pill" id="modalWatchlistBtn"></button>
+          <button class="glass-pill" id="modalWatchedBtn"></button>
+          <button class="glass-pill" id="revealCastBtn" onclick="toggleCast()">Reveal Cast</button>
+        </div>
+        <div class="cast-grid" id="castGrid" hidden></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
     const STORAGE_KEY = "harshiths_ott_tracker_states";
     let releases = [];
     let todayDateIso = new Date().toISOString().slice(0, 10);
@@ -15,7 +463,8 @@
       const html = document.documentElement;
       const next = html.getAttribute("data-theme") === "liquid" ? "dark" : "liquid";
       html.setAttribute("data-theme", next);
-      document.getElementById("themeToggle").textContent = next === "liquid" ? "Glass" : "Dark";
+      const toggleBtn = document.getElementById("themeToggle");
+      if (toggleBtn) toggleBtn.textContent = next === "liquid" ? "Glass" : "Dark";
     }
 
     function setTab(tab) {
@@ -53,7 +502,7 @@
       const posterHtml = item.poster
         ? `<img src="${item.poster}" alt="${item.title}" loading="lazy" />`
         : `<div class="poster-fallback"><span>${item.title}</span></div>`;
-      const badgeText = item.releaseDate === todayDateIso ? "TODAY" : (item.platform || "OTT");
+      const badgeText = item.releaseDate === todayDateIso || item.isToday ? "TODAY" : (item.platform || "OTT");
       return `
         <div class="card" onclick='openModal(${JSON.stringify(item.id)})'>
           <div class="poster-wrap">
@@ -67,7 +516,8 @@
     }
 
     function render() {
-      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const searchEl = document.getElementById("searchInput");
+      const q = searchEl ? searchEl.value.trim().toLowerCase() : "";
 
       let list = releases.filter(r => {
         if (activeLang !== "All" && r.originalLanguage !== activeLang) return false;
@@ -85,7 +535,9 @@
       });
 
       const content = document.getElementById("content");
-      document.getElementById("resultCount").textContent = `${list.length} title(s)`;
+      const countEl = document.getElementById("resultCount");
+      if (countEl) countEl.textContent = `${list.length} title(s)`;
+      if (!content) return;
 
       if (activeTab === "today") {
         const todays = list.filter(r => r.releaseDate === todayDateIso || r.isToday);
@@ -191,6 +643,7 @@
     }
 
     async function loadLiveCatalog() {
+      const updatedEl = document.getElementById("lastUpdated");
       try {
         const res = await fetch(`./releases.json?t=${Date.now()}`);
         if (!res.ok) throw new Error("releases.json not found");
@@ -198,12 +651,14 @@
         releases = data.releases || [];
         if (data.todayDate) todayDateIso = data.todayDate;
         const dt = data.lastUpdated ? new Date(data.lastUpdated).toLocaleString("en-IN") : "Just now";
-        document.getElementById("lastUpdated").textContent = `Updated: ${dt}`;
+        if (updatedEl) updatedEl.textContent = `Updated: ${dt}`;
       } catch (e) {
-        document.getElementById("lastUpdated").textContent = "Run Daily OTT Update workflow to load live data";
+        if (updatedEl) updatedEl.textContent = "Run Daily OTT Update workflow to load live data";
       }
       render();
     }
 
     loadLiveCatalog();
   </script>
+</body>
+</html>
