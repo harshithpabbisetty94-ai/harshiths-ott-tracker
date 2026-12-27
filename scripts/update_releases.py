@@ -240,3 +240,28 @@ def main():
 
     # 1. Auto-discover new movies & web series across all 5 languages
     releases.extend(discover_new_releases(existing_ids, existing_titles))
+
+    # 2. Enrich any item missing poster, cast, or synopsis
+    for i, item in enumerate(releases):
+        needs_enrich = (
+            not item.get("poster")
+            or not item.get("cast")
+            or not item.get("synopsis")
+            or item.get("synopsis") == "Verified OTT release."
+        )
+        if needs_enrich:
+            releases[i] = enrich_with_tmdb(item)
+
+    releases.sort(key=lambda r: r.get("releaseDate", ""), reverse=True)
+    ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+    data["lastUpdated"] = datetime.datetime.now(ist).isoformat()
+    data["releases"] = releases
+
+    DATA_FILE.write_text(
+        json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
+    print(f"Saved {len(releases)} total releases to {DATA_FILE}.")
+
+
+if __name__ == "__main__":
+    main()
