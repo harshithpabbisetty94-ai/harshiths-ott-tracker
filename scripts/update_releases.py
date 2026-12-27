@@ -89,4 +89,4 @@ def enrich_with_tmdb(item):
         ]
         print(f"Enriched '{title}' successfully.")
     except Exception as exc:
-        print(f"TMDB enrich skipped for '{title}': {
+        print(f"TMDB enrich skipped for '{title}': {exc}")
