@@ -37,7 +37,6 @@
       overflow-x: hidden;
     }
 
-    /* Animated Aurora Mesh for iOS Liquid Glass */
     .aurora-bg {
       position: fixed;
       inset: 0;
@@ -62,7 +61,6 @@
       to { transform: translate(45px, -35px) scale(1.12); }
     }
 
-    /* Fixed Centered Header with H Logo */
     .header-bar {
       position: fixed;
       top: 0; left: 0; right: 0;
@@ -131,7 +129,6 @@
       box-shadow: 0 0 8px #34d399;
     }
 
-    /* Controls */
     .filter-row {
       display: flex;
       gap: 8px;
@@ -154,7 +151,6 @@
       backdrop-filter: blur(16px);
     }
 
-    /* Desktop Tabs */
     .desktop-tabs {
       display: flex;
       gap: 8px;
@@ -162,7 +158,6 @@
       margin-bottom: 18px;
     }
 
-    /* Poster Grid */
     .section-title {
       font-size: 16px;
       font-weight: 700;
@@ -229,14 +224,13 @@
     }
     .card-meta { font-size: 11px; color: var(--muted); }
 
-    /* Mobile Floating Dock */
     .mobile-dock {
       display: none;
       position: fixed;
       bottom: 14px; left: 50%;
       transform: translateX(-50%);
       width: calc(100% - 28px);
-      max-width: 440px;
+      max-width: 480px;
       z-index: 95;
       padding: 6px;
       border-radius: 999px;
@@ -262,7 +256,6 @@
       color: #fff;
     }
 
-    /* Detail Modal */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -358,7 +351,6 @@
     <div class="orb orb-3"></div>
   </div>
 
-  <!-- Fixed Centered Header with Minimal H Logo -->
   <header class="header-bar">
     <div class="brand-center">
       <svg class="brand-logo" width="30" height="30" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Harshith's OTT Tracker logo">
@@ -393,14 +385,14 @@
       <button class="glass-pill" data-tab="weekly">Weekly (Fri–Thu)</button>
       <button class="glass-pill" data-tab="movies">Movies</button>
       <button class="glass-pill" data-tab="series">Web Series</button>
+      <button class="glass-pill" data-tab="appletv">Apple TV+</button>
       <button class="glass-pill" data-tab="watchlist">Watchlist</button>
     </div>
 
     <div class="filter-row">
-      <input class="search-input" id="searchInput" type="search" placeholder="Search title, actor, or platform…" oninput="render()" />
+      <input class="search-input" id="searchInput" type="search" placeholder="Search title, actor, or platform (Netflix, Apple TV+, Prime…)" oninput="render()" />
     </div>
 
-    <!-- Strict Original-Language Filter -->
     <div class="filter-row" id="langFilters">
       <button class="glass-pill active" data-lang="All">All</button>
       <button class="glass-pill" data-lang="Telugu">Telugu</button>
@@ -414,20 +406,19 @@
 
     <footer>
       Harshith's OTT Tracker · Updated 5x daily via GitHub Actions<br>
-      Sources: DailyOTT · OTTplay · Sacnilk · Binged · Posters, synopsis & cast powered by TMDB
+      Includes Netflix, Prime Video, JioHotstar, ZEE5, Aha & Apple TV+ · Metadata & cast powered by TMDB
     </footer>
   </main>
 
-  <!-- Mobile Floating Dock -->
   <nav class="mobile-dock" id="mobileDock">
     <button class="active" data-tab="today">Today</button>
     <button data-tab="weekly">Weekly</button>
     <button data-tab="movies">Movies</button>
     <button data-tab="series">Series</button>
+    <button data-tab="appletv">Apple TV+</button>
     <button data-tab="watchlist">Saved</button>
   </nav>
 
-  <!-- Detail Modal (Synopsis + Click-to-Reveal Cast) -->
   <div class="modal-backdrop" id="modalBackdrop" onclick="if(event.target===this) closeModal()">
     <div class="modal">
       <button class="modal-close" onclick="closeModal()" aria-label="Close">×</button>
@@ -527,6 +518,7 @@
         }
         if (activeTab === "movies" && r.type !== "Movie") return false;
         if (activeTab === "series" && r.type !== "Web Series") return false;
+        if (activeTab === "appletv" && !(r.platform || "").toLowerCase().includes("apple")) return false;
         if (activeTab === "watchlist") {
           const st = userStates[r.id];
           if (!st || (!st.saved && !st.watched)) return false;
@@ -561,6 +553,11 @@
         content.innerHTML = Object.entries(groups).map(([week, items]) =>
           `<div class="section-title">${week} <span>${items.length}</span></div><div class="grid">${items.map(renderCard).join("")}</div>`
         ).join("");
+        return;
+      }
+
+      if (!list.length) {
+        content.innerHTML = `<div class="card-meta" style="padding:20px 0;">No titles match this filter yet. Try switching language to "All" or run the daily updater.</div>`;
         return;
       }
 
