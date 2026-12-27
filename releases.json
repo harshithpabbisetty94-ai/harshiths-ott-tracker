@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T03:56:52.623844+05:30",
+  "lastUpdated": "2026-12-28T04:04:26.009606+05:30",
   "releases": [
     {
       "id": "animal-oddballs",
@@ -1227,6 +1227,31 @@
       "mediaType": "movie"
     },
     {
+      "id": "timberlake",
+      "tmdbId": 343253,
+      "mediaType": "tv",
+      "title": "TIMBERLAKE",
+      "type": "Web Series",
+      "originalLanguage": "English",
+      "platform": "Apple TV",
+      "releaseDate": "2026-12-10",
+      "isToday": false,
+      "poster": "https://image.tmdb.org/t/p/w500/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/S4KxeAJ91j3PFZCQ2RYEs8BVQJ.jpg",
+      "synopsis": "After 30 years of unparalleled success and relentless scrutiny, Justin Timberlake looks at his life today and reckons with the drama, the headlines, and the cost of never slowing down.",
+      "runtime": "1 Season(s)",
+      "cast": [
+        {
+          "name": "Justin Timberlake",
+          "character": "Self",
+          "photo": "https://image.tmdb.org/t/p/w185/6Yk5t9RwkdkAT8Qv45934Eez2CA.jpg"
+        }
+      ],
+      "genre": [
+        "Documentary"
+      ]
+    },
+    {
       "id": "itihasa-ramayana-beyond-borders-with-shashi-tharoor",
       "tmdbId": 342604,
       "title": "Itihasa: Ramayana Beyond Borders with Shashi Tharoor",
@@ -1371,6 +1396,63 @@
       ],
       "isToday": false,
       "mediaType": "tv"
+    },
+    {
+      "id": "fraggle-rock-a-holiday-gift",
+      "tmdbId": 1801852,
+      "mediaType": "movie",
+      "title": "Fraggle Rock: A Holiday Gift",
+      "type": "Movie",
+      "originalLanguage": "English",
+      "platform": "Apple TV",
+      "releaseDate": "2026-12-03",
+      "isToday": false,
+      "poster": "https://image.tmdb.org/t/p/w500/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/72GEYmf40psyPIQIRkjQKkv3900.jpg",
+      "synopsis": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special.",
+      "runtime": "35 min",
+      "cast": [
+        {
+          "name": "Nicole Scherzinger",
+          "character": "Self",
+          "photo": "https://image.tmdb.org/t/p/w185/kKG7zJvVReTipBYDD3aqHj4uPBe.jpg"
+        },
+        {
+          "name": "Donna Kimball",
+          "character": "Mokey (voice)",
+          "photo": "https://image.tmdb.org/t/p/w185/1eHO2eH13OPv0tCZ4DUCv43A1hf.jpg"
+        },
+        {
+          "name": "John Tartaglia",
+          "character": "Gobo / Sprocket (voice)",
+          "photo": "https://image.tmdb.org/t/p/w185/pyUNmcbRWRg9RqlPKJ9NFLMtUVT.jpg"
+        },
+        {
+          "name": "Dave Goelz",
+          "character": "Boober / Uncle Travelling Matt (voice)",
+          "photo": "https://image.tmdb.org/t/p/w185/tBJDwH008IVSeTCB5e2P856NbIv.jpg"
+        },
+        {
+          "name": "Karen Prell",
+          "character": "Red (voice)",
+          "photo": "https://image.tmdb.org/t/p/w185/jkM0VMUzmFnhiJexioqxSDzEcbk.jpg"
+        },
+        {
+          "name": "Jordan Lockhart",
+          "character": "Wembley (voice)",
+          "photo": "https://image.tmdb.org/t/p/w185/iObWLAGqCnK74uXs5JYFH0oD4mq.jpg"
+        },
+        {
+          "name": "Lilli Cooper",
+          "character": "Self",
+          "photo": "https://image.tmdb.org/t/p/w185/gmdCmGTaNkYHHokeRCUT6hV5RKl.jpg"
+        }
+      ],
+      "genre": [
+        "Comedy",
+        "Family",
+        "Music"
+      ]
     },
     {
       "id": "melbourne-mates",
