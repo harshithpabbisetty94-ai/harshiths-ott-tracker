@@ -100,11 +100,12 @@
       font-size: 12px;
       font-weight: 600;
       cursor: pointer;
+      white-space: nowrap;
       backdrop-filter: blur(18px);
       transition: all 0.2s ease;
     }
     .glass-pill:hover, .glass-pill.active {
-      background: rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.2);
       border-color: var(--glass-highlight);
     }
 
@@ -133,8 +134,8 @@
       display: flex;
       gap: 8px;
       overflow-x: auto;
-      padding-bottom: 8px;
-      margin-bottom: 12px;
+      padding-bottom: 6px;
+      margin-bottom: 10px;
       scrollbar-width: none;
     }
     .filter-row::-webkit-scrollbar { display: none; }
@@ -155,7 +156,7 @@
       display: flex;
       gap: 8px;
       flex-wrap: wrap;
-      margin-bottom: 18px;
+      margin-bottom: 12px;
     }
 
     .section-title {
@@ -230,7 +231,7 @@
       bottom: 14px; left: 50%;
       transform: translateX(-50%);
       width: calc(100% - 28px);
-      max-width: 480px;
+      max-width: 440px;
       z-index: 95;
       padding: 6px;
       border-radius: 999px;
@@ -380,19 +381,33 @@
       <div id="resultCount"></div>
     </div>
 
+    <!-- Row 1: View Tabs (clean, no Apple TV+ here) -->
     <div class="desktop-tabs" id="desktopTabs">
       <button class="glass-pill active" data-tab="today">Today's Updates</button>
       <button class="glass-pill" data-tab="weekly">Weekly (Fri–Thu)</button>
       <button class="glass-pill" data-tab="movies">Movies</button>
       <button class="glass-pill" data-tab="series">Web Series</button>
-      <button class="glass-pill" data-tab="appletv">Apple TV+</button>
       <button class="glass-pill" data-tab="watchlist">Watchlist</button>
     </div>
 
-    <div class="filter-row">
-      <input class="search-input" id="searchInput" type="search" placeholder="Search title, actor, or platform (Netflix, Apple TV+, Prime…)" oninput="render()" />
+    <!-- Row 2: Dedicated OTT Platforms Row -->
+    <div class="filter-row" id="platformFilters">
+      <button class="glass-pill active" data-platform="All">All Platforms</button>
+      <button class="glass-pill" data-platform="Netflix">Netflix</button>
+      <button class="glass-pill" data-platform="Prime Video">Prime Video</button>
+      <button class="glass-pill" data-platform="JioHotstar">JioHotstar</button>
+      <button class="glass-pill" data-platform="ZEE5">ZEE5</button>
+      <button class="glass-pill" data-platform="Aha">Aha</button>
+      <button class="glass-pill" data-platform="SonyLIV">SonyLIV</button>
+      <button class="glass-pill" data-platform="Apple TV+">Apple TV+</button>
     </div>
 
+    <!-- Search -->
+    <div class="filter-row">
+      <input class="search-input" id="searchInput" type="search" placeholder="Search title, actor, or platform…" oninput="render()" />
+    </div>
+
+    <!-- Row 3: Original Language Filter -->
     <div class="filter-row" id="langFilters">
       <button class="glass-pill active" data-lang="All">All</button>
       <button class="glass-pill" data-lang="Telugu">Telugu</button>
@@ -406,7 +421,7 @@
 
     <footer>
       Harshith's OTT Tracker · Updated 5x daily via GitHub Actions<br>
-      Includes Netflix, Prime Video, JioHotstar, ZEE5, Aha & Apple TV+ · Metadata & cast powered by TMDB
+      Includes Netflix, Prime Video, JioHotstar, ZEE5, Aha, SonyLIV & Apple TV+ · Metadata & cast powered by TMDB
     </footer>
   </main>
 
@@ -415,7 +430,6 @@
     <button data-tab="weekly">Weekly</button>
     <button data-tab="movies">Movies</button>
     <button data-tab="series">Series</button>
-    <button data-tab="appletv">Apple TV+</button>
     <button data-tab="watchlist">Saved</button>
   </nav>
 
@@ -442,6 +456,7 @@
     let releases = [];
     let todayDateIso = new Date().toISOString().slice(0, 10);
     let activeTab = "today";
+    let activePlatform = "All";
     let activeLang = "All";
     let selectedItem = null;
     let userStates = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
@@ -464,6 +479,38 @@
       render();
     }
 
+    function bindPlatformButtons() {
+      document.querySelectorAll("[data-platform]").forEach(btn => {
+        btn.onclick = () => {
+          activePlatform = btn.dataset.platform;
+          document.querySelectorAll("[data-platform]").forEach(b => b.classList.toggle("active", b.dataset.platform === activePlatform));
+          render();
+        };
+      });
+    }
+
+    function syncExtraPlatforms() {
+      const container = document.getElementById("platformFilters");
+      if (!container) return;
+      const existing = new Set([...container.querySelectorAll("[data-platform]")].map(b => b.dataset.platform.toLowerCase()));
+      releases.forEach(r => {
+        const p = (r.platform || "").trim();
+        if (!p || p.toLowerCase() === "ott") return;
+        const pLower = p.toLowerCase();
+        // Avoid duplicating slight naming variants like "Apple TV" vs "Apple TV+" or "Amazon Prime Video" vs "Prime Video"
+        const alreadyCovered = [...existing].some(e => e !== "all" && (pLower.includes(e) || e.includes(pLower)));
+        if (!alreadyCovered) {
+          const btn = document.createElement("button");
+          btn.className = "glass-pill";
+          btn.dataset.platform = p;
+          btn.textContent = p;
+          container.appendChild(btn);
+          existing.add(pLower);
+        }
+      });
+      bindPlatformButtons();
+    }
+
     document.querySelectorAll("[data-tab]").forEach(btn => {
       btn.addEventListener("click", () => setTab(btn.dataset.tab));
     });
@@ -475,6 +522,18 @@
         render();
       });
     });
+
+    bindPlatformButtons();
+
+    function matchesPlatform(itemPlatform, selected) {
+      if (selected === "All") return true;
+      const ip = (itemPlatform || "").toLowerCase();
+      const sp = selected.toLowerCase().replace("+", "");
+      if (sp === "prime video") return ip.includes("prime");
+      if (sp === "apple tv") return ip.includes("apple");
+      if (sp === "jiohotstar") return ip.includes("hotstar") || ip.includes("jio");
+      return ip.includes(sp);
+    }
 
     function getFriThuRange(dateStr) {
       const d = new Date(dateStr + "T00:00:00");
@@ -511,6 +570,7 @@
       const q = searchEl ? searchEl.value.trim().toLowerCase() : "";
 
       let list = releases.filter(r => {
+        if (!matchesPlatform(r.platform, activePlatform)) return false;
         if (activeLang !== "All" && r.originalLanguage !== activeLang) return false;
         if (q) {
           const hay = `${r.title} ${r.platform} ${r.originalLanguage} ${(r.cast||[]).map(c=>c.name).join(" ")}`.toLowerCase();
@@ -518,7 +578,6 @@
         }
         if (activeTab === "movies" && r.type !== "Movie") return false;
         if (activeTab === "series" && r.type !== "Web Series") return false;
-        if (activeTab === "appletv" && !(r.platform || "").toLowerCase().includes("apple")) return false;
         if (activeTab === "watchlist") {
           const st = userStates[r.id];
           if (!st || (!st.saved && !st.watched)) return false;
@@ -528,19 +587,33 @@
 
       const content = document.getElementById("content");
       const countEl = document.getElementById("resultCount");
-      if (countEl) countEl.textContent = `${list.length} title(s)`;
+      const scopeLabel = activePlatform === "All" ? "" : ` on ${activePlatform}`;
+      if (countEl) countEl.textContent = `${list.length} title(s)${scopeLabel}`;
       if (!content) return;
 
+      // Selecting an OTT platform always shows Today's Section + Weekly Updates for that platform
       if (activeTab === "today") {
         const todays = list.filter(r => r.releaseDate === todayDateIso || r.isToday);
-        const recent = list.filter(r => !(r.releaseDate === todayDateIso || r.isToday)).slice(0, 24);
+        const recent = list.filter(r => !(r.releaseDate === todayDateIso || r.isToday));
+
+        const groups = {};
+        recent.forEach(r => {
+          const key = getFriThuRange(r.releaseDate);
+          (groups[key] = groups[key] || []).push(r);
+        });
+
+        const weeklyHtml = Object.keys(groups).length
+          ? Object.entries(groups).map(([week, items]) =>
+              `<div class="section-title">Weekly (${week})${scopeLabel} <span>${items.length}</span></div><div class="grid">${items.map(renderCard).join("")}</div>`
+            ).join("")
+          : `<div class="card-meta" style="margin-top:8px;">No weekly releases found${scopeLabel} for this filter yet.</div>`;
+
         content.innerHTML =
-          `<div class="section-title">Today's Releases (${todayDateIso}) <span>${todays.length}</span></div>` +
+          `<div class="section-title">Today's Releases (${todayDateIso})${scopeLabel} <span>${todays.length}</span></div>` +
           (todays.length
             ? `<div class="grid">${todays.map(renderCard).join("")}</div>`
-            : `<div class="card-meta" style="margin-bottom:16px;">No new verified OTT drops dated ${todayDateIso} yet — the updater checks 5x daily. Showing latest confirmed releases below.</div>`) +
-          `<div class="section-title">Latest Verified OTT Releases <span>${recent.length}</span></div>` +
-          `<div class="grid">${recent.map(renderCard).join("")}</div>`;
+            : `<div class="card-meta" style="margin-bottom:16px;">No new verified drops${scopeLabel} dated ${todayDateIso} yet — showing weekly updates below.</div>`) +
+          weeklyHtml;
         return;
       }
 
@@ -550,14 +623,16 @@
           const key = getFriThuRange(r.releaseDate);
           (groups[key] = groups[key] || []).push(r);
         });
-        content.innerHTML = Object.entries(groups).map(([week, items]) =>
-          `<div class="section-title">${week} <span>${items.length}</span></div><div class="grid">${items.map(renderCard).join("")}</div>`
-        ).join("");
+        content.innerHTML = Object.keys(groups).length
+          ? Object.entries(groups).map(([week, items]) =>
+              `<div class="section-title">${week}${scopeLabel} <span>${items.length}</span></div><div class="grid">${items.map(renderCard).join("")}</div>`
+            ).join("")
+          : `<div class="card-meta" style="padding:20px 0;">No titles found${scopeLabel} for this filter.</div>`;
         return;
       }
 
       if (!list.length) {
-        content.innerHTML = `<div class="card-meta" style="padding:20px 0;">No titles match this filter yet. Try switching language to "All" or run the daily updater.</div>`;
+        content.innerHTML = `<div class="card-meta" style="padding:20px 0;">No titles found${scopeLabel} for this filter yet.</div>`;
         return;
       }
 
@@ -649,6 +724,7 @@
         if (data.todayDate) todayDateIso = data.todayDate;
         const dt = data.lastUpdated ? new Date(data.lastUpdated).toLocaleString("en-IN") : "Just now";
         if (updatedEl) updatedEl.textContent = `Updated: ${dt}`;
+        syncExtraPlatforms();
       } catch (e) {
         if (updatedEl) updatedEl.textContent = "Run Daily OTT Update workflow to load live data";
       }
