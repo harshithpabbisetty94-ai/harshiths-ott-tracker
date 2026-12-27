@@ -1,0 +1,70 @@
+{
+  "lastUpdated": "",
+  "releases": [
+    {
+      "id": "aakasamlo-oka-tara",
+      "title": "Aakasamlo Oka Tara",
+      "type": "Movie",
+      "originalLanguage": "Telugu",
+      "platform": "Netflix",
+      "releaseDate": "2026-12-25",
+      "poster": "",
+      "backdrop": "",
+      "synopsis": "",
+      "runtime": "",
+      "cast": []
+    },
+    {
+      "id": "vrushakarma",
+      "title": "Vrushakarma",
+      "type": "Movie",
+      "originalLanguage": "Telugu",
+      "platform": "Prime Video",
+      "releaseDate": "2026-12-25",
+      "poster": "",
+      "backdrop": "",
+      "synopsis": "",
+      "runtime": "",
+      "cast": []
+    },
+    {
+      "id": "haiwaan",
+      "title": "Haiwaan",
+      "type": "Movie",
+      "originalLanguage": "Hindi",
+      "platform": "JioHotstar",
+      "releaseDate": "2026-12-25",
+      "poster": "",
+      "backdrop": "",
+      "synopsis": "",
+      "runtime": "",
+      "cast": []
+    },
+    {
+      "id": "harry-potter-philosophers-stone",
+      "title": "Harry Potter and the Philosopher's Stone",
+      "type": "Movie",
+      "originalLanguage": "English",
+      "platform": "JioHotstar",
+      "releaseDate": "2026-12-25",
+      "poster": "",
+      "backdrop": "",
+      "synopsis": "",
+      "runtime": "",
+      "cast": []
+    },
+    {
+      "id": "mission-cross-2",
+      "title": "Mission: Cross 2",
+      "type": "Movie",
+      "originalLanguage": "English",
+      "platform": "Netflix",
+      "releaseDate": "2026-12-25",
+      "poster": "",
+      "backdrop": "",
+      "synopsis": "",
+      "runtime": "",
+      "cast": []
+    }
+  ]
+}
