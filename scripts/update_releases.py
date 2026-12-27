@@ -36,51 +36,59 @@ def tmdb_get(path, params=None):
 
 
 def get_watch_provider(media_type, tmdb_id):
-    """Best-effort OTT platform lookup for India (falls back to 'OTT')."""
+    """Return confirmed Indian subscription OTT platform, or None if not streaming."""
     try:
         providers = tmdb_get(f"/{media_type}/{tmdb_id}/watch/providers")
         in_data = providers.get("results", {}).get("IN", {})
         flatrate = in_data.get("flatrate", [])
         if flatrate:
-            return flatrate[0].get("provider_name", "OTT")
+            return flatrate[0].get("provider_name")
     except Exception:
         pass
-    return "OTT"
+    return None
 
 
-def discover_new_releases(existing_ids, existing_titles):
-    """Auto-discover recent & upcoming titles across te, hi, ml, ta, en from TMDB."""
+def discover_streaming_ott_releases(existing_ids, existing_titles):
+    """Discover ONLY already-released titles actively streaming on OTT in India."""
     if not TMDB_KEY:
         return []
 
     today = datetime.date.today()
-    start_date = (today - datetime.timedelta(days=14)).isoformat()
-    end_date = (today + datetime.timedelta(days=7)).isoformat()
+    today_iso = today.isoformat()
+    # Last 30 days only — never future unreleased movies
+    start_date = (today - datetime.timedelta(days=30)).isoformat()
     discovered = []
 
     for lang_code, lang_name in LANG_MAP.items():
-        # Discover Movies
+        # 1. Movies streaming on flatrate OTT in India
         try:
             movies = tmdb_get(
                 "/discover/movie",
                 {
                     "with_original_language": lang_code,
-                    "region": "IN",
+                    "watch_region": "IN",
+                    "with_watch_monetization_types": "flatrate",
                     "primary_release_date.gte": start_date,
-                    "primary_release_date.lte": end_date,
-                    "sort_by": "popularity.desc",
+                    "primary_release_date.lte": today_iso,
+                    "sort_by": "primary_release_date.desc",
                     "include_adult": "false",
                     "page": 1,
                 },
             ).get("results", [])
 
-            for m in movies[:6]:
+            for m in movies[:8]:
                 title = (m.get("title") or "").strip()
                 if not title or title.lower() in existing_titles:
                     continue
                 item_id = slugify(title)
                 if item_id in existing_ids:
                     continue
+
+                # Strict gate: skip if no confirmed Indian OTT platform
+                platform = get_watch_provider("movie", m["id"])
+                if not platform:
+                    continue
+
                 discovered.append(
                     {
                         "id": item_id,
@@ -88,8 +96,8 @@ def discover_new_releases(existing_ids, existing_titles):
                         "title": title,
                         "type": "Movie",
                         "originalLanguage": lang_name,
-                        "platform": get_watch_provider("movie", m["id"]),
-                        "releaseDate": m.get("release_date") or today.isoformat(),
+                        "platform": platform,
+                        "releaseDate": m.get("release_date") or today_iso,
                         "poster": "",
                         "backdrop": "",
                         "synopsis": "",
@@ -100,29 +108,36 @@ def discover_new_releases(existing_ids, existing_titles):
                 existing_ids.add(item_id)
                 existing_titles.add(title.lower())
         except Exception as exc:
-            print(f"Discover movies failed for {lang_name}: {exc}")
+            print(f"Discover OTT movies failed for {lang_name}: {exc}")
 
-        # Discover Web Series / TV
+        # 2. Web Series streaming on flatrate OTT in India
         try:
             shows = tmdb_get(
                 "/discover/tv",
                 {
                     "with_original_language": lang_code,
+                    "watch_region": "IN",
+                    "with_watch_monetization_types": "flatrate",
                     "first_air_date.gte": start_date,
-                    "first_air_date.lte": end_date,
-                    "sort_by": "popularity.desc",
+                    "first_air_date.lte": today_iso,
+                    "sort_by": "first_air_date.desc",
                     "include_adult": "false",
                     "page": 1,
                 },
             ).get("results", [])
 
-            for s in shows[:4]:
+            for s in shows[:5]:
                 title = (s.get("name") or "").strip()
                 if not title or title.lower() in existing_titles:
                     continue
                 item_id = slugify(title)
                 if item_id in existing_ids:
                     continue
+
+                platform = get_watch_provider("tv", s["id"])
+                if not platform:
+                    continue
+
                 discovered.append(
                     {
                         "id": item_id,
@@ -130,8 +145,8 @@ def discover_new_releases(existing_ids, existing_titles):
                         "title": title,
                         "type": "Web Series",
                         "originalLanguage": lang_name,
-                        "platform": get_watch_provider("tv", s["id"]),
-                        "releaseDate": s.get("first_air_date") or today.isoformat(),
+                        "platform": platform,
+                        "releaseDate": s.get("first_air_date") or today_iso,
                         "poster": "",
                         "backdrop": "",
                         "synopsis": "",
@@ -142,15 +157,14 @@ def discover_new_releases(existing_ids, existing_titles):
                 existing_ids.add(item_id)
                 existing_titles.add(title.lower())
         except Exception as exc:
-            print(f"Discover TV failed for {lang_name}: {exc}")
+            print(f"Discover OTT TV failed for {lang_name}: {exc}")
 
-    print(f"Discovered {len(discovered)} new releases from TMDB.")
+    print(f"Discovered {len(discovered)} verified streaming OTT releases.")
     return discovered
 
 
 def enrich_with_tmdb(item):
     if not TMDB_KEY:
-        print("Warning: TMDB_API_KEY secret is missing.")
         return item
 
     media_type = (
@@ -203,7 +217,9 @@ def enrich_with_tmdb(item):
             item["runtime"] = f"{details['number_of_seasons']} Season(s)"
 
         if not item.get("platform") or item.get("platform") == "OTT":
-            item["platform"] = get_watch_provider(media_type, tmdb_id)
+            provider = get_watch_provider(media_type, tmdb_id)
+            if provider:
+                item["platform"] = provider
 
         cast_raw = details.get("credits", {}).get("cast", [])[:8]
         item["cast"] = [
@@ -233,21 +249,26 @@ def main():
         )
 
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
-    releases = data.get("releases", [])
+    today_iso = datetime.date.today().isoformat()
+
+    # Drop any previously added future/unreleased or platform-less junk entries
+    releases = [
+        r
+        for r in data.get("releases", [])
+        if r.get("releaseDate", "") <= today_iso
+        and r.get("platform", "") not in ("", "OTT")
+    ]
 
     existing_ids = {r.get("id", "") for r in releases}
     existing_titles = {r.get("title", "").strip().lower() for r in releases}
 
-    # 1. Auto-discover new movies & web series across all 5 languages
-    releases.extend(discover_new_releases(existing_ids, existing_titles))
+    releases.extend(discover_streaming_ott_releases(existing_ids, existing_titles))
 
-    # 2. Enrich any item missing poster, cast, or synopsis
     for i, item in enumerate(releases):
         needs_enrich = (
             not item.get("poster")
             or not item.get("cast")
             or not item.get("synopsis")
-            or item.get("synopsis") == "Verified OTT release."
         )
         if needs_enrich:
             releases[i] = enrich_with_tmdb(item)
@@ -260,7 +281,7 @@ def main():
     DATA_FILE.write_text(
         json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8"
     )
-    print(f"Saved {len(releases)} total releases to {DATA_FILE}.")
+    print(f"Saved {len(releases)} verified OTT releases to {DATA_FILE}.")
 
 
 if __name__ == "__main__":
