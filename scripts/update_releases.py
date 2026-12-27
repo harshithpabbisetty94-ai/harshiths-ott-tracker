@@ -90,3 +90,37 @@ def enrich_with_tmdb(item):
         print(f"Enriched '{title}' successfully.")
     except Exception as exc:
         print(f"TMDB enrich skipped for '{title}': {exc}")
+
+    return item
+
+
+def main():
+    if not DATA_FILE.exists():
+        DATA_FILE.write_text(
+            json.dumps({"lastUpdated": "", "releases": []}, indent=2),
+            encoding="utf-8",
+        )
+
+    data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+    ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+    data["lastUpdated"] = datetime.datetime.now(ist).isoformat()
+
+    for i, item in enumerate(data.get("releases", [])):
+        needs_enrich = (
+            not item.get("poster")
+            or not item.get("cast")
+            or not item.get("synopsis")
+            or item.get("synopsis") == "Verified OTT release."
+        )
+        if needs_enrich:
+            data["releases"][i] = enrich_with_tmdb(item)
+
+    data["releases"].sort(key=lambda r: r.get("releaseDate", ""), reverse=True)
+    DATA_FILE.write_text(
+        json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8"
+    )
+    print(f"Saved {len(data.get('releases', []))} releases to {DATA_FILE}.")
+
+
+if __name__ == "__main__":
+    main()
