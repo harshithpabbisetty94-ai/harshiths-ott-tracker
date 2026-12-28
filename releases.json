@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T19:08:28.773472+05:30",
+  "lastUpdated": "2026-12-28T22:45:53.129969+05:30",
   "todayDate": "2026-12-28",
   "platformLogos": {
     "Netflix": "https://image.tmdb.org/t/p/w300/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
@@ -3851,8 +3851,9 @@
       "title": "Rangbaaz",
       "type": "Web Series",
       "originalLanguage": "Hindi",
-      "platform": "VI movies and tv",
+      "platform": "ZEE5",
       "platforms": [
+        "ZEE5",
         "VI movies and tv"
       ],
       "releaseDate": "2018-12-22",
@@ -4706,7 +4707,8 @@
       "originalLanguage": "English",
       "platform": "JioHotstar",
       "platforms": [
-        "JioHotstar"
+        "JioHotstar",
+        "Apple TV+"
       ],
       "releaseDate": "2026-12-15",
       "ottDate": "2026-12-15",
@@ -5184,6 +5186,76 @@
       "tagline": "No gun, no bullets, only evidence and the truth!",
       "ottDateSource": "digital_in",
       "lastVerified": "2026-12-28T12:45:18.081127+05:30"
+    },
+    {
+      "id": "the-amazing-digital-circus-sideshow",
+      "tmdbId": 345849,
+      "mediaType": "tv",
+      "title": "The Amazing Digital Circus: Sideshow",
+      "type": "Web Series",
+      "originalLanguage": "English",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix"
+      ],
+      "releaseDate": "2026-12-11",
+      "ottDate": "2026-12-11",
+      "isToday": false,
+      "poster": "https://image.tmdb.org/t/p/w500/6UYPbRCqNiQZzZyL1kL9CKLEPUC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/pPaLp0qK0B4MYyulergBR0lDtJ.jpg",
+      "synopsis": "Follows the gang's adventures and pastimes before, between and maybe even after the events of the main show.",
+      "rating": 8.3,
+      "voteCount": 3,
+      "genre": [
+        "Comedy",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Animation"
+      ],
+      "runtime": "1 Season",
+      "trailerUrl": "",
+      "watchLink": "",
+      "cast": [
+        {
+          "name": "Lizzie Freeman",
+          "character": "Pomni",
+          "photo": "https://image.tmdb.org/t/p/w185/h6R9y6VegUkTqJVGIkBXjMHYuGB.jpg"
+        },
+        {
+          "name": "Alex Rochon",
+          "character": "Caine",
+          "photo": "https://image.tmdb.org/t/p/w185/1yRNVElkBZl19fYSAAtrqxmwnIU.jpg"
+        },
+        {
+          "name": "Michael Kovach",
+          "character": "Jax",
+          "photo": "https://image.tmdb.org/t/p/w185/zUTjC1AiLgNAuHtl8yhiwqdpqAo.jpg"
+        },
+        {
+          "name": "Amanda Hufford",
+          "character": "Ragatha",
+          "photo": "https://image.tmdb.org/t/p/w185/4c89ydeGf8b58DN0KBvaRFsqrEO.jpg"
+        },
+        {
+          "name": "Marissa Lenti",
+          "character": "Gangle",
+          "photo": "https://image.tmdb.org/t/p/w185/wAeWZ0nCxImIlFj547RwOOEus1B.jpg"
+        },
+        {
+          "name": "Sean Chiplock",
+          "character": "Kinger",
+          "photo": "https://image.tmdb.org/t/p/w185/8P5OURG4GSdvzt17EqO2W9L8rbz.jpg"
+        },
+        {
+          "name": "Ashley Nichols",
+          "character": "Zooble",
+          "photo": "https://image.tmdb.org/t/p/w185/g0ar2UUsoh7K8bKGnJGGGGDPZze.jpg"
+        }
+      ],
+      "source": "discover",
+      "tagline": "An incredible, amazing, revolutionary non-pollutionary entertainment wonder!",
+      "isNewSeason": false,
+      "lastVerified": "2026-12-28T22:45:53.129969+05:30"
     },
     {
       "id": "summer-holidays",
