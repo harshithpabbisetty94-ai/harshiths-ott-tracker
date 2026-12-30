@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T10:57:00.014060+05:30",
+  "lastUpdated": "2026-12-30T14:46:28.257146+05:30",
   "todayDate": "2026-12-30",
   "platformLogos": {
     "Netflix": "https://image.tmdb.org/t/p/w300/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
@@ -55,6 +55,263 @@
     "Movie Sphere+": "https://image.tmdb.org/t/p/w300/cwpaNw66WEktj6uUNstZpG7cBIF.png"
   },
   "releases": [
+    {
+      "id": "only-murders-in-the-building",
+      "tmdbId": 107113,
+      "mediaType": "tv",
+      "title": "Only Murders in the Building",
+      "type": "Web Series",
+      "originalLanguage": "English",
+      "platform": "JioHotstar",
+      "platforms": [
+        "JioHotstar",
+        "VI movies and tv"
+      ],
+      "releaseDate": "2021-08-31",
+      "ottDate": "2026-12-29",
+      "isToday": false,
+      "poster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+      "synopsis": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+      "rating": 8.4,
+      "voteCount": 2414,
+      "genre": [
+        "Comedy",
+        "Mystery",
+        "Crime"
+      ],
+      "runtime": "6 Seasons",
+      "trailerUrl": "https://www.youtube.com/watch?v=JRgyBaTulbs",
+      "watchLink": "https://www.themoviedb.org/tv/107113-only-murders-in-the-building/watch?locale=IN",
+      "cast": [
+        {
+          "name": "Steve Martin",
+          "character": "Charles-Haden Savage",
+          "photo": "https://image.tmdb.org/t/p/w185/d0KthX8hVWU9BxTCG1QUO8FURRm.jpg"
+        },
+        {
+          "name": "Martin Short",
+          "character": "Oliver Putnam",
+          "photo": "https://image.tmdb.org/t/p/w185/vWoZIOk7K8TSKu1IN90akswsWjZ.jpg"
+        },
+        {
+          "name": "Selena Gomez",
+          "character": "Mabel Mora",
+          "photo": "https://image.tmdb.org/t/p/w185/fLjGtchxniZtAxnZsFzDn2lsWmY.jpg"
+        }
+      ],
+      "source": "discover",
+      "tagline": "The building always wins.",
+      "isNewSeason": true,
+      "seasonNumber": 6,
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
+    },
+    {
+      "id": "stick",
+      "tmdbId": 248830,
+      "mediaType": "tv",
+      "title": "Stick",
+      "type": "Web Series",
+      "originalLanguage": "English",
+      "platform": "Apple TV+",
+      "platforms": [
+        "Apple TV+"
+      ],
+      "releaseDate": "2025-06-03",
+      "ottDate": "2026-12-29",
+      "isToday": false,
+      "poster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
+      "synopsis": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
+      "rating": 7.4,
+      "voteCount": 170,
+      "genre": [
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": "2 Seasons",
+      "trailerUrl": "https://www.youtube.com/watch?v=72oB_zVF_6o",
+      "watchLink": "https://www.themoviedb.org/tv/248830-stick/watch?locale=IN",
+      "cast": [
+        {
+          "name": "Owen Wilson",
+          "character": "Pryce Cahill",
+          "photo": "https://image.tmdb.org/t/p/w185/lFxHIlcywMlYpe6wkW39sfBrqag.jpg"
+        },
+        {
+          "name": "Peter Dager",
+          "character": "Santi",
+          "photo": "https://image.tmdb.org/t/p/w185/iYo3oUqaWcrQizMFPyWJtlW8xrT.jpg"
+        },
+        {
+          "name": "Lilli Kay",
+          "character": "Zero",
+          "photo": "https://image.tmdb.org/t/p/w185/21wRVVOMT3eQnLCioxxOnPD4r60.jpg"
+        },
+        {
+          "name": "Mariana Treviño",
+          "character": "Elena",
+          "photo": "https://image.tmdb.org/t/p/w185/4pSXXgiK0AtJA9JyF3Vc43Tcqug.jpg"
+        },
+        {
+          "name": "Timothy Olyphant",
+          "character": "Clark Ross",
+          "photo": "https://image.tmdb.org/t/p/w185/ccQzw9I1BYBv0HHVJr4cvAWjtkI.jpg"
+        },
+        {
+          "name": "Marc Maron",
+          "character": "Mitts",
+          "photo": "https://image.tmdb.org/t/p/w185/xzRBK8hR6693VQWmr3Wx2UVoA5P.jpg"
+        }
+      ],
+      "source": "discover",
+      "tagline": "Take another swing.",
+      "isNewSeason": true,
+      "seasonNumber": 2,
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
+    },
+    {
+      "id": "bad-monkey",
+      "tmdbId": 130853,
+      "mediaType": "tv",
+      "title": "Bad Monkey",
+      "type": "Web Series",
+      "originalLanguage": "English",
+      "platform": "Apple TV+",
+      "platforms": [
+        "Apple TV+"
+      ],
+      "releaseDate": "2024-08-13",
+      "ottDate": "2026-12-29",
+      "isToday": false,
+      "poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
+      "synopsis": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+      "rating": 7.2,
+      "voteCount": 263,
+      "genre": [
+        "Comedy",
+        "Crime"
+      ],
+      "runtime": "2 Seasons",
+      "trailerUrl": "https://www.youtube.com/watch?v=RokJ4M2UjNc",
+      "watchLink": "https://www.themoviedb.org/tv/130853-bad-monkey/watch?locale=IN",
+      "cast": [
+        {
+          "name": "Vince Vaughn",
+          "character": "Andrew Yancy",
+          "photo": "https://image.tmdb.org/t/p/w185/qImHvsd7SFJh46Ujx50xUfkeMNz.jpg"
+        },
+        {
+          "name": "Natalie Martinez",
+          "character": "Dr. Rosa Campensino",
+          "photo": "https://image.tmdb.org/t/p/w185/cFn0OI9c8aypx20hm3XpTqkrMEx.jpg"
+        },
+        {
+          "name": "John Ortiz",
+          "character": "Rogelio 'Ro' Burton",
+          "photo": "https://image.tmdb.org/t/p/w185/o2SOFI53N6Gv5S3fDEBNbeimbzY.jpg"
+        },
+        {
+          "name": "Charlotte Lawrence",
+          "character": "Caitlin Stripling",
+          "photo": "https://image.tmdb.org/t/p/w185/3EQbrMsZG4KMmEMCRKZIOUcp6cb.jpg"
+        },
+        {
+          "name": "John Malkovich",
+          "character": "Spencer",
+          "photo": "https://image.tmdb.org/t/p/w185/7GoOdGNc4ra1L0F5nJTkmIB37iu.jpg"
+        },
+        {
+          "name": "Yvonne Strahovski",
+          "character": "Delaney",
+          "photo": "https://image.tmdb.org/t/p/w185/giUmbTd2Kw5BSWHHSFLgVjJqIGl.jpg"
+        },
+        {
+          "name": "Zavior Phillips",
+          "character": "Eddie",
+          "photo": "https://image.tmdb.org/t/p/w185/iWeNOJZUta17GBDJJYvicdlrlW0.jpg"
+        }
+      ],
+      "source": "discover",
+      "tagline": "Everyone's favorite food inspector is back.",
+      "isNewSeason": true,
+      "seasonNumber": 2,
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
+    },
+    {
+      "id": "kaun-banega-crorepati",
+      "tmdbId": 911,
+      "mediaType": "tv",
+      "title": "Kaun Banega Crorepati",
+      "type": "Web Series",
+      "originalLanguage": "Hindi",
+      "platform": "SonyLIV",
+      "platforms": [
+        "SonyLIV",
+        "VI movies and tv"
+      ],
+      "releaseDate": "2000-07-03",
+      "ottDate": "2026-12-29",
+      "isToday": false,
+      "poster": "https://image.tmdb.org/t/p/w500/8srHjzgZq9V9sgsTkIwGARDyADj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/u0306BuqVMpMR7y57OpWZnm7WLI.jpg",
+      "synopsis": "Hosted by India's biggest superstar, Amitabh Bachchan, one of the biggest shows is here to entertain millions, change lives and make dreams come true.",
+      "rating": 6.7,
+      "voteCount": 35,
+      "genre": [
+        "Reality"
+      ],
+      "runtime": "18 Seasons",
+      "trailerUrl": "",
+      "watchLink": "https://www.themoviedb.org/tv/911-kaun-bnega-krod-pti/watch?locale=IN",
+      "cast": [
+        {
+          "name": "Amitabh Bachchan",
+          "character": "Self - Host",
+          "photo": "https://image.tmdb.org/t/p/w185/u69PvpWqGkywSm0YjFiw77j9eqS.jpg"
+        }
+      ],
+      "source": "discover",
+      "tagline": "",
+      "isNewSeason": true,
+      "seasonNumber": 18,
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
+    },
+    {
+      "id": "wwe-nxt",
+      "tmdbId": 31991,
+      "mediaType": "tv",
+      "title": "WWE NXT",
+      "type": "Web Series",
+      "originalLanguage": "English",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix"
+      ],
+      "releaseDate": "2010-02-23",
+      "ottDate": "2026-12-29",
+      "isToday": false,
+      "poster": "https://image.tmdb.org/t/p/w500/9nLBX5Bf7PW4FAaWJLXpFFdeTlV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/2ugy3IP3yvdRdEepHDOml82TKFT.jpg",
+      "synopsis": "Wrestlers will portray heroes or villains as they follow a series of events that build tension and culminate in a wrestling match or series of matches.",
+      "rating": 6.6,
+      "voteCount": 136,
+      "genre": [
+        "Action & Adventure",
+        "Drama",
+        "Reality"
+      ],
+      "runtime": "21 Seasons",
+      "trailerUrl": "https://www.youtube.com/watch?v=c_hKd04nruM",
+      "watchLink": "https://www.themoviedb.org/tv/31991-wwe-nxt/watch?locale=IN",
+      "cast": [],
+      "source": "discover",
+      "tagline": "WWE NXT features the next generation of Superstars battling to make an impact.",
+      "isNewSeason": true,
+      "seasonNumber": 20,
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
+    },
     {
       "id": "nbc100-the-live-celebration",
       "tmdbId": 1829507,
@@ -135,7 +392,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "raw",
@@ -167,46 +424,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 34,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
-    },
-    {
-      "id": "kaun-banega-crorepati",
-      "tmdbId": 911,
-      "mediaType": "tv",
-      "title": "Kaun Banega Crorepati",
-      "type": "Web Series",
-      "originalLanguage": "Hindi",
-      "platform": "SonyLIV",
-      "platforms": [
-        "SonyLIV",
-        "VI movies and tv"
-      ],
-      "releaseDate": "2000-07-03",
-      "ottDate": "2026-12-28",
-      "isToday": false,
-      "poster": "https://image.tmdb.org/t/p/w500/8srHjzgZq9V9sgsTkIwGARDyADj.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/u0306BuqVMpMR7y57OpWZnm7WLI.jpg",
-      "synopsis": "Hosted by India's biggest superstar, Amitabh Bachchan, one of the biggest shows is here to entertain millions, change lives and make dreams come true.",
-      "rating": 6.7,
-      "voteCount": 35,
-      "genre": [
-        "Reality"
-      ],
-      "runtime": "18 Seasons",
-      "trailerUrl": "",
-      "watchLink": "https://www.themoviedb.org/tv/911-kaun-bnega-krod-pti/watch?locale=IN",
-      "cast": [
-        {
-          "name": "Amitabh Bachchan",
-          "character": "Self - Host",
-          "photo": "https://image.tmdb.org/t/p/w185/u69PvpWqGkywSm0YjFiw77j9eqS.jpg"
-        }
-      ],
-      "source": "discover",
-      "tagline": "",
-      "isNewSeason": true,
-      "seasonNumber": 18,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "titans",
@@ -290,7 +508,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "christmas-with-snoop",
@@ -372,7 +590,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "singgaramm",
@@ -439,7 +657,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "only-me",
@@ -488,7 +706,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "maya-lady",
@@ -546,7 +764,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "drones",
@@ -622,7 +840,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "dexter-resurrection",
@@ -642,7 +860,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "synopsis": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "rating": 8.6,
-      "voteCount": 864,
+      "voteCount": 867,
       "genre": [
         "Crime",
         "Drama",
@@ -707,7 +925,7 @@
       "tagline": "Back and sharper than ever.",
       "isNewSeason": true,
       "seasonNumber": 2,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "the-simpsons",
@@ -772,7 +990,7 @@
       "tagline": "Just a product of society that's lost its good manners.",
       "isNewSeason": true,
       "seasonNumber": 38,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "universal-basic-guys",
@@ -827,7 +1045,7 @@
       "tagline": "No job. No prob.",
       "isNewSeason": true,
       "seasonNumber": 3,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "the-trust",
@@ -868,7 +1086,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "https://www.themoviedb.org/movie/1843733-the-king-s-trust/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=xVjpzd-fsJU",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "animal-oddballs",
@@ -904,7 +1122,7 @@
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/343816-animal-oddballs/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=AiCSR-BFpL4",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "aakasamlo-oka-tara",
@@ -986,7 +1204,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1322273-akasm-lo-ok-tar/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=qeKB7vEpcM8",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "harry-potter",
@@ -1004,7 +1222,7 @@
         {
           "name": "Dominic McLaughlin",
           "character": "Harry Potter",
-          "photo": "https://image.tmdb.org/t/p/w185/vlvBFWJ6Q1ZWZTWckEPG2vGY8nz.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/ubXMOgbth1aziiH2rl3TzyhYtJQ.jpg"
         },
         {
           "name": "Arabella Stanton",
@@ -1064,11 +1282,11 @@
       ],
       "ottDate": "2026-12-25",
       "rating": 7.9,
-      "voteCount": 374,
+      "voteCount": 380,
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/224377-harry-potter/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "bachelor-party-d-eux",
@@ -1152,7 +1370,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "wwe-friday-night-smackdown",
@@ -1184,7 +1402,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 28,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "mission-cross-2",
@@ -1261,11 +1479,11 @@
         "Netflix"
       ],
       "ottDate": "2026-12-25",
-      "rating": 7.2,
-      "voteCount": 20,
+      "rating": 7.4,
+      "voteCount": 21,
       "watchLink": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=aDrr_NnPoAY",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "fatherland",
@@ -1348,7 +1566,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "vrushakarma",
@@ -1431,7 +1649,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1395627-vrskrm/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "cosmic-samson",
@@ -1515,7 +1733,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1179380-kosmik-samsn/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "nfl-netflix-gameday-christmas-packers-vs-bears",
@@ -1543,7 +1761,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "",
       "trailerUrl": "",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "nfl-netflix-gameday-christmas-bills-vs-broncos",
@@ -1582,7 +1800,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "https://www.themoviedb.org/movie/1890343-nfl-netflix-gameday-christmas-bills-vs-broncos/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "adhure-hum-adhure-tum",
@@ -1664,7 +1882,71 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1395907-adhure-hm-adhure-tum/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=M2wxzsMf7Fw",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
+    },
+    {
+      "id": "emily-in-paris",
+      "tmdbId": 82596,
+      "mediaType": "tv",
+      "title": "Emily in Paris",
+      "type": "Web Series",
+      "originalLanguage": "English",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix"
+      ],
+      "releaseDate": "2020-10-02",
+      "ottDate": "2026-12-24",
+      "isToday": false,
+      "poster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
+      "synopsis": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+      "rating": 7.5,
+      "voteCount": 1647,
+      "genre": [
+        "Drama",
+        "Comedy"
+      ],
+      "runtime": "6 Seasons",
+      "trailerUrl": "https://www.youtube.com/watch?v=lptctjAT-Mk",
+      "watchLink": "https://www.themoviedb.org/tv/82596-emily-in-paris/watch?locale=IN",
+      "cast": [
+        {
+          "name": "Lily Collins",
+          "character": "Emily Cooper",
+          "photo": "https://image.tmdb.org/t/p/w185/5bhcp0CyTdHgfW8x45ZKewDnjMc.jpg"
+        },
+        {
+          "name": "Philippine Leroy-Beaulieu",
+          "character": "Sylvie Grateau",
+          "photo": "https://image.tmdb.org/t/p/w185/1wt9AWB8HQz23VDmcZA0tVQn0vx.jpg"
+        },
+        {
+          "name": "Ashley Park",
+          "character": "Mindy Chen",
+          "photo": "https://image.tmdb.org/t/p/w185/4svlSinyW4IAapax4uk9oEdvPZR.jpg"
+        },
+        {
+          "name": "Lucas Bravo",
+          "character": "Gabriel",
+          "photo": "https://image.tmdb.org/t/p/w185/uO6vMlJBMASyOQMisvnPehjsfJB.jpg"
+        },
+        {
+          "name": "Samuel Arnold",
+          "character": "Julien",
+          "photo": "https://image.tmdb.org/t/p/w185/r5cHeGdcOXHfNjeGamlJG1WQLRS.jpg"
+        },
+        {
+          "name": "Bruno Gouery",
+          "character": "Luc",
+          "photo": "https://image.tmdb.org/t/p/w185/w0JGP6mtph0PAaRmXagD9PcpQ5M.jpg"
+        }
+      ],
+      "source": "discover",
+      "tagline": "The best journeys take unexpected turns.",
+      "isNewSeason": true,
+      "seasonNumber": 6,
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "hail-mary",
@@ -1683,8 +1965,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w780/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
       "synopsis": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
-      "rating": 7.6,
-      "voteCount": 9,
+      "rating": 7.3,
+      "voteCount": 10,
       "genre": [
         "Thriller",
         "Crime",
@@ -1749,71 +2031,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
-    },
-    {
-      "id": "emily-in-paris",
-      "tmdbId": 82596,
-      "mediaType": "tv",
-      "title": "Emily in Paris",
-      "type": "Web Series",
-      "originalLanguage": "English",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix"
-      ],
-      "releaseDate": "2020-10-02",
-      "ottDate": "2026-12-24",
-      "isToday": false,
-      "poster": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
-      "synopsis": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
-      "rating": 7.5,
-      "voteCount": 1646,
-      "genre": [
-        "Drama",
-        "Comedy"
-      ],
-      "runtime": "6 Seasons",
-      "trailerUrl": "https://www.youtube.com/watch?v=lptctjAT-Mk",
-      "watchLink": "https://www.themoviedb.org/tv/82596-emily-in-paris/watch?locale=IN",
-      "cast": [
-        {
-          "name": "Lily Collins",
-          "character": "Emily Cooper",
-          "photo": "https://image.tmdb.org/t/p/w185/5bhcp0CyTdHgfW8x45ZKewDnjMc.jpg"
-        },
-        {
-          "name": "Philippine Leroy-Beaulieu",
-          "character": "Sylvie Grateau",
-          "photo": "https://image.tmdb.org/t/p/w185/1wt9AWB8HQz23VDmcZA0tVQn0vx.jpg"
-        },
-        {
-          "name": "Ashley Park",
-          "character": "Mindy Chen",
-          "photo": "https://image.tmdb.org/t/p/w185/4svlSinyW4IAapax4uk9oEdvPZR.jpg"
-        },
-        {
-          "name": "Lucas Bravo",
-          "character": "Gabriel",
-          "photo": "https://image.tmdb.org/t/p/w185/uO6vMlJBMASyOQMisvnPehjsfJB.jpg"
-        },
-        {
-          "name": "Samuel Arnold",
-          "character": "Julien",
-          "photo": "https://image.tmdb.org/t/p/w185/r5cHeGdcOXHfNjeGamlJG1WQLRS.jpg"
-        },
-        {
-          "name": "Bruno Gouery",
-          "character": "Luc",
-          "photo": "https://image.tmdb.org/t/p/w185/w0JGP6mtph0PAaRmXagD9PcpQ5M.jpg"
-        }
-      ],
-      "source": "discover",
-      "tagline": "The best journeys take unexpected turns.",
-      "isNewSeason": true,
-      "seasonNumber": 6,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "nakhrewaalii",
@@ -1895,7 +2113,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "haiwaan",
@@ -1977,7 +2195,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1475799-haivan/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=Bm5S7ZKk6K8",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "signal-at-11-30",
@@ -2039,7 +2257,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1634545-signal-at-11-30/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "gabriel-iglesias-lone-star-fluffy",
@@ -2075,7 +2293,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "https://www.themoviedb.org/movie/1837248-gabriel-iglesias-lone-star-fluffy/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "doosra",
@@ -2137,7 +2355,7 @@
       "source": "discover",
       "tagline": "India's other freedom struggle!",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "the-further-mis-adventures-of-cliff-booth",
@@ -2157,7 +2375,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
       "synopsis": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "rating": 7.3,
-      "voteCount": 500,
+      "voteCount": 507,
       "genre": [
         "Comedy",
         "Crime"
@@ -2174,7 +2392,7 @@
         {
           "name": "Elizabeth Debicki",
           "character": "Karen Crosby",
-          "photo": "https://image.tmdb.org/t/p/w185/rQfaJSFkOWDrANc1G6liK9O4wy3.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/uszKiJ85lXmbNpUZ4n8dQg9OtPn.jpg"
         },
         {
           "name": "Scott Caan",
@@ -2220,7 +2438,7 @@
       "source": "discover",
       "tagline": "Penniless, pitiless... principled.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "pehla-pyaar-doosri-baar",
@@ -2288,7 +2506,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "beast-games",
@@ -2361,7 +2579,7 @@
       "tagline": "1,000 players. 5 million dollars. 1 winner.",
       "isNewSeason": true,
       "seasonNumber": 3,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "live-at-the-apollo",
@@ -2400,225 +2618,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 21,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
-    },
-    {
-      "id": "only-murders-in-the-building",
-      "tmdbId": 107113,
-      "mediaType": "tv",
-      "title": "Only Murders in the Building",
-      "type": "Web Series",
-      "originalLanguage": "English",
-      "platform": "JioHotstar",
-      "platforms": [
-        "JioHotstar",
-        "VI movies and tv"
-      ],
-      "releaseDate": "2021-08-31",
-      "ottDate": "2026-12-22",
-      "isToday": false,
-      "poster": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-      "synopsis": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-      "rating": 8.4,
-      "voteCount": 2413,
-      "genre": [
-        "Comedy",
-        "Mystery",
-        "Crime"
-      ],
-      "runtime": "6 Seasons",
-      "trailerUrl": "https://www.youtube.com/watch?v=JRgyBaTulbs",
-      "watchLink": "https://www.themoviedb.org/tv/107113-only-murders-in-the-building/watch?locale=IN",
-      "cast": [
-        {
-          "name": "Steve Martin",
-          "character": "Charles-Haden Savage",
-          "photo": "https://image.tmdb.org/t/p/w185/d0KthX8hVWU9BxTCG1QUO8FURRm.jpg"
-        },
-        {
-          "name": "Martin Short",
-          "character": "Oliver Putnam",
-          "photo": "https://image.tmdb.org/t/p/w185/vWoZIOk7K8TSKu1IN90akswsWjZ.jpg"
-        },
-        {
-          "name": "Selena Gomez",
-          "character": "Mabel Mora",
-          "photo": "https://image.tmdb.org/t/p/w185/fLjGtchxniZtAxnZsFzDn2lsWmY.jpg"
-        }
-      ],
-      "source": "discover",
-      "tagline": "The building always wins.",
-      "isNewSeason": true,
-      "seasonNumber": 6,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
-    },
-    {
-      "id": "stick",
-      "tmdbId": 248830,
-      "mediaType": "tv",
-      "title": "Stick",
-      "type": "Web Series",
-      "originalLanguage": "English",
-      "platform": "Apple TV+",
-      "platforms": [
-        "Apple TV+"
-      ],
-      "releaseDate": "2025-06-03",
-      "ottDate": "2026-12-22",
-      "isToday": false,
-      "poster": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-      "synopsis": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
-      "rating": 7.4,
-      "voteCount": 169,
-      "genre": [
-        "Comedy",
-        "Drama"
-      ],
-      "runtime": "2 Seasons",
-      "trailerUrl": "https://www.youtube.com/watch?v=72oB_zVF_6o",
-      "watchLink": "https://www.themoviedb.org/tv/248830-stick/watch?locale=IN",
-      "cast": [
-        {
-          "name": "Owen Wilson",
-          "character": "Pryce Cahill",
-          "photo": "https://image.tmdb.org/t/p/w185/lFxHIlcywMlYpe6wkW39sfBrqag.jpg"
-        },
-        {
-          "name": "Peter Dager",
-          "character": "Santi",
-          "photo": "https://image.tmdb.org/t/p/w185/iYo3oUqaWcrQizMFPyWJtlW8xrT.jpg"
-        },
-        {
-          "name": "Lilli Kay",
-          "character": "Zero",
-          "photo": "https://image.tmdb.org/t/p/w185/21wRVVOMT3eQnLCioxxOnPD4r60.jpg"
-        },
-        {
-          "name": "Mariana Treviño",
-          "character": "Elena",
-          "photo": "https://image.tmdb.org/t/p/w185/4pSXXgiK0AtJA9JyF3Vc43Tcqug.jpg"
-        },
-        {
-          "name": "Timothy Olyphant",
-          "character": "Clark Ross",
-          "photo": "https://image.tmdb.org/t/p/w185/ccQzw9I1BYBv0HHVJr4cvAWjtkI.jpg"
-        },
-        {
-          "name": "Marc Maron",
-          "character": "Mitts",
-          "photo": "https://image.tmdb.org/t/p/w185/xzRBK8hR6693VQWmr3Wx2UVoA5P.jpg"
-        }
-      ],
-      "source": "discover",
-      "tagline": "Take another swing.",
-      "isNewSeason": true,
-      "seasonNumber": 2,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
-    },
-    {
-      "id": "bad-monkey",
-      "tmdbId": 130853,
-      "mediaType": "tv",
-      "title": "Bad Monkey",
-      "type": "Web Series",
-      "originalLanguage": "English",
-      "platform": "Apple TV+",
-      "platforms": [
-        "Apple TV+"
-      ],
-      "releaseDate": "2024-08-13",
-      "ottDate": "2026-12-22",
-      "isToday": false,
-      "poster": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
-      "synopsis": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-      "rating": 7.2,
-      "voteCount": 261,
-      "genre": [
-        "Comedy",
-        "Crime"
-      ],
-      "runtime": "2 Seasons",
-      "trailerUrl": "https://www.youtube.com/watch?v=RokJ4M2UjNc",
-      "watchLink": "https://www.themoviedb.org/tv/130853-bad-monkey/watch?locale=IN",
-      "cast": [
-        {
-          "name": "Vince Vaughn",
-          "character": "Andrew Yancy",
-          "photo": "https://image.tmdb.org/t/p/w185/qImHvsd7SFJh46Ujx50xUfkeMNz.jpg"
-        },
-        {
-          "name": "Natalie Martinez",
-          "character": "Dr. Rosa Campensino",
-          "photo": "https://image.tmdb.org/t/p/w185/cFn0OI9c8aypx20hm3XpTqkrMEx.jpg"
-        },
-        {
-          "name": "John Ortiz",
-          "character": "Rogelio 'Ro' Burton",
-          "photo": "https://image.tmdb.org/t/p/w185/o2SOFI53N6Gv5S3fDEBNbeimbzY.jpg"
-        },
-        {
-          "name": "Charlotte Lawrence",
-          "character": "Caitlin Stripling",
-          "photo": "https://image.tmdb.org/t/p/w185/3EQbrMsZG4KMmEMCRKZIOUcp6cb.jpg"
-        },
-        {
-          "name": "John Malkovich",
-          "character": "Spencer",
-          "photo": "https://image.tmdb.org/t/p/w185/7GoOdGNc4ra1L0F5nJTkmIB37iu.jpg"
-        },
-        {
-          "name": "Yvonne Strahovski",
-          "character": "Delaney",
-          "photo": "https://image.tmdb.org/t/p/w185/giUmbTd2Kw5BSWHHSFLgVjJqIGl.jpg"
-        },
-        {
-          "name": "Zavior Phillips",
-          "character": "Eddie",
-          "photo": "https://image.tmdb.org/t/p/w185/iWeNOJZUta17GBDJJYvicdlrlW0.jpg"
-        }
-      ],
-      "source": "discover",
-      "tagline": "Everyone's favorite food inspector is back.",
-      "isNewSeason": true,
-      "seasonNumber": 2,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
-    },
-    {
-      "id": "wwe-nxt",
-      "tmdbId": 31991,
-      "mediaType": "tv",
-      "title": "WWE NXT",
-      "type": "Web Series",
-      "originalLanguage": "English",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix"
-      ],
-      "releaseDate": "2010-02-23",
-      "ottDate": "2026-12-22",
-      "isToday": false,
-      "poster": "https://image.tmdb.org/t/p/w500/9nLBX5Bf7PW4FAaWJLXpFFdeTlV.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/2ugy3IP3yvdRdEepHDOml82TKFT.jpg",
-      "synopsis": "Wrestlers will portray heroes or villains as they follow a series of events that build tension and culminate in a wrestling match or series of matches.",
-      "rating": 6.6,
-      "voteCount": 136,
-      "genre": [
-        "Action & Adventure",
-        "Drama",
-        "Reality"
-      ],
-      "runtime": "21 Seasons",
-      "trailerUrl": "https://www.youtube.com/watch?v=c_hKd04nruM",
-      "watchLink": "https://www.themoviedb.org/tv/31991-wwe-nxt/watch?locale=IN",
-      "cast": [],
-      "source": "discover",
-      "tagline": "WWE NXT features the next generation of Superstars battling to make an impact.",
-      "isNewSeason": true,
-      "seasonNumber": 20,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "untold-one-giant-upset",
@@ -2699,7 +2699,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "https://www.themoviedb.org/movie/1827575-untold-one-giant-upset/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=z2GG7kWp5P8",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "the-gilded-age",
@@ -2782,7 +2782,7 @@
       "tagline": "What's your family worth?",
       "isNewSeason": true,
       "seasonNumber": 4,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "saturday-night-live",
@@ -2866,7 +2866,7 @@
       "tagline": "Live from New York, it's Saturday Night!",
       "isNewSeason": true,
       "seasonNumber": 52,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "tulsa-king",
@@ -2886,7 +2886,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
       "synopsis": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
       "rating": 8.3,
-      "voteCount": 3047,
+      "voteCount": 3049,
       "genre": [
         "Crime",
         "Drama",
@@ -2951,7 +2951,7 @@
       "tagline": "Storms break. Kings don't.",
       "isNewSeason": true,
       "seasonNumber": 4,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "frisco-king",
@@ -3009,7 +3009,7 @@
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/296244-frisco-king/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=s3EPaBCzwXM",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "sathyavan-savithiri",
@@ -3092,7 +3092,7 @@
       "source": "discover",
       "tagline": "Love on trial. Truth in the crosshairs.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "gary-gulman-grandiloquent",
@@ -3128,7 +3128,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "https://www.themoviedb.org/movie/1859842-gary-gulman-grandiloquent/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=5ylCn3z4Gy4",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "ray-gunn",
@@ -3148,7 +3148,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
       "synopsis": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "rating": 7.9,
-      "voteCount": 521,
+      "voteCount": 528,
       "genre": [
         "Animation",
         "Science Fiction",
@@ -3213,7 +3213,7 @@
       "source": "discover",
       "tagline": "Everyone's a suspect.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "o-m-operation-mole",
@@ -3297,7 +3297,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "paw-patrol",
@@ -3309,7 +3309,6 @@
       "platform": "Netflix",
       "platforms": [
         "Netflix",
-        "JioHotstar",
         "Tata Play"
       ],
       "releaseDate": "2013-08-12",
@@ -3332,7 +3331,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 14,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "good-mythical-morning",
@@ -3375,7 +3374,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 31,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "boston-blue",
@@ -3444,7 +3443,7 @@
       "tagline": "Boston just got a little bit bluer.",
       "isNewSeason": true,
       "seasonNumber": 2,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "living-the-dream",
@@ -3516,7 +3515,7 @@
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/305520-living-the-dream/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=kufMgxRyA9k",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "love-scam-aur-dhokha-the-sukesh-chandrashekhar-story",
@@ -3552,7 +3551,7 @@
       "voteCount": 2,
       "watchLink": "https://www.themoviedb.org/movie/1852796-love-scam-aur-dhokha-the-sukesh-chandrashekhar-story/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "udta-teer",
@@ -3635,7 +3634,7 @@
       "source": "discover",
       "tagline": "Deshbhakti yaad hai, par desh nahi.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "when-the-world-stands-still",
@@ -3718,7 +3717,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "raising-the-cannons",
@@ -3774,7 +3773,7 @@
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/342511-raising-the-cannons/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=WR-wo2hHMig",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "tu-hai-meri-kiran",
@@ -3837,7 +3836,7 @@
       "source": "discover",
       "tagline": "She found a connection. He found an obsession.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "rangbaaz",
@@ -3846,9 +3845,8 @@
       "title": "Rangbaaz",
       "type": "Web Series",
       "originalLanguage": "Hindi",
-      "platform": "ZEE5",
+      "platform": "VI movies and tv",
       "platforms": [
-        "ZEE5",
         "VI movies and tv"
       ],
       "releaseDate": "2018-12-22",
@@ -3869,15 +3867,35 @@
       "cast": [
         {
           "name": "Mohit Raina",
-          "character": "",
+          "character": "Jigar",
           "photo": "https://image.tmdb.org/t/p/w185/mPQ68Zweqt8HC6tI9tQ8i3KW3g9.jpg"
+        },
+        {
+          "name": "Vijay Raaz",
+          "character": "Baba Huzur",
+          "photo": "https://image.tmdb.org/t/p/w185/bLSjiy51UPjVnTYRDmgRUy1VOwD.jpg"
+        },
+        {
+          "name": "Rajesh Kumar",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/vat8qbqIeumutuToGX0VrtA06M6.jpg"
+        },
+        {
+          "name": "Kanikka Kapur",
+          "character": "Ranjana",
+          "photo": "https://image.tmdb.org/t/p/w185/3VJrF7aYK8wJY0VgRFfTQLcdku6.jpg"
+        },
+        {
+          "name": "Manu Rishi Chadha",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/p1TKO8kY78V8bNLoNBlRkIrr7TJ.jpg"
         }
       ],
       "source": "discover",
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 4,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "crime-302",
@@ -3935,7 +3953,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "courage",
@@ -4017,7 +4035,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "chiranjeevi-s-megaverse",
@@ -4053,7 +4071,7 @@
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/340391-chiranjeevi-s-megaverse/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "ene-repeat",
@@ -4136,7 +4154,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "ted-the-animated-series",
@@ -4199,7 +4217,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "unaccustomed-earth",
@@ -4280,7 +4298,7 @@
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/289729-unaccustomed-earth/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=2UUB54kGsKM",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "chor-nikal-ke-bhaga-2",
@@ -4357,12 +4375,12 @@
       ],
       "ottDate": "2026-12-17",
       "tagline": "",
-      "rating": 4.6,
-      "voteCount": 20,
+      "rating": 4.7,
+      "voteCount": 21,
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1417487-cor-nikl-ke-bhaga/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=-ETeqJjZlKs",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "give-me-some-sugah",
@@ -4439,11 +4457,11 @@
       ],
       "ottDate": "2026-12-16",
       "rating": 7.7,
-      "voteCount": 105,
+      "voteCount": 106,
       "ottDateSource": "digital_global",
       "watchLink": "https://www.themoviedb.org/movie/1559982-give-me-some-sugah/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=tLdpJLVaVRQ",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "a-deadly-affair-the-pamela-smart-story",
@@ -4524,7 +4542,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "https://www.themoviedb.org/movie/1831555-a-deadly-affair-the-pamela-smart-story/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=fdrO-2S84KI",
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
+      "lastVerified": "2026-12-30T14:46:28.257146+05:30"
     },
     {
       "id": "the-chosen-the-three-kings",
