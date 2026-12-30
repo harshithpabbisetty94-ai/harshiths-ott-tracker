@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T07:06:08.121684+05:30",
+  "lastUpdated": "2026-12-30T10:57:00.014060+05:30",
   "todayDate": "2026-12-30",
   "platformLogos": {
     "Netflix": "https://image.tmdb.org/t/p/w300/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
@@ -3309,6 +3309,7 @@
       "platform": "Netflix",
       "platforms": [
         "Netflix",
+        "JioHotstar",
         "Tata Play"
       ],
       "releaseDate": "2013-08-12",
@@ -3845,8 +3846,9 @@
       "title": "Rangbaaz",
       "type": "Web Series",
       "originalLanguage": "Hindi",
-      "platform": "VI movies and tv",
+      "platform": "ZEE5",
       "platforms": [
+        "ZEE5",
         "VI movies and tv"
       ],
       "releaseDate": "2018-12-22",
@@ -10324,7 +10326,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
       "synopsis": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
       "rating": 7.5,
-      "voteCount": 279,
+      "voteCount": 282,
       "genre": [
         "Animation",
         "Family",
@@ -10391,7 +10393,7 @@
       "firstSeenOnOtt": "2026-12-29",
       "tagline": "At midnight, we ride.",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T07:59:13.675532+05:30"
+      "lastVerified": "2026-12-30T10:57:00.014060+05:30"
     },
     {
       "id": "haiku",
