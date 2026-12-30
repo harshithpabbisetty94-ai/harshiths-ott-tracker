@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T14:46:28.257146+05:30",
+  "lastUpdated": "2026-12-30T18:58:54.648592+05:30",
   "todayDate": "2026-12-30",
   "platformLogos": {
     "Netflix": "https://image.tmdb.org/t/p/w300/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
@@ -3309,6 +3309,7 @@
       "platform": "Netflix",
       "platforms": [
         "Netflix",
+        "JioHotstar",
         "Tata Play"
       ],
       "releaseDate": "2013-08-12",
@@ -3845,8 +3846,9 @@
       "title": "Rangbaaz",
       "type": "Web Series",
       "originalLanguage": "Hindi",
-      "platform": "VI movies and tv",
+      "platform": "ZEE5",
       "platforms": [
+        "ZEE5",
         "VI movies and tv"
       ],
       "releaseDate": "2018-12-22",
@@ -5114,7 +5116,7 @@
       "tagline": "In danger lies freedom",
       "isNewSeason": true,
       "seasonNumber": 2,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "prahaar-the-untold-story-of-ujjwal-nikam",
@@ -5198,7 +5200,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "No gun, no bullets, only evidence and the truth!",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-amazing-digital-circus-sideshow",
@@ -5353,7 +5355,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "john-doe",
@@ -5438,7 +5440,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "crime-beat",
@@ -5447,9 +5449,8 @@
       "title": "Crime Beat",
       "type": "Web Series",
       "originalLanguage": "English",
-      "platform": "ZEE5",
+      "platform": "VI movies and tv",
       "platforms": [
-        "ZEE5",
         "VI movies and tv"
       ],
       "releaseDate": "2020-03-07",
@@ -5489,7 +5490,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 8,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "bad-day",
@@ -5508,8 +5509,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
       "synopsis": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "rating": 6.3,
-      "voteCount": 304,
+      "rating": 6.4,
+      "voteCount": 312,
       "genre": [
         "Comedy"
       ],
@@ -5572,7 +5573,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Cameron Diaz is having a very Bad Day.",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "another-disaster-holiday",
@@ -5650,7 +5651,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "aaram",
@@ -5735,7 +5736,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "nayyi-navelli",
@@ -5819,7 +5820,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Bhabhi Daayan Hai!",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "rayavalasa",
@@ -5827,7 +5828,7 @@
       "title": "Rayavalasa",
       "type": "Movie",
       "originalLanguage": "Telugu",
-      "platform": "ZEE5",
+      "platform": "VI movies and tv",
       "releaseDate": "2026-12-11",
       "poster": "https://image.tmdb.org/t/p/w500/pj2zb8GeIhX73O2r0Yl7bawenW0.jpg",
       "backdrop": "",
@@ -5881,7 +5882,6 @@
       "isToday": false,
       "mediaType": "movie",
       "platforms": [
-        "ZEE5",
         "VI movies and tv"
       ],
       "ottDate": "2026-12-11",
@@ -5890,7 +5890,7 @@
       "voteCount": 0,
       "watchLink": "https://www.themoviedb.org/movie/303313-rayvls/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=twYujqqc6ME",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "model-colony",
@@ -5919,7 +5919,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-murder-of-jonben-t-ramsey",
@@ -6002,7 +6002,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "bouma",
@@ -6086,7 +6086,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "timberlake",
@@ -6122,7 +6122,7 @@
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/343253-timberlake/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=sDMNuKvCXOc",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "dnk",
@@ -6196,7 +6196,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "bhogi",
@@ -6273,7 +6273,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1450342-bhogi/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "chicago-p-d",
@@ -6340,7 +6340,7 @@
       "tagline": "Welcome home.",
       "isNewSeason": true,
       "seasonNumber": 14,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "chicago-fire",
@@ -6415,7 +6415,7 @@
       "tagline": "Welcome home.",
       "isNewSeason": true,
       "seasonNumber": 15,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "chicago-med",
@@ -6484,7 +6484,7 @@
       "tagline": "Welcome home.",
       "isNewSeason": true,
       "seasonNumber": 12,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "sing-holiday-dance-off",
@@ -6569,7 +6569,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "overkill-what-happened-to-todd-stermer",
@@ -6601,7 +6601,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "gabby-s-dollhouse-makers-and-bakers-holiday",
@@ -6633,7 +6633,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "ncis",
@@ -6703,7 +6703,7 @@
       "tagline": "Back in force.",
       "isNewSeason": true,
       "seasonNumber": 24,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "ncis-origins",
@@ -6772,7 +6772,7 @@
       "tagline": "The story Gibbs never told.",
       "isNewSeason": true,
       "seasonNumber": 3,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-chosen",
@@ -6795,8 +6795,6 @@
       "rating": 8.9,
       "voteCount": 1121,
       "genre": [
-        "Action & Adventure",
-        "Family",
         "Drama"
       ],
       "runtime": "7 Seasons",
@@ -6848,7 +6846,7 @@
       "tagline": "Rise up.",
       "isNewSeason": true,
       "seasonNumber": 6,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "heartland",
@@ -6899,7 +6897,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 20,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "jayammu-nischayammuraa-with-jagapathi",
@@ -6937,7 +6935,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 2,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "scene",
@@ -6957,7 +6955,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
       "synopsis": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
       "rating": 7.8,
-      "voteCount": 55,
+      "voteCount": 56,
       "genre": [
         "Comedy",
         "Thriller"
@@ -7021,7 +7019,77 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
+    },
+    {
+      "id": "the-devil-s-hour",
+      "tmdbId": 157061,
+      "mediaType": "tv",
+      "title": "The Devil's Hour",
+      "type": "Web Series",
+      "originalLanguage": "English",
+      "platform": "Prime Video",
+      "platforms": [
+        "Prime Video"
+      ],
+      "releaseDate": "2022-10-28",
+      "ottDate": "2026-12-04",
+      "isToday": false,
+      "poster": "https://image.tmdb.org/t/p/w500/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
+      "synopsis": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
+      "rating": 7.2,
+      "voteCount": 370,
+      "genre": [
+        "Mystery",
+        "Crime",
+        "Drama"
+      ],
+      "runtime": "3 Seasons",
+      "trailerUrl": "https://www.youtube.com/watch?v=H5CCF39hIVw",
+      "watchLink": "https://www.themoviedb.org/tv/157061-the-devil-s-hour/watch?locale=IN",
+      "cast": [
+        {
+          "name": "Jessica Raine",
+          "character": "Lucy Chambers",
+          "photo": "https://image.tmdb.org/t/p/w185/ocUr2sWmQ8Q0qAj3ogLxmnKjprK.jpg"
+        },
+        {
+          "name": "Peter Capaldi",
+          "character": "Gideon Shepherd",
+          "photo": "https://image.tmdb.org/t/p/w185/r5bEXZBOSA89SZvv4jjqa4iSgst.jpg"
+        },
+        {
+          "name": "Nikesh Patel",
+          "character": "DI Ravi Dhillon",
+          "photo": "https://image.tmdb.org/t/p/w185/smlWLclZz1IKQVSygl3scLGPhgI.jpg"
+        },
+        {
+          "name": "Phil Dunster",
+          "character": "Mike Stephens",
+          "photo": "https://image.tmdb.org/t/p/w185/mKPBzvglLwMoL2LwShO8eHYGgjo.jpg"
+        },
+        {
+          "name": "Benjamin Chivers",
+          "character": "Isaac Stephens",
+          "photo": "https://image.tmdb.org/t/p/w185/p8fmNMdIjHFSdQ7hDvNQSPJEjVm.jpg"
+        },
+        {
+          "name": "Talia Walker Bassols",
+          "character": "Meredith Warren",
+          "photo": ""
+        },
+        {
+          "name": "Rhiannon Harper-Rafferty",
+          "character": "Debbie Warren",
+          "photo": "https://image.tmdb.org/t/p/w185/30FnhqvrPS6ydNaFrXqQNO0rWro.jpg"
+        }
+      ],
+      "source": "discover",
+      "tagline": "Time to face your fears.",
+      "isNewSeason": true,
+      "seasonNumber": 3,
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "fraggle-rock-a-holiday-gift",
@@ -7089,7 +7157,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1801852-fraggle-rock-a-holiday-gift/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=JhIwpmslObY",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "diary-of-a-wimpy-kid-christmas-the-getaway",
@@ -7107,7 +7175,7 @@
       "isToday": false,
       "poster": "https://image.tmdb.org/t/p/w500/yvlY5yqMKDZRbLe5XrCRi9dOAr3.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w780/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
-      "synopsis": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+      "synopsis": "With the stress of the holidays fast approaching, the Heffley family — to Greg’s dismay — makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it’s cracked up to be. Can their trip be saved, or will their island getaway end in disaster?",
       "rating": 6.7,
       "voteCount": 23,
       "genre": [
@@ -7174,7 +7242,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Get ready for a holiday vacay the wimpy way.",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-gallerist",
@@ -7194,7 +7262,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
       "synopsis": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
       "rating": 6.0,
-      "voteCount": 167,
+      "voteCount": 168,
       "genre": [
         "Comedy",
         "Drama"
@@ -7258,7 +7326,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Lie, cheat and deal.",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "14th",
@@ -7342,7 +7410,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "love-is-blind-south-africa",
@@ -7384,7 +7452,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "o-saathi-re",
@@ -7455,7 +7523,7 @@
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/281722-o-sathi-re/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=ONcwarkfq90",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "srimathi",
@@ -7537,7 +7605,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1737773-srimti/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=Wd2vUy1yiNc",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "breaking-spencer-matthews",
@@ -7580,7 +7648,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "panchayat",
@@ -7654,7 +7722,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 5,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "law-order-special-victims-unit",
@@ -7677,7 +7745,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
       "synopsis": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
       "rating": 8.0,
-      "voteCount": 4460,
+      "voteCount": 4461,
       "genre": [
         "Crime",
         "Drama",
@@ -7727,7 +7795,7 @@
       "tagline": "Hope in the darkness.",
       "isNewSeason": true,
       "seasonNumber": 28,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "celebrity-family-feud",
@@ -7766,7 +7834,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 12,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "law-order",
@@ -7786,7 +7854,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
       "synopsis": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonable doubt. Working together, these expert teams navigate all sides of the complex criminal justice system to make New York a safer place.",
       "rating": 7.3,
-      "voteCount": 755,
+      "voteCount": 756,
       "genre": [
         "Crime",
         "Drama"
@@ -7830,7 +7898,7 @@
       "tagline": "Truth matters.",
       "isNewSeason": true,
       "seasonNumber": 26,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "pride-and-prejudice",
@@ -7912,7 +7980,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "gianmarco-soresi-god-forbid",
@@ -7950,7 +8018,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "orijinal",
@@ -8035,7 +8103,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "my-favorite-murder",
@@ -8051,7 +8119,7 @@
       "releaseDate": "2026-12-03",
       "ottDate": "2026-12-03",
       "isToday": false,
-      "poster": "https://image.tmdb.org/t/p/w500/sgeJMIcgMsvo1AHc0YMZwcKxz8C.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/iP0yhwxyEffevzUrUS1yqzKF0OF.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w780/rc7ggGGGQe51K31d7Z4BvAzpxgK.jpg",
       "synopsis": "Karen Kilgariff and Georgia Hardstark take their wildly popular podcast on tour across the United States, blending true crime, comedy, and deeply personal storytelling from their passionate community of Murderinos.",
       "rating": 5.5,
@@ -8078,7 +8146,7 @@
       "source": "discover",
       "tagline": "True crime takes the stage.",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "literally-with-rob-lowe",
@@ -8115,7 +8183,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-man-with-the-bag",
@@ -8135,7 +8203,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
       "synopsis": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "rating": 6.4,
-      "voteCount": 588,
+      "voteCount": 594,
       "genre": [
         "Family",
         "Comedy",
@@ -8201,7 +8269,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Naughty, meet nice.",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "world-war-ii-behind-enemy-lines",
@@ -8239,7 +8307,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "in-a-holidaze",
@@ -8255,11 +8323,11 @@
       "releaseDate": "2026-12-02",
       "ottDate": "2026-12-02",
       "isToday": false,
-      "poster": "https://image.tmdb.org/t/p/w500/txWXkDytyuwrfdqtODuTqziTOrC.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
       "synopsis": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
-      "rating": 6.1,
-      "voteCount": 193,
+      "rating": 6.0,
+      "voteCount": 203,
       "genre": [
         "Romance",
         "Comedy",
@@ -8324,7 +8392,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "It's the most wonderful time loop of the year.",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "doc",
@@ -8387,7 +8455,7 @@
       "tagline": "Can your memories be trusted?",
       "isNewSeason": true,
       "seasonNumber": 3,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "collect-praise",
@@ -8429,7 +8497,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "trinity",
@@ -8483,7 +8551,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-boy-who-stole-billions",
@@ -8521,7 +8589,7 @@
       "source": "discover",
       "tagline": "The rise and fall of Sam Bankman-Fried",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "shubh-shagun-shehnaaiyan",
@@ -8578,7 +8646,7 @@
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/344355-shubh-shagun-shehnaaiyan/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=HXuBInmr07U",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "melbourne-mates",
@@ -8644,7 +8712,7 @@
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/344186-melbourne-mates/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=pxu40-Yh7O4",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "salish-s-12-games-of-christmas",
@@ -8696,7 +8764,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "teen-titans-go",
@@ -8759,7 +8827,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 9,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "disney-adventure-charting-a-new-course",
@@ -8791,7 +8859,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-tupac-tapes-with-angie-martinez",
@@ -8833,7 +8901,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "enemy-of-the-smuggler",
@@ -8914,7 +8982,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "The seal stays. The container walks.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "drishyam-the-conclusion",
@@ -8999,7 +9067,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "hanuman-ansh",
@@ -9084,7 +9152,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Jinke kaam mein seva, jinke bhav mein bhakti, aur jinke hriday mein Sita Ram.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "tyson-fury",
@@ -9133,7 +9201,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "mickey-s-home-alone",
@@ -9152,8 +9220,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w780/pP46ZQ9o8ibKMmopr4cIBlIX9x9.jpg",
       "synopsis": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
-      "rating": 7.0,
-      "voteCount": 27,
+      "rating": 6.9,
+      "voteCount": 28,
       "genre": [
         "Animation",
         "Family",
@@ -9203,13 +9271,23 @@
           "name": "Jason Marsden",
           "character": "Freddie (voice)",
           "photo": "https://image.tmdb.org/t/p/w185/53aVh2ka0b4ZyR8dO8hBTQxQ9hc.jpg"
+        },
+        {
+          "name": "Keith Harrison Dworkin",
+          "character": "Santa / Caroler (voice)",
+          "photo": ""
+        },
+        {
+          "name": "Kate Higgins",
+          "character": "Caroler (voice)",
+          "photo": "https://image.tmdb.org/t/p/w185/kFAAyE63EWFiNdJEjwD534A7hQY.jpg"
         }
       ],
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "dasher",
@@ -9286,7 +9364,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "alan-carr-s-great-big-bucket-list",
@@ -9323,7 +9401,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "aadarsha-kutumbam-house-no-47",
@@ -9369,11 +9447,6 @@
           "photo": "https://image.tmdb.org/t/p/w185/nfgWrE7d3IJwCDhwzg895djIQbB.jpg"
         },
         {
-          "name": "Nivetha Pethuraj",
-          "character": "Malathi \"Maala\"",
-          "photo": "https://image.tmdb.org/t/p/w185/8OzmSIrwJ3zg7TGWtpKLLyawzt4.jpg"
-        },
-        {
           "name": "Yuvina Parthavi",
           "character": "Sampoorna",
           "photo": "https://image.tmdb.org/t/p/w185/1PeXMRvuBppI9NGokjQNiysaFme.jpg"
@@ -9399,6 +9472,11 @@
           "photo": "https://image.tmdb.org/t/p/w185/9aE6s9wqHgRcBY7wiUfkEZMgJNK.jpg"
         },
         {
+          "name": "Nivetha Pethuraj",
+          "character": "Malathi \"Maala\"",
+          "photo": "https://image.tmdb.org/t/p/w185/8OzmSIrwJ3zg7TGWtpKLLyawzt4.jpg"
+        },
+        {
           "name": "Udaybir Sandhu",
           "character": "Chandan Mahatho",
           "photo": "https://image.tmdb.org/t/p/w185/mDZd85MYFzo15tvYSpk6mQPSB5M.jpg"
@@ -9408,7 +9486,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "delivery-boy",
@@ -9484,7 +9562,7 @@
       "voteCount": 0,
       "watchLink": "https://www.themoviedb.org/movie/1728047-telivri-pay/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=0uh2TYjSicE",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "chitukurinji",
@@ -9540,7 +9618,7 @@
       "voteCount": 0,
       "watchLink": "https://www.themoviedb.org/movie/1853496-cittukkurinci/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "spider-man-brand-new-day",
@@ -9557,10 +9635,10 @@
       "ottDate": "2026-11-26",
       "isToday": false,
       "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
       "synopsis": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "rating": 8.4,
-      "voteCount": 7957,
+      "voteCount": 7981,
       "genre": [
         "Science Fiction",
         "Action",
@@ -9625,7 +9703,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "A brand new day starts now.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "bhedh-sach-ki-keemat",
@@ -9693,7 +9771,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "way-of-the-warrior-kid",
@@ -9776,7 +9854,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "It takes a hero to train one.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "garividi-lakshmi",
@@ -9860,7 +9938,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "nate-bargatze-good-for-nathan",
@@ -9898,7 +9976,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "A wandering mind is a funny thing",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-lord-of-the-rings-the-rings-of-power",
@@ -9918,7 +9996,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
       "synopsis": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
       "rating": 7.2,
-      "voteCount": 4269,
+      "voteCount": 4271,
       "genre": [
         "Action & Adventure",
         "Sci-Fi & Fantasy"
@@ -9972,7 +10050,7 @@
       "tagline": "Evil has had many names.",
       "isNewSeason": true,
       "seasonNumber": 3,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "blade-runner-2099",
@@ -9992,7 +10070,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
       "synopsis": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
       "rating": 6.6,
-      "voteCount": 232,
+      "voteCount": 233,
       "genre": [
         "Sci-Fi & Fantasy",
         "Drama"
@@ -10025,7 +10103,7 @@
       "source": "discover",
       "tagline": "Welcome to a future we no longer control.",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "rob-lowe-the-outsider",
@@ -10093,7 +10171,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-buffalo-miracle",
@@ -10171,7 +10249,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "A blizzard at its worst. Humanity at its best.",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "dig",
@@ -10228,7 +10306,7 @@
       "source": "discover",
       "tagline": "History is a dirty business.",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "notebook-90s-kadhal-flashback",
@@ -10286,7 +10364,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "oobah-scams-for-a-better-tomorrow",
@@ -10324,7 +10402,7 @@
       "source": "discover",
       "tagline": "Exposing the truth, one scam at a time.",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "steps",
@@ -10496,7 +10574,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "418",
@@ -10580,7 +10658,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "anbil-avan",
@@ -10654,7 +10732,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "plein",
@@ -10685,7 +10763,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "melania-the-series",
@@ -10728,7 +10806,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "chiram",
@@ -10793,7 +10871,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-pursuit-f1-academy",
@@ -10851,7 +10929,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "lo-chudail-chali-sasural",
@@ -10915,7 +10993,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "madden",
@@ -10935,7 +11013,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
       "synopsis": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis—from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game.",
       "rating": 6.4,
-      "voteCount": 126,
+      "voteCount": 129,
       "genre": [
         "Drama",
         "Comedy"
@@ -10999,7 +11077,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Football wouldn't be football without Madden.",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "cult",
@@ -11084,7 +11162,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-circle",
@@ -11121,7 +11199,7 @@
       "source": "discover",
       "tagline": "Everybody's playing someone.",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "darius-rucker-they-called-me-hootie",
@@ -11205,7 +11283,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "expedition-saving-our-seas",
@@ -11243,7 +11321,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "a-proud-family-wizmas",
@@ -11329,7 +11407,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "snoopy-presents-12-days-of-snoopy",
@@ -11349,7 +11427,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
       "synopsis": "Eager to get off Santa's naughty list, Snoopy goes all out to be the nicest beagle in town.",
       "rating": 7.9,
-      "voteCount": 52,
+      "voteCount": 53,
       "genre": [
         "Animation",
         "Family"
@@ -11413,7 +11491,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Even good dogs have naughty days.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "happy-journey",
@@ -11500,7 +11578,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Some Trips Change Plans... Some Changes Lives",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "being-heumann",
@@ -11520,7 +11598,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
       "synopsis": "Scrappy, defiant, and done being treated like a burden, Judy Heumann turns her outrage into a revolution. In 1977, she and more than 100 disability rights protestors send a very loud message: The system is broken—not us.",
       "rating": 6.8,
-      "voteCount": 59,
+      "voteCount": 62,
       "genre": [
         "Drama",
         "History"
@@ -11584,7 +11662,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Based on a true revolution.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "daayra",
@@ -11668,7 +11746,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "ranabaali",
@@ -11753,7 +11831,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "The legend of the cursed land",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "russell-brand-open-secret",
@@ -11837,7 +11915,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "bandra",
@@ -11922,7 +12000,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "prem-keetanu",
@@ -11981,7 +12059,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "madhurame-jeevitham",
@@ -12065,7 +12143,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "jailer-2",
@@ -12150,7 +12228,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "12-12-12",
@@ -12170,7 +12248,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
       "synopsis": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
       "rating": 6.3,
-      "voteCount": 82,
+      "voteCount": 83,
       "genre": [
         "Action & Adventure",
         "Crime",
@@ -12224,7 +12302,7 @@
       "source": "discover",
       "tagline": "Get in. Get out. Get away.",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "playdate",
@@ -12308,7 +12386,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Playtime just got real.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "parivarik-manuranjan",
@@ -12387,7 +12465,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-secret-lives-of-mormon-wives-orange-county",
@@ -12464,7 +12542,7 @@
       "source": "discover",
       "tagline": "Come for the sun. Stay for the shade.",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-killing-of-the-golden-rooster",
@@ -12493,7 +12571,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "saayavanam",
@@ -12562,7 +12640,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "clashing-through-the-snow",
@@ -12579,10 +12657,10 @@
       "ottDate": "2026-11-11",
       "isToday": false,
       "poster": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/ouvyKKbxVOQZLKDufQH5nF8ajh1.jpg",
       "synopsis": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
       "rating": 6.1,
-      "voteCount": 224,
+      "voteCount": 226,
       "genre": [
         "Romance",
         "Comedy"
@@ -12646,7 +12724,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "It's beginning to look a lot like chaos.",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "get-huge-looksmaxxing-to-death",
@@ -12677,7 +12755,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "wolves-up-close-with-bertie-gregory",
@@ -12725,7 +12803,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "last-man-in-tower",
@@ -12808,7 +12886,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Resilience never retires.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "meesaya-murukku-2",
@@ -12893,7 +12971,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "nooru-kodi-vaanavil",
@@ -12962,7 +13040,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "7-star-boys",
@@ -12994,7 +13072,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "awkwafina-the-unlikely-cook",
@@ -13031,7 +13109,7 @@
       "source": "discover",
       "tagline": "Awkwafina sets off on a culinary road trip to revive her family's restaurant.",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "ottam-thullal",
@@ -13116,7 +13194,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "icu",
@@ -13185,7 +13263,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "baa-baa-black-sheep",
@@ -13265,7 +13343,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "all-pass",
@@ -13344,7 +13422,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "frequency-of-fear",
@@ -13428,7 +13506,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "when-a-witness-recants",
@@ -13487,7 +13565,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "A reckoning 36 years in the making",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "dilwali-diwali",
@@ -13545,7 +13623,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "terrell-t-o",
@@ -13583,7 +13661,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "bhai-tera-star-hai",
@@ -13666,7 +13744,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-mongoose",
@@ -13686,7 +13764,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/bySCyjQXNPgsnLTlgJpSMnRazPD.jpg",
       "synopsis": "A falsely accused war hero with nothing to lose leads police on an epic televised cross-country car chase, helped by members of his former Special Forces Army battalion and closely monitored by a fascinated public rooting for his safe getaway.",
       "rating": 6.6,
-      "voteCount": 355,
+      "voteCount": 358,
       "genre": [
         "Action",
         "Thriller"
@@ -13750,7 +13828,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-greatest",
@@ -13832,7 +13910,7 @@
       "source": "discover",
       "tagline": "Before Ali, he was Clay",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "a-story-of-derry",
@@ -13852,7 +13930,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/z26LxXDMmAIzKr06FPDudCJyvsM.jpg",
       "synopsis": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit.",
       "rating": 6.6,
-      "voteCount": 180,
+      "voteCount": 182,
       "genre": [
         "Horror",
         "Drama",
@@ -13917,7 +13995,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "obsession",
@@ -13937,7 +14015,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
       "synopsis": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
       "rating": 8.1,
-      "voteCount": 7177,
+      "voteCount": 7193,
       "genre": [
         "Horror",
         "Thriller"
@@ -14001,7 +14079,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Be careful who you wish for…",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "meethe-mein-kya-hai",
@@ -14086,7 +14164,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "mirzapur-the-movie",
@@ -14171,7 +14249,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Witness the epic untold story.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "don-t-trouble-the-trouble",
@@ -14256,7 +14334,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "avaraachan-sons",
@@ -14340,7 +14418,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "amazon-music-live-doja-cat",
@@ -14378,7 +14456,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "It's a crime to be gorgeous",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "immortal",
@@ -14459,7 +14537,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "sigma",
@@ -14544,7 +14622,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "si-yugandhar",
@@ -14567,7 +14645,6 @@
       "voteCount": 1,
       "genre": [
         "Action",
-        "Crime",
         "Thriller"
       ],
       "runtime": "151 min",
@@ -14597,7 +14674,7 @@
         {
           "name": "Pavan Tej Konidela",
           "character": "",
-          "photo": ""
+          "photo": "https://image.tmdb.org/t/p/w185/94cczQ9OOFyOXbLSXNMlOJxxSkB.jpg"
         },
         {
           "name": "Siva Krishna",
@@ -14618,13 +14695,18 @@
           "name": "Jayalalita",
           "character": "",
           "photo": "https://image.tmdb.org/t/p/w185/qvw64GoEDOYMvxEwourE6lT94SL.jpg"
+        },
+        {
+          "name": "Yandamuri Veerendranath",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/fHLDT8TmnKZgdqfY2PGlAU1OXNW.jpg"
         }
       ],
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "comrade-kalyan",
@@ -14694,7 +14776,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-dark-heaven",
@@ -14770,7 +14852,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "rudravanam-ps",
@@ -14848,7 +14930,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "baththa",
@@ -14932,7 +15014,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "nocturne",
@@ -14952,7 +15034,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
       "synopsis": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
       "rating": 7.5,
-      "voteCount": 143,
+      "voteCount": 148,
       "genre": [
         "Crime",
         "Drama",
@@ -15011,7 +15093,7 @@
       "source": "discover",
       "tagline": "Outthink the killer. Outrun the lies.",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "thella-kaagitham",
@@ -15069,7 +15151,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "ali-g-who-iz-i",
@@ -15088,8 +15170,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/uTyVxPeWX8Ai30IQoyDDQONNcq.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w780/h7gas4rrcaSitLgF2ODry3Wz9KZ.jpg",
       "synopsis": "After twenty years spent \"chillin', tokin' and bonin'\", Ali G is shocked to discover that his long-term girlfriend, Julie, is 8 months pregnant. Faced with an extra mouth to feed, he gets off his batty and heads to America to reclaim his former glory… but soon encounters adversaries who will ultimately threaten his and his child's very existence.",
-      "rating": 5.5,
-      "voteCount": 264,
+      "rating": 5.4,
+      "voteCount": 266,
       "genre": [
         "Comedy"
       ],
@@ -15152,7 +15234,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Livin XXX large.",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "verity",
@@ -15163,8 +15245,7 @@
       "originalLanguage": "English",
       "platform": "Prime Video",
       "platforms": [
-        "Prime Video",
-        "Apple TV+"
+        "Prime Video"
       ],
       "releaseDate": "2026-09-30",
       "ottDate": "2026-10-27",
@@ -15173,7 +15254,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
       "synopsis": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
       "rating": 6.9,
-      "voteCount": 995,
+      "voteCount": 1003,
       "genre": [
         "Mystery",
         "Thriller"
@@ -15237,7 +15318,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "There is no light where we're going.",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "kordell-stewart-slash-burn",
@@ -15300,7 +15381,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "The star. The rumor. The story.",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "tamil-idol",
@@ -15362,7 +15443,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "yaga",
@@ -15382,7 +15463,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg",
       "synopsis": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic.",
       "rating": 6.6,
-      "voteCount": 64,
+      "voteCount": 65,
       "genre": [
         "Drama",
         "Sci-Fi & Fantasy",
@@ -15416,7 +15497,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "super-scam-me",
@@ -15459,7 +15540,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "To find a predator, I become the prey_",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "tenzing",
@@ -15479,7 +15560,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg",
       "synopsis": "A determined man embarks on a high-stakes quest—and defies seemingly impossible odds—to fulfill his dream of being the first to reach the summit of Mount Everest.",
       "rating": 8.1,
-      "voteCount": 378,
+      "voteCount": 380,
       "genre": [
         "Drama",
         "History",
@@ -15544,7 +15625,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "The ascent that made history.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "masterplan",
@@ -15564,7 +15645,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/fAlQZsCOCvxOj0PmFmt4i8IWR2u.jpg",
       "synopsis": "When a legendary thief sets his sights on the Mona Lisa, he recruits two young strangers to help him before revealing they are long-lost siblings… and oh yes, by the way, he is their father. Thrown into a chaotic reunion they never asked for, this new family must learn to work together — and try not to kill each other — if they want any chance at pulling off the heist of the century.",
       "rating": 6.6,
-      "voteCount": 301,
+      "voteCount": 303,
       "genre": [
         "Action",
         "Thriller"
@@ -15628,7 +15709,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "kate-berlant-parmesan",
@@ -15666,7 +15747,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "jeet-ki-zid",
@@ -15715,7 +15796,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "clown-panic",
@@ -15753,7 +15834,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "portrait-of-many-faces",
@@ -15785,7 +15866,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "The IIT Madras BS Degree Story",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "matchbox-the-movie",
@@ -15805,7 +15886,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
       "synopsis": "When a group of former childhood friends reconnect, their reunion takes a wild turn as they stumble upon a dangerous international plot—and must save the world.",
       "rating": 7.4,
-      "voteCount": 748,
+      "voteCount": 749,
       "genre": [
         "Action",
         "Comedy",
@@ -15870,7 +15951,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Save the world, bring your friends.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "the-last-first-winter-k2",
@@ -15890,7 +15971,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/bZDG7ypci7shzYp7jCOW4d1UC8w.jpg",
       "synopsis": "A historic race to become the first to summit K2 in winter unravels into tragedy, exposing how ambition, ego, and the pursuit of glory can be as dangerous as the mountain itself.",
       "rating": 6.2,
-      "voteCount": 32,
+      "voteCount": 33,
       "genre": [
         "Documentary"
       ],
@@ -15953,7 +16034,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "Reach the summit or lose everything.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
       "id": "pooja-meri-jaan",
@@ -16038,7 +16119,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2026-12-29T14:52:44.946601+05:30"
+      "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     }
   ]
 }
