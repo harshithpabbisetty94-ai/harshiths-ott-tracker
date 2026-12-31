@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T07:01:01.731186+05:30",
+  "lastUpdated": "2026-12-31T10:57:25.646918+05:30",
   "todayDate": "2026-12-31",
   "platformLogos": {
     "Netflix": "https://image.tmdb.org/t/p/w300/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
@@ -3465,6 +3465,7 @@
       "platform": "Netflix",
       "platforms": [
         "Netflix",
+        "JioHotstar",
         "Tata Play"
       ],
       "releaseDate": "2013-08-12",
@@ -3934,8 +3935,9 @@
       "title": "Rangbaaz",
       "type": "Web Series",
       "originalLanguage": "Hindi",
-      "platform": "VI movies and tv",
+      "platform": "ZEE5",
       "platforms": [
+        "ZEE5",
         "VI movies and tv"
       ],
       "releaseDate": "2018-12-22",
@@ -4819,7 +4821,8 @@
       "originalLanguage": "English",
       "platform": "JioHotstar",
       "platforms": [
-        "JioHotstar"
+        "JioHotstar",
+        "Apple TV+"
       ],
       "releaseDate": "2026-12-15",
       "ottDate": "2026-12-15",
@@ -5215,6 +5218,76 @@
       "lastVerified": "2026-12-30T18:58:54.648592+05:30"
     },
     {
+      "id": "the-amazing-digital-circus-sideshow",
+      "tmdbId": 345849,
+      "mediaType": "tv",
+      "title": "The Amazing Digital Circus: Sideshow",
+      "type": "Web Series",
+      "originalLanguage": "English",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix"
+      ],
+      "releaseDate": "2026-12-12",
+      "ottDate": "2026-12-12",
+      "isToday": false,
+      "poster": "https://image.tmdb.org/t/p/w500/6UYPbRCqNiQZzZyL1kL9CKLEPUC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/pPaLp0qK0B4MYyulergBR0lDtJ.jpg",
+      "synopsis": "Follows the gang's adventures and pastimes before, between and maybe even after the events of the main show.",
+      "rating": 8.5,
+      "voteCount": 4,
+      "genre": [
+        "Comedy",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Animation"
+      ],
+      "runtime": "1 Season",
+      "trailerUrl": "",
+      "watchLink": "https://www.themoviedb.org/tv/345849-the-amazing-digital-circus-sideshow/watch?locale=IN",
+      "cast": [
+        {
+          "name": "Lizzie Freeman",
+          "character": "Pomni",
+          "photo": "https://image.tmdb.org/t/p/w185/h6R9y6VegUkTqJVGIkBXjMHYuGB.jpg"
+        },
+        {
+          "name": "Alex Rochon",
+          "character": "Caine",
+          "photo": "https://image.tmdb.org/t/p/w185/1yRNVElkBZl19fYSAAtrqxmwnIU.jpg"
+        },
+        {
+          "name": "Michael Kovach",
+          "character": "Jax",
+          "photo": "https://image.tmdb.org/t/p/w185/zUTjC1AiLgNAuHtl8yhiwqdpqAo.jpg"
+        },
+        {
+          "name": "Amanda Hufford",
+          "character": "Ragatha",
+          "photo": "https://image.tmdb.org/t/p/w185/4c89ydeGf8b58DN0KBvaRFsqrEO.jpg"
+        },
+        {
+          "name": "Marissa Lenti",
+          "character": "Gangle",
+          "photo": "https://image.tmdb.org/t/p/w185/wAeWZ0nCxImIlFj547RwOOEus1B.jpg"
+        },
+        {
+          "name": "Sean Chiplock",
+          "character": "Kinger",
+          "photo": "https://image.tmdb.org/t/p/w185/8P5OURG4GSdvzt17EqO2W9L8rbz.jpg"
+        },
+        {
+          "name": "Ashley Nichols",
+          "character": "Zooble",
+          "photo": "https://image.tmdb.org/t/p/w185/g0ar2UUsoh7K8bKGnJGGGGDPZze.jpg"
+        }
+      ],
+      "source": "discover",
+      "tagline": "An incredible, amazing, revolutionary non-pollutionary entertainment wonder!",
+      "isNewSeason": false,
+      "lastVerified": "2026-12-31T10:57:25.646918+05:30"
+    },
+    {
       "id": "prahaar-the-untold-story-of-ujjwal-nikam",
       "tmdbId": 1081010,
       "mediaType": "movie",
@@ -5297,76 +5370,6 @@
       "tagline": "No gun, no bullets, only evidence and the truth!",
       "ottDateSource": "digital_in",
       "lastVerified": "2026-12-30T18:58:54.648592+05:30"
-    },
-    {
-      "id": "the-amazing-digital-circus-sideshow",
-      "tmdbId": 345849,
-      "mediaType": "tv",
-      "title": "The Amazing Digital Circus: Sideshow",
-      "type": "Web Series",
-      "originalLanguage": "English",
-      "platform": "Netflix",
-      "platforms": [
-        "Netflix"
-      ],
-      "releaseDate": "2026-12-11",
-      "ottDate": "2026-12-11",
-      "isToday": false,
-      "poster": "https://image.tmdb.org/t/p/w500/6UYPbRCqNiQZzZyL1kL9CKLEPUC.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/pPaLp0qK0B4MYyulergBR0lDtJ.jpg",
-      "synopsis": "Follows the gang's adventures and pastimes before, between and maybe even after the events of the main show.",
-      "rating": 8.3,
-      "voteCount": 3,
-      "genre": [
-        "Comedy",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy",
-        "Animation"
-      ],
-      "runtime": "1 Season",
-      "trailerUrl": "",
-      "watchLink": "https://www.themoviedb.org/tv/345849-the-amazing-digital-circus-sideshow/watch?locale=IN",
-      "cast": [
-        {
-          "name": "Lizzie Freeman",
-          "character": "Pomni",
-          "photo": "https://image.tmdb.org/t/p/w185/h6R9y6VegUkTqJVGIkBXjMHYuGB.jpg"
-        },
-        {
-          "name": "Alex Rochon",
-          "character": "Caine",
-          "photo": "https://image.tmdb.org/t/p/w185/1yRNVElkBZl19fYSAAtrqxmwnIU.jpg"
-        },
-        {
-          "name": "Michael Kovach",
-          "character": "Jax",
-          "photo": "https://image.tmdb.org/t/p/w185/zUTjC1AiLgNAuHtl8yhiwqdpqAo.jpg"
-        },
-        {
-          "name": "Amanda Hufford",
-          "character": "Ragatha",
-          "photo": "https://image.tmdb.org/t/p/w185/4c89ydeGf8b58DN0KBvaRFsqrEO.jpg"
-        },
-        {
-          "name": "Marissa Lenti",
-          "character": "Gangle",
-          "photo": "https://image.tmdb.org/t/p/w185/wAeWZ0nCxImIlFj547RwOOEus1B.jpg"
-        },
-        {
-          "name": "Sean Chiplock",
-          "character": "Kinger",
-          "photo": "https://image.tmdb.org/t/p/w185/8P5OURG4GSdvzt17EqO2W9L8rbz.jpg"
-        },
-        {
-          "name": "Ashley Nichols",
-          "character": "Zooble",
-          "photo": "https://image.tmdb.org/t/p/w185/g0ar2UUsoh7K8bKGnJGGGGDPZze.jpg"
-        }
-      ],
-      "source": "discover",
-      "tagline": "An incredible, amazing, revolutionary non-pollutionary entertainment wonder!",
-      "isNewSeason": false,
-      "lastVerified": "2026-12-30T07:06:08.121684+05:30"
     },
     {
       "id": "summer-holidays",
@@ -10520,7 +10523,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
       "synopsis": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
       "rating": 7.5,
-      "voteCount": 282,
+      "voteCount": 284,
       "genre": [
         "Animation",
         "Family",
@@ -10587,7 +10590,7 @@
       "firstSeenOnOtt": "2026-12-29",
       "tagline": "At midnight, we ride.",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-30T10:57:00.014060+05:30"
+      "lastVerified": "2026-12-31T10:57:25.646918+05:30"
     },
     {
       "id": "haiku",
