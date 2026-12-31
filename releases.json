@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T14:46:29.025507+05:30",
+  "lastUpdated": "2026-12-31T18:58:52.246707+05:30",
   "todayDate": "2026-12-31",
   "platformLogos": {
     "Netflix": "https://image.tmdb.org/t/p/w300/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
@@ -3465,6 +3465,7 @@
       "platform": "Netflix",
       "platforms": [
         "Netflix",
+        "JioHotstar",
         "Tata Play"
       ],
       "releaseDate": "2013-08-12",
@@ -3934,8 +3935,9 @@
       "title": "Rangbaaz",
       "type": "Web Series",
       "originalLanguage": "Hindi",
-      "platform": "VI movies and tv",
+      "platform": "ZEE5",
       "platforms": [
+        "ZEE5",
         "VI movies and tv"
       ],
       "releaseDate": "2018-12-22",
