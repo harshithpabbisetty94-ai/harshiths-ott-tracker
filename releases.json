@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T07:11:51.470680+05:30",
+  "lastUpdated": "2027-01-01T10:57:48.945926+05:30",
   "todayDate": "2027-01-01",
   "platformLogos": {
     "Netflix": "https://image.tmdb.org/t/p/w300/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
@@ -3534,6 +3534,7 @@
       "platform": "Netflix",
       "platforms": [
         "Netflix",
+        "JioHotstar",
         "Tata Play"
       ],
       "releaseDate": "2013-08-12",
@@ -4003,8 +4004,9 @@
       "title": "Rangbaaz",
       "type": "Web Series",
       "originalLanguage": "Hindi",
-      "platform": "VI movies and tv",
+      "platform": "ZEE5",
       "platforms": [
+        "ZEE5",
         "VI movies and tv"
       ],
       "releaseDate": "2018-12-22",
@@ -4888,7 +4890,8 @@
       "originalLanguage": "English",
       "platform": "JioHotstar",
       "platforms": [
-        "JioHotstar"
+        "JioHotstar",
+        "Apple TV+"
       ],
       "releaseDate": "2026-12-15",
       "ottDate": "2026-12-15",
@@ -5351,7 +5354,7 @@
       "source": "discover",
       "tagline": "An incredible, amazing, revolutionary non-pollutionary entertainment wonder!",
       "isNewSeason": false,
-      "lastVerified": "2026-12-31T10:57:25.646918+05:30"
+      "lastVerified": "2027-01-01T10:57:48.945926+05:30"
     },
     {
       "id": "prahaar-the-untold-story-of-ujjwal-nikam",
@@ -10589,7 +10592,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
       "synopsis": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
       "rating": 7.5,
-      "voteCount": 284,
+      "voteCount": 285,
       "genre": [
         "Animation",
         "Family",
@@ -10656,7 +10659,7 @@
       "firstSeenOnOtt": "2026-12-29",
       "tagline": "At midnight, we ride.",
       "ottDateSource": "digital_global",
-      "lastVerified": "2026-12-31T10:57:25.646918+05:30"
+      "lastVerified": "2027-01-01T10:57:48.945926+05:30"
     },
     {
       "id": "haiku",
