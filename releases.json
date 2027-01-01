@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T14:48:18.248408+05:30",
+  "lastUpdated": "2027-01-01T18:58:16.173965+05:30",
   "todayDate": "2027-01-01",
   "platformLogos": {
     "Netflix": "https://image.tmdb.org/t/p/w300/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
@@ -93,6 +93,91 @@
       "isNewSeason": true,
       "seasonNumber": 18,
       "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+    },
+    {
+      "id": "hello-kadhal",
+      "tmdbId": 1596658,
+      "mediaType": "movie",
+      "title": "Hello Kadhal",
+      "type": "Movie",
+      "originalLanguage": "Tamil",
+      "platform": "ZEE5",
+      "platforms": [
+        "ZEE5"
+      ],
+      "releaseDate": "2026-12-04",
+      "ottDate": "2026-12-30",
+      "isToday": false,
+      "poster": "https://image.tmdb.org/t/p/w500/jxUi4nDuWq8qz49B3D1rxU9AvRm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/3opTYdoOqjJeofV2JIqPtpH2Dr0.jpg",
+      "synopsis": "Three strangers Jayanthan, Veena, and Shruthi cross paths in unexpected ways, setting  off a heartwarming journey filled with laughter, emotions, and surprising connections. As their  lives intertwine, they discover the beauty of human relationships and the power of  understanding, leading to a fresh perspective on life, love, and the bonds that bring people  together.",
+      "rating": 7.5,
+      "voteCount": 2,
+      "genre": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "runtime": "128 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=w_xelqOAdRk",
+      "watchLink": "https://www.themoviedb.org/movie/1596658-hlo-katl/watch?locale=IN",
+      "cast": [
+        {
+          "name": "Arya",
+          "character": "Jayanthan 'Jai' Ramalingam",
+          "photo": "https://image.tmdb.org/t/p/w185/tX9cHKPa52Iz8M3dvUFW9uqbqUK.jpg"
+        },
+        {
+          "name": "Nikhila Vimal",
+          "character": "Veena",
+          "photo": "https://image.tmdb.org/t/p/w185/9Y5DAApG8LozGUKw00fnFwtZYtE.jpg"
+        },
+        {
+          "name": "Vaishnavi Chaitanya",
+          "character": "Shruthi",
+          "photo": "https://image.tmdb.org/t/p/w185/gXN6lkoUHL0sUVJx1Se3lciyJLs.jpg"
+        },
+        {
+          "name": "Murali Sharma",
+          "character": "Ponni Arasu",
+          "photo": "https://image.tmdb.org/t/p/w185/8m4L7L9lK4Z2YK4Jg97pMbA0Le5.jpg"
+        },
+        {
+          "name": "Jayaprakash",
+          "character": "Ramalingam",
+          "photo": "https://image.tmdb.org/t/p/w185/eyYfMqy7NsED7SYrAzaso9ZjLT5.jpg"
+        },
+        {
+          "name": "Karunakaran",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/3unnOmeQ0r4GhAY1EDbZaCdt1N.jpg"
+        },
+        {
+          "name": "Kaali Venkat",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/5TPRkYe5sQ2vx8UG4K2U4vm2UIm.jpg"
+        },
+        {
+          "name": "Aravind S K",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Karate Karthi",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Priya Krishnan",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/mEejRshGzYw0NAGJLi0c7kb93wu.jpg"
+        }
+      ],
+      "source": "discover",
+      "firstSeenOnOtt": "2027-01-01",
+      "tagline": "",
+      "ottDateSource": "digital_in",
+      "lastVerified": "2027-01-01T18:58:16.173965+05:30"
     },
     {
       "id": "mayfair-witches",
@@ -3534,6 +3619,7 @@
       "platform": "Netflix",
       "platforms": [
         "Netflix",
+        "JioHotstar",
         "Tata Play"
       ],
       "releaseDate": "2013-08-12",
@@ -4003,8 +4089,9 @@
       "title": "Rangbaaz",
       "type": "Web Series",
       "originalLanguage": "Hindi",
-      "platform": "VI movies and tv",
+      "platform": "ZEE5",
       "platforms": [
+        "ZEE5",
         "VI movies and tv"
       ],
       "releaseDate": "2018-12-22",
