@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T18:58:16.173965+05:30",
+  "lastUpdated": "2027-01-01T22:38:26.207489+05:30",
   "todayDate": "2027-01-01",
   "platformLogos": {
     "Netflix": "https://image.tmdb.org/t/p/w300/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
@@ -56,6 +56,162 @@
   },
   "releases": [
     {
+      "id": "pulavar",
+      "tmdbId": 1766110,
+      "mediaType": "movie",
+      "title": "Pulavar",
+      "type": "Movie",
+      "originalLanguage": "Tamil",
+      "platform": "Prime Video",
+      "platforms": [
+        "Prime Video"
+      ],
+      "releaseDate": "2026-10-30",
+      "ottDate": "2027-01-01",
+      "isToday": true,
+      "poster": "https://image.tmdb.org/t/p/w500/edJ2kfUOLjzR7XscgyLtIRoUSpP.jpg",
+      "backdrop": "",
+      "synopsis": "A unique retired police officer uses storytelling and his understanding of the human mind to uncover the truth behind crimes committed by criminals who refuse to confess, even after facing beatings and threats.",
+      "rating": null,
+      "voteCount": 0,
+      "genre": [
+        "Mystery",
+        "Drama"
+      ],
+      "runtime": "119 min",
+      "trailerUrl": "",
+      "watchLink": "https://www.themoviedb.org/movie/1766110-pulvr/watch?locale=IN",
+      "cast": [
+        {
+          "name": "Bharathiraja",
+          "character": "Pulavar",
+          "photo": "https://image.tmdb.org/t/p/w185/wc7mKLI2b9mIAbh7OclVokARO9w.jpg"
+        },
+        {
+          "name": "Raichal Rabecca Philip",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/gLnsgnEMLcTwk4JJoVg9a2fDhd5.jpg"
+        },
+        {
+          "name": "Hello Kandasamy",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/1JeffEERsUezQZK8zh13VhVqzQF.jpg"
+        },
+        {
+          "name": "Ravichandran",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Vetrivel Raja",
+          "character": "",
+          "photo": "https://image.tmdb.org/t/p/w185/3L3KtD080vHIe55KRqrHSAfX2Mu.jpg"
+        },
+        {
+          "name": "Poobalam Senthil",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "K Chaplin Sundar",
+          "character": "",
+          "photo": ""
+        },
+        {
+          "name": "Jintha",
+          "character": "",
+          "photo": ""
+        }
+      ],
+      "source": "discover",
+      "firstSeenOnOtt": "2027-01-01",
+      "tagline": "",
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
+    },
+    {
+      "id": "one-last-shot",
+      "tmdbId": 1607127,
+      "mediaType": "movie",
+      "title": "One Last Shot",
+      "type": "Movie",
+      "originalLanguage": "English",
+      "platform": "Netflix",
+      "platforms": [
+        "Netflix"
+      ],
+      "releaseDate": "2026-09-22",
+      "ottDate": "2026-12-31",
+      "isToday": false,
+      "poster": "https://image.tmdb.org/t/p/w500/wL1RU5mdM3P0wwXLPdVAqwhdJpm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/gEDxMlhuZL8ue54o4NFZvPS2dp9.jpg",
+      "synopsis": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
+      "rating": 7.2,
+      "voteCount": 192,
+      "genre": [
+        "Action",
+        "Thriller"
+      ],
+      "runtime": "98 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=8PAy3i9uU0A",
+      "watchLink": "https://www.themoviedb.org/movie/1607127-one-last-shot/watch?locale=IN",
+      "cast": [
+        {
+          "name": "Scott Adkins",
+          "character": "Jake Harris",
+          "photo": "https://image.tmdb.org/t/p/w185/9NRr2a1riIn5CWn5McZLJlk4vxR.jpg"
+        },
+        {
+          "name": "Steven Cree",
+          "character": "Elliot Carter",
+          "photo": "https://image.tmdb.org/t/p/w185/4c8QYcPqKQpWj2q72Z3yZd2GAcX.jpg"
+        },
+        {
+          "name": "Hannah Ware",
+          "character": "Elena Torres",
+          "photo": "https://image.tmdb.org/t/p/w185/vQqZkQsGZnikCk0QfJFW7OBuQ07.jpg"
+        },
+        {
+          "name": "Dolph Lundgren",
+          "character": "Admiral Mulholland",
+          "photo": "https://image.tmdb.org/t/p/w185/fB1tOws6Gav0xE8LYlELEb82hJt.jpg"
+        },
+        {
+          "name": "Kane Kosugi",
+          "character": "Lee",
+          "photo": "https://image.tmdb.org/t/p/w185/wqMaPmNgrtqwZDktG0WFeKcqzJx.jpg"
+        },
+        {
+          "name": "Neil Linpow",
+          "character": "Long",
+          "photo": "https://image.tmdb.org/t/p/w185/1be5xAB1L4gCdo6cd01pYfSZMc0.jpg"
+        },
+        {
+          "name": "Ray Fearon",
+          "character": "Robinson",
+          "photo": "https://image.tmdb.org/t/p/w185/ou2cqhqdhfQoKVEBpIh0P3sKZti.jpg"
+        },
+        {
+          "name": "Tom Dunne",
+          "character": "Greene",
+          "photo": "https://image.tmdb.org/t/p/w185/uxjZmYJ231RwfZsFQI2cksvz2jJ.jpg"
+        },
+        {
+          "name": "Michel Curiel",
+          "character": "Perez",
+          "photo": "https://image.tmdb.org/t/p/w185/ml4NqwB24Vr0PpRXiKjelUAWab5.jpg"
+        },
+        {
+          "name": "Tom Leigh",
+          "character": "Jericho",
+          "photo": "https://image.tmdb.org/t/p/w185/rOtMWCRPtwbq4UPJZwWZTT2hYdr.jpg"
+        }
+      ],
+      "source": "discover",
+      "tagline": "One last traitor. One last mission. One last fight.",
+      "ottDateSource": "digital_in",
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
+    },
+    {
       "id": "kaun-banega-crorepati",
       "tmdbId": 911,
       "mediaType": "tv",
@@ -92,7 +248,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 18,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "hello-kadhal",
@@ -261,7 +417,7 @@
       "tagline": "Payback is a witch.",
       "isNewSeason": true,
       "seasonNumber": 3,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "beast-games",
@@ -334,7 +490,7 @@
       "tagline": "1,000 players. 5 million dollars. 1 winner.",
       "isNewSeason": true,
       "seasonNumber": 3,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "only-murders-in-the-building",
@@ -355,7 +511,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
       "synopsis": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
       "rating": 8.4,
-      "voteCount": 2420,
+      "voteCount": 2421,
       "genre": [
         "Comedy",
         "Mystery",
@@ -385,7 +541,7 @@
       "tagline": "The building always wins.",
       "isNewSeason": true,
       "seasonNumber": 6,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "stick",
@@ -449,7 +605,7 @@
       "tagline": "Take another swing.",
       "isNewSeason": true,
       "seasonNumber": 2,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "bad-monkey",
@@ -518,7 +674,92 @@
       "tagline": "Everyone's favorite food inspector is back.",
       "isNewSeason": true,
       "seasonNumber": 2,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
+    },
+    {
+      "id": "blockhead",
+      "tmdbId": 1497128,
+      "mediaType": "movie",
+      "title": "Blockhead",
+      "type": "Movie",
+      "originalLanguage": "English",
+      "platform": "Prime Video",
+      "platforms": [
+        "Prime Video"
+      ],
+      "releaseDate": "2026-11-05",
+      "ottDate": "2026-12-29",
+      "isToday": false,
+      "poster": "https://image.tmdb.org/t/p/w500/8iLtITwcKNrZ3CiVqw2A0JZIYdF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/nYTHqhdigndte9hISXOP9RlQgIz.jpg",
+      "synopsis": "A failing and desperate novelist finds his muse in a drunk, psychotic decorator who sends his life into chaos and murder - but, just possibly, genius.",
+      "rating": 6.7,
+      "voteCount": 3,
+      "genre": [
+        "Thriller",
+        "Drama",
+        "Horror"
+      ],
+      "runtime": "82 min",
+      "trailerUrl": "https://www.youtube.com/watch?v=1HCYaBTDfZg",
+      "watchLink": "https://www.themoviedb.org/movie/1497128-blockhead/watch?locale=IN",
+      "cast": [
+        {
+          "name": "Kellie Shirley",
+          "character": "Kelly",
+          "photo": "https://image.tmdb.org/t/p/w185/r3i99XGV8lSnxXNr3LlZXwFH5XE.jpg"
+        },
+        {
+          "name": "Joe Sims",
+          "character": "Mikey",
+          "photo": "https://image.tmdb.org/t/p/w185/zvDyl2gpypQvuvfYS7pl2qiR12k.jpg"
+        },
+        {
+          "name": "Simon Meacock",
+          "character": "Stranger",
+          "photo": "https://image.tmdb.org/t/p/w185/pD4BLgsHtIcIvcIOEK4xce0xRpw.jpg"
+        },
+        {
+          "name": "Solomon Israel",
+          "character": "Dax",
+          "photo": "https://image.tmdb.org/t/p/w185/AguKsw93sZ45Ky16Dn9hP0kiJCe.jpg"
+        },
+        {
+          "name": "Charlotte Pyke",
+          "character": "Melissa Varney",
+          "photo": "https://image.tmdb.org/t/p/w185/wHZEBJhOf6NFX9Mcgp3PIOgnq3q.jpg"
+        },
+        {
+          "name": "Richard Glover",
+          "character": "David Sykes",
+          "photo": "https://image.tmdb.org/t/p/w185/iaGTaqXVZcc1JVvUOjfflL8vvvh.jpg"
+        },
+        {
+          "name": "Hussina Raja",
+          "character": "Daisy",
+          "photo": "https://image.tmdb.org/t/p/w185/wjWQ7GIgNXt9lxP874iaD226vVr.jpg"
+        },
+        {
+          "name": "Danny Horn",
+          "character": "Will Mercer",
+          "photo": "https://image.tmdb.org/t/p/w185/csRcd92icxAfl7eOg4BmFXrRawj.jpg"
+        },
+        {
+          "name": "Laura Evelyn",
+          "character": "Majorie",
+          "photo": "https://image.tmdb.org/t/p/w185/pOAhLsr4ZFSjxsiADRFBTtruO0z.jpg"
+        },
+        {
+          "name": "Michele Moran",
+          "character": "Maggie",
+          "photo": "https://image.tmdb.org/t/p/w185/5UCiTOttwrHLWhP8fPlWehj9OMM.jpg"
+        }
+      ],
+      "source": "discover",
+      "firstSeenOnOtt": "2027-01-01",
+      "tagline": "Unleash your creative side.",
+      "ottDateSource": "digital_global",
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "wwe-nxt",
@@ -552,7 +793,7 @@
       "tagline": "WWE NXT features the next generation of Superstars battling to make an impact.",
       "isNewSeason": true,
       "seasonNumber": 20,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "nbc100-the-live-celebration",
@@ -634,7 +875,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "raw",
@@ -666,7 +907,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 34,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "titans",
@@ -750,7 +991,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "christmas-with-snoop",
@@ -832,7 +1073,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "singgaramm",
@@ -899,7 +1140,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "only-me",
@@ -948,7 +1189,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "maya-lady",
@@ -1006,7 +1247,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "drones",
@@ -1082,7 +1323,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "dexter-resurrection",
@@ -1167,7 +1408,7 @@
       "tagline": "Back and sharper than ever.",
       "isNewSeason": true,
       "seasonNumber": 2,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "the-simpsons",
@@ -1232,7 +1473,7 @@
       "tagline": "Just a product of society that's lost its good manners.",
       "isNewSeason": true,
       "seasonNumber": 38,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "universal-basic-guys",
@@ -1287,7 +1528,7 @@
       "tagline": "No job. No prob.",
       "isNewSeason": true,
       "seasonNumber": 3,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "the-trust",
@@ -1328,7 +1569,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "https://www.themoviedb.org/movie/1843733-the-trust/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=xVjpzd-fsJU",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "animal-oddballs",
@@ -1364,7 +1605,7 @@
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/343816-animal-oddballs/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=AiCSR-BFpL4",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "aakasamlo-oka-tara",
@@ -1446,7 +1687,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1322273-akasm-lo-ok-tar/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=qeKB7vEpcM8",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "harry-potter",
@@ -1524,11 +1765,11 @@
       ],
       "ottDate": "2026-12-25",
       "rating": 7.9,
-      "voteCount": 416,
+      "voteCount": 422,
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/224377-harry-potter/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "bachelor-party-d-eux",
@@ -1612,7 +1853,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "wwe-friday-night-smackdown",
@@ -1644,7 +1885,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 28,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "fatherland",
@@ -1727,7 +1968,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "vrushakarma",
@@ -1810,7 +2051,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1395627-vrskrm/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "mission-cross-2",
@@ -1891,7 +2132,7 @@
       "voteCount": 26,
       "watchLink": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=aDrr_NnPoAY",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "cosmic-samson",
@@ -1975,7 +2216,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1179380-kosmik-samsn/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "nfl-netflix-gameday-christmas-packers-vs-bears",
@@ -2003,7 +2244,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "",
       "trailerUrl": "",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "nfl-netflix-gameday-christmas-bills-vs-broncos",
@@ -2042,7 +2283,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "",
       "trailerUrl": "",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "adhure-hum-adhure-tum",
@@ -2124,7 +2365,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1395907-adhure-hm-adhure-tum/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=M2wxzsMf7Fw",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "hail-mary",
@@ -2209,7 +2450,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "emily-in-paris",
@@ -2273,7 +2514,7 @@
       "tagline": "The best journeys take unexpected turns.",
       "isNewSeason": true,
       "seasonNumber": 6,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "nakhrewaalii",
@@ -2355,7 +2596,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "haiwaan",
@@ -2437,7 +2678,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1475799-haivan/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=Bm5S7ZKk6K8",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "signal-at-11-30",
@@ -2499,7 +2740,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1634545-signal-at-11-30/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "gabriel-iglesias-lone-star-fluffy",
@@ -2535,7 +2776,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "https://www.themoviedb.org/movie/1837248-gabriel-iglesias-lone-star-fluffy/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "doosra",
@@ -2597,7 +2838,7 @@
       "source": "discover",
       "tagline": "India's other freedom struggle!",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "the-further-mis-adventures-of-cliff-booth",
@@ -2617,7 +2858,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
       "synopsis": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "rating": 7.3,
-      "voteCount": 574,
+      "voteCount": 586,
       "genre": [
         "Comedy",
         "Crime"
@@ -2680,7 +2921,7 @@
       "source": "discover",
       "tagline": "Penniless, pitiless... principled.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "pehla-pyaar-doosri-baar",
@@ -2748,7 +2989,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "live-at-the-apollo",
@@ -2787,7 +3028,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 21,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "g-o-a-t",
@@ -2856,7 +3097,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "untold-one-giant-upset",
@@ -2937,7 +3178,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "https://www.themoviedb.org/movie/1827575-untold-one-giant-upset/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=z2GG7kWp5P8",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "the-gilded-age",
@@ -3020,7 +3261,7 @@
       "tagline": "What's your family worth?",
       "isNewSeason": true,
       "seasonNumber": 4,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "saturday-night-live",
@@ -3104,7 +3345,7 @@
       "tagline": "Live from New York, it's Saturday Night!",
       "isNewSeason": true,
       "seasonNumber": 52,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "tulsa-king",
@@ -3124,7 +3365,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
       "synopsis": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
       "rating": 8.3,
-      "voteCount": 3052,
+      "voteCount": 3054,
       "genre": [
         "Crime",
         "Drama",
@@ -3189,7 +3430,7 @@
       "tagline": "Storms break. Kings don't.",
       "isNewSeason": true,
       "seasonNumber": 4,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "frisco-king",
@@ -3200,7 +3441,7 @@
       "platform": "JioHotstar",
       "releaseDate": "2026-12-18",
       "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/6XqgGafxytktuDAdVBmDpJxzEnT.jpg",
       "synopsis": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
       "runtime": "1 Season",
       "cast": [
@@ -3243,11 +3484,11 @@
       ],
       "ottDate": "2026-12-18",
       "rating": 8.3,
-      "voteCount": 36,
+      "voteCount": 37,
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/296244-frisco-king/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=s3EPaBCzwXM",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "sathyavan-savithiri",
@@ -3330,7 +3571,7 @@
       "source": "discover",
       "tagline": "Love on trial. Truth in the crosshairs.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "gary-gulman-grandiloquent",
@@ -3366,7 +3607,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "https://www.themoviedb.org/movie/1859842-gary-gulman-grandiloquent/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=5ylCn3z4Gy4",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "ray-gunn",
@@ -3386,7 +3627,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
       "synopsis": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "rating": 7.8,
-      "voteCount": 582,
+      "voteCount": 587,
       "genre": [
         "Animation",
         "Science Fiction",
@@ -3451,7 +3692,7 @@
       "source": "discover",
       "tagline": "Everyone's a suspect.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "o-m-operation-mole",
@@ -3535,7 +3776,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "living-the-dream",
@@ -3607,7 +3848,7 @@
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/305520-living-the-dream/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=kufMgxRyA9k",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "paw-patrol",
@@ -3619,7 +3860,6 @@
       "platform": "Netflix",
       "platforms": [
         "Netflix",
-        "JioHotstar",
         "Tata Play"
       ],
       "releaseDate": "2013-08-12",
@@ -3642,7 +3882,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 14,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "good-mythical-morning",
@@ -3685,7 +3925,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 31,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "boston-blue",
@@ -3754,7 +3994,7 @@
       "tagline": "Boston just got a little bit bluer.",
       "isNewSeason": true,
       "seasonNumber": 2,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "love-scam-aur-dhokha-the-sukesh-chandrashekhar-story",
@@ -3795,7 +4035,7 @@
       "voteCount": 2,
       "watchLink": "https://www.themoviedb.org/movie/1852796-love-scam-aur-dhokha-the-sukesh-chandrashekhar-story/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "udta-teer",
@@ -3878,7 +4118,7 @@
       "source": "discover",
       "tagline": "Deshbhakti yaad hai, par desh nahi.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "when-the-world-stands-still",
@@ -3961,7 +4201,7 @@
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "raising-the-cannons",
@@ -4017,7 +4257,7 @@
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/342511-raising-the-cannons/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=WR-wo2hHMig",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "tu-hai-meri-kiran",
@@ -4080,7 +4320,7 @@
       "source": "discover",
       "tagline": "She found a connection. He found an obsession.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "rangbaaz",
@@ -4089,9 +4329,8 @@
       "title": "Rangbaaz",
       "type": "Web Series",
       "originalLanguage": "Hindi",
-      "platform": "ZEE5",
+      "platform": "VI movies and tv",
       "platforms": [
-        "ZEE5",
         "VI movies and tv"
       ],
       "releaseDate": "2018-12-22",
@@ -4150,7 +4389,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 4,
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "crime-302",
@@ -4208,7 +4447,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "courage",
@@ -4290,7 +4529,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "chiranjeevi-s-megaverse",
@@ -4326,7 +4565,7 @@
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/340391-chiranjeevi-s-megaverse/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2027-01-01T14:48:18.248408+05:30"
+      "lastVerified": "2027-01-01T22:38:26.207489+05:30"
     },
     {
       "id": "ene-repeat",
