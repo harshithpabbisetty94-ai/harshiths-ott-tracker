@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T07:01:38.326430+05:30",
+  "lastUpdated": "2027-01-02T10:46:16.971329+05:30",
   "todayDate": "2027-01-02",
   "platformLogos": {
     "Netflix": "https://image.tmdb.org/t/p/w300/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
@@ -5162,8 +5162,8 @@
       "poster": "https://image.tmdb.org/t/p/w500/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w780/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
       "synopsis": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
-      "rating": 6.7,
-      "voteCount": 18,
+      "rating": 6.8,
+      "voteCount": 20,
       "genre": [
         "Drama"
       ],
@@ -5225,7 +5225,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2027-01-01T07:11:51.470680+05:30"
+      "lastVerified": "2027-01-02T10:46:16.971329+05:30"
     },
     {
       "id": "sunshine-girls",
@@ -5310,7 +5310,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2027-01-01T07:11:51.470680+05:30"
+      "lastVerified": "2027-01-02T10:46:16.971329+05:30"
     },
     {
       "id": "harry-potter-and-the-philosopher-s-stone-yule-log",
@@ -5321,8 +5321,7 @@
       "originalLanguage": "English",
       "platform": "JioHotstar",
       "platforms": [
-        "JioHotstar",
-        "Apple TV+"
+        "JioHotstar"
       ],
       "releaseDate": "2026-12-15",
       "ottDate": "2026-12-15",
@@ -5332,7 +5331,9 @@
       "synopsis": "Warm up by the Gryffindor fireplace, with sound designed to make you feel like you are there.",
       "rating": null,
       "voteCount": 0,
-      "genre": [],
+      "genre": [
+        "Fantasy"
+      ],
       "runtime": "61 min",
       "trailerUrl": "",
       "watchLink": "https://www.themoviedb.org/movie/1883281-harry-potter-and-the-philosopher-s-stone-yule-log/watch?locale=IN",
@@ -5340,7 +5341,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2027-01-01T07:11:51.470680+05:30"
+      "lastVerified": "2027-01-02T10:46:16.971329+05:30"
     },
     {
       "id": "dark-chocolate",
@@ -5373,7 +5374,7 @@
         {
           "name": "Vishwadev Rachakonda",
           "character": "Yagna",
-          "photo": "https://image.tmdb.org/t/p/w185/j3QiTTWz02NWl93Qlp6wSVbPTIS.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/1mfZvMqTZGnYKpJbCTXYl0l5dU8.jpg"
         },
         {
           "name": "Bindu Madhavi",
@@ -5394,7 +5395,7 @@
       "source": "discover",
       "tagline": "“What if Upendra and A24 made a film…”",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-01T07:11:51.470680+05:30"
+      "lastVerified": "2027-01-02T10:46:16.971329+05:30"
     },
     {
       "id": "cia",
@@ -5414,7 +5415,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
       "synopsis": "When by-the-book FBI Special Agent Bill Goodman is loaned out to a clandestine CIA/FBI task force, he finds himself teamed up with secretive and roguish CIA case officer Colin Glass. Together they work covert operations in New York, uncovering international plots, terrorist cells, and geopolitical secrets.",
       "rating": 8.3,
-      "voteCount": 146,
+      "voteCount": 147,
       "genre": [
         "Crime",
         "Drama"
@@ -5448,7 +5449,7 @@
       "tagline": "Two agents. One mission. Two methods.",
       "isNewSeason": true,
       "seasonNumber": 2,
-      "lastVerified": "2027-01-01T07:11:51.470680+05:30"
+      "lastVerified": "2027-01-02T10:46:16.971329+05:30"
     },
     {
       "id": "fbi",
@@ -5468,7 +5469,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
       "synopsis": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe.",
       "rating": 7.9,
-      "voteCount": 988,
+      "voteCount": 989,
       "genre": [
         "Crime",
         "Action & Adventure",
@@ -5513,7 +5514,7 @@
       "tagline": "Fidelity, Bravery, Integrity.",
       "isNewSeason": true,
       "seasonNumber": 9,
-      "lastVerified": "2027-01-01T07:11:51.470680+05:30"
+      "lastVerified": "2027-01-02T10:46:16.971329+05:30"
     },
     {
       "id": "sesame-street",
@@ -5592,7 +5593,7 @@
       "tagline": "Kindness is in the air.",
       "isNewSeason": true,
       "seasonNumber": 56,
-      "lastVerified": "2027-01-01T07:11:51.470680+05:30"
+      "lastVerified": "2027-01-02T10:46:16.971329+05:30"
     },
     {
       "id": "madam-police",
@@ -5655,7 +5656,7 @@
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/339001-metm-polis/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2027-01-01T07:11:51.470680+05:30"
+      "lastVerified": "2027-01-02T10:46:16.971329+05:30"
     },
     {
       "id": "spinners",
@@ -6048,8 +6049,9 @@
       "title": "Crime Beat",
       "type": "Web Series",
       "originalLanguage": "English",
-      "platform": "VI movies and tv",
+      "platform": "ZEE5",
       "platforms": [
+        "ZEE5",
         "VI movies and tv"
       ],
       "releaseDate": "2020-03-07",
@@ -6427,7 +6429,7 @@
       "title": "Rayavalasa",
       "type": "Movie",
       "originalLanguage": "Telugu",
-      "platform": "VI movies and tv",
+      "platform": "ZEE5",
       "releaseDate": "2026-12-11",
       "poster": "https://image.tmdb.org/t/p/w500/pj2zb8GeIhX73O2r0Yl7bawenW0.jpg",
       "backdrop": "",
@@ -6481,6 +6483,7 @@
       "isToday": false,
       "mediaType": "movie",
       "platforms": [
+        "ZEE5",
         "VI movies and tv"
       ],
       "ottDate": "2026-12-11",
@@ -14280,7 +14283,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/eZLRj50bZPwP0EEW0X1GPD9CwXR.jpg",
       "synopsis": "Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right.",
       "rating": 5.2,
-      "voteCount": 17,
+      "voteCount": 20,
       "genre": [
         "Comedy",
         "Romance"
@@ -14343,7 +14346,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_global",
-      "lastVerified": "2027-01-01T07:11:51.470680+05:30"
+      "lastVerified": "2027-01-02T10:46:16.971329+05:30"
     },
     {
       "id": "bhai-tera-star-hai",
