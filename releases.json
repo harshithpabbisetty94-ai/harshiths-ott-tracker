@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T10:46:16.971329+05:30",
+  "lastUpdated": "2027-01-02T14:41:13.957007+05:30",
   "todayDate": "2027-01-02",
   "platformLogos": {
     "Netflix": "https://image.tmdb.org/t/p/w300/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
@@ -95,7 +95,7 @@
       "source": "discover",
       "tagline": "",
       "isNewSeason": false,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "wwe-friday-night-smackdown",
@@ -127,7 +127,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 29,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "kaun-banega-crorepati",
@@ -166,7 +166,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 18,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "pulavar",
@@ -239,7 +239,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2027-01-01",
       "tagline": "",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "alias-rukmini",
@@ -302,7 +302,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "one-last-shot",
@@ -322,7 +322,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/gEDxMlhuZL8ue54o4NFZvPS2dp9.jpg",
       "synopsis": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
       "rating": 7.2,
-      "voteCount": 195,
+      "voteCount": 198,
       "genre": [
         "Action",
         "Thriller"
@@ -385,7 +385,7 @@
       "source": "discover",
       "tagline": "One last traitor. One last mission. One last fight.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "hello-kadhal",
@@ -470,7 +470,7 @@
       "firstSeenOnOtt": "2027-01-01",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "mayfair-witches",
@@ -490,7 +490,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/cSnZH29GQlkpv1KyhSAjHvRlEbk.jpg",
       "synopsis": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
       "rating": 7.3,
-      "voteCount": 385,
+      "voteCount": 387,
       "genre": [
         "Drama",
         "Sci-Fi & Fantasy"
@@ -554,7 +554,7 @@
       "tagline": "Payback is a witch.",
       "isNewSeason": true,
       "seasonNumber": 3,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "beast-games",
@@ -627,7 +627,7 @@
       "tagline": "1,000 players. 5 million dollars. 1 winner.",
       "isNewSeason": true,
       "seasonNumber": 3,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "only-murders-in-the-building",
@@ -648,7 +648,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
       "synopsis": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
       "rating": 8.4,
-      "voteCount": 2423,
+      "voteCount": 2427,
       "genre": [
         "Comedy",
         "Mystery",
@@ -678,7 +678,7 @@
       "tagline": "The building always wins.",
       "isNewSeason": true,
       "seasonNumber": 6,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "stick",
@@ -742,7 +742,7 @@
       "tagline": "Take another swing.",
       "isNewSeason": true,
       "seasonNumber": 2,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "bad-monkey",
@@ -762,7 +762,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
       "synopsis": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
       "rating": 7.2,
-      "voteCount": 264,
+      "voteCount": 265,
       "genre": [
         "Comedy",
         "Crime"
@@ -811,7 +811,7 @@
       "tagline": "Everyone's favorite food inspector is back.",
       "isNewSeason": true,
       "seasonNumber": 2,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "blockhead",
@@ -896,7 +896,7 @@
       "firstSeenOnOtt": "2027-01-01",
       "tagline": "Unleash your creative side.",
       "ottDateSource": "digital_global",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "wwe-nxt",
@@ -930,7 +930,7 @@
       "tagline": "WWE NXT features the next generation of Superstars battling to make an impact.",
       "isNewSeason": true,
       "seasonNumber": 20,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "nbc100-the-live-celebration",
@@ -1012,7 +1012,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "raw",
@@ -1044,7 +1044,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 34,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "titans",
@@ -1128,7 +1128,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "christmas-with-snoop",
@@ -1210,7 +1210,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "singgaramm",
@@ -1277,7 +1277,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "only-me",
@@ -1326,7 +1326,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "maya-lady",
@@ -1384,7 +1384,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "drones",
@@ -1460,7 +1460,7 @@
       "source": "discover",
       "firstSeenOnOtt": "2026-12-28",
       "tagline": "",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "dexter-resurrection",
@@ -1480,7 +1480,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "synopsis": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "rating": 8.6,
-      "voteCount": 871,
+      "voteCount": 872,
       "genre": [
         "Crime",
         "Drama",
@@ -1493,59 +1493,59 @@
         {
           "name": "Michael C. Hall",
           "character": "Dexter Morgan",
-          "photo": "https://image.tmdb.org/t/p/w185/7VLHqXS3Vg67rFWN5NThFYvlaau.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/tGP1vQpNTTfFlEoBQgXmqstYX2h.jpg"
         },
         {
           "name": "Uma Thurman",
           "character": "Charley Brown",
-          "photo": "https://image.tmdb.org/t/p/w185/sBgAZWi3o4FsnaTvnTNtK6jpQcF.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/LSeKewKnVBzODSQD6APN4LQ52B.jpg"
         },
         {
           "name": "Jack Alcott",
           "character": "Harrison Morgan",
-          "photo": "https://image.tmdb.org/t/p/w185/65KEuv3LIBEaeIkqhyps6heZ9aa.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/j0q2SmSCVSEDNHIF4sDQgucrN8K.jpg"
         },
         {
           "name": "Dan Stevens",
           "character": "The Five Borough Killer",
-          "photo": "https://image.tmdb.org/t/p/w185/fFsgginZKH527o38ZfdDxuzx7Ew.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/lgMFOsHtRsUeN3Bx8EdVMrUb82A.jpg"
         },
         {
           "name": "Bokeem Woodbine",
           "character": "Captain Mixon",
-          "photo": "https://image.tmdb.org/t/p/w185/pnPyA5pJn94zUzuLWTNkGBNZxza.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/hWffUYOD91RT7LfvREyqsM5838T.jpg"
         },
         {
           "name": "Ntare Guma Mbaho Mwine",
           "character": "Blessing Kamara",
-          "photo": "https://image.tmdb.org/t/p/w185/g6MtMN9OOZrQ0GVoFeQ4VGIq097.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/fsXMONNGDoT4Hnj0uP7wDMoJIYW.jpg"
         },
         {
           "name": "Kadia Saraf",
           "character": "Claudette Wallace",
-          "photo": "https://image.tmdb.org/t/p/w185/lHaOGTMcq4SQeaHxC2BSeAwony9.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/cR5kHYvOQIHLJYY1OTAC2JYpKlf.jpg"
         },
         {
           "name": "Dominic Fumusa",
           "character": "Melvin Oliva",
-          "photo": "https://image.tmdb.org/t/p/w185/1wgHvqNM0LisAhkInYDD9JIGPJ0.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/n45JInpcWszcrALYjHBFStTn9pJ.jpg"
         },
         {
           "name": "Desmond Harrington",
           "character": "Joseph Quinn",
-          "photo": "https://image.tmdb.org/t/p/w185/toJbvangSsh9MQHFU9MxQi3S6h6.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/2XNyZkS8yRuO47loV7DoEN3cT33.jpg"
         },
         {
           "name": "Nona Parker Johnson",
           "character": "Fiona Mixon",
-          "photo": "https://image.tmdb.org/t/p/w185/7tQR2iawI4QBz8rdx4lJsuFmN2b.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/w7EDx2W8i7ASrmsp6R1lUS6FWHt.jpg"
         }
       ],
       "source": "discover",
       "tagline": "Back and sharper than ever.",
       "isNewSeason": true,
       "seasonNumber": 2,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "the-simpsons",
@@ -1566,7 +1566,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
       "synopsis": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
       "rating": 8.0,
-      "voteCount": 11302,
+      "voteCount": 11306,
       "genre": [
         "Animation",
         "Comedy"
@@ -1610,7 +1610,7 @@
       "tagline": "Just a product of society that's lost its good manners.",
       "isNewSeason": true,
       "seasonNumber": 38,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "universal-basic-guys",
@@ -1665,7 +1665,7 @@
       "tagline": "No job. No prob.",
       "isNewSeason": true,
       "seasonNumber": 3,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "the-trust",
@@ -1706,7 +1706,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "https://www.themoviedb.org/movie/1843733-the-trust/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=xVjpzd-fsJU",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "animal-oddballs",
@@ -1742,7 +1742,7 @@
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/343816-animal-oddballs/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=AiCSR-BFpL4",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "aakasamlo-oka-tara",
@@ -1820,11 +1820,11 @@
       "ottDate": "2026-12-25",
       "tagline": "",
       "rating": 8.2,
-      "voteCount": 19,
+      "voteCount": 20,
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1322273-akasm-lo-ok-tar/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=qeKB7vEpcM8",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "harry-potter",
@@ -1901,12 +1901,12 @@
         "JioHotstar"
       ],
       "ottDate": "2026-12-25",
-      "rating": 7.9,
-      "voteCount": 431,
+      "rating": 7.8,
+      "voteCount": 437,
       "isNewSeason": false,
       "watchLink": "https://www.themoviedb.org/tv/224377-harry-potter/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "bachelor-party-d-eux",
@@ -1990,7 +1990,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "fatherland",
@@ -2073,7 +2073,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "vrushakarma",
@@ -2156,7 +2156,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1395627-vrskrm/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "mission-cross-2",
@@ -2234,10 +2234,10 @@
       ],
       "ottDate": "2026-12-25",
       "rating": 6.9,
-      "voteCount": 26,
+      "voteCount": 27,
       "watchLink": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=aDrr_NnPoAY",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "cosmic-samson",
@@ -2321,7 +2321,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1179380-kosmik-samsn/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "nfl-netflix-gameday-christmas-packers-vs-bears",
@@ -2349,7 +2349,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "",
       "trailerUrl": "",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "nfl-netflix-gameday-christmas-bills-vs-broncos",
@@ -2388,7 +2388,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "",
       "trailerUrl": "",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "adhure-hum-adhure-tum",
@@ -2470,7 +2470,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1395907-adhure-hm-adhure-tum/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=M2wxzsMf7Fw",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "hail-mary",
@@ -2555,7 +2555,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "emily-in-paris",
@@ -2619,7 +2619,7 @@
       "tagline": "The best journeys take unexpected turns.",
       "isNewSeason": true,
       "seasonNumber": 6,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "nakhrewaalii",
@@ -2701,7 +2701,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "haiwaan",
@@ -2783,7 +2783,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1475799-haivan/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=Bm5S7ZKk6K8",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "signal-at-11-30",
@@ -2845,7 +2845,7 @@
       "ottDateSource": "digital_in",
       "watchLink": "https://www.themoviedb.org/movie/1634545-signal-at-11-30/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "gabriel-iglesias-lone-star-fluffy",
@@ -2881,7 +2881,7 @@
       "ottDateSource": "digital_global",
       "watchLink": "https://www.themoviedb.org/movie/1837248-gabriel-iglesias-lone-star-fluffy/watch?locale=IN",
       "trailerUrl": "",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "doosra",
@@ -2943,7 +2943,7 @@
       "source": "discover",
       "tagline": "India's other freedom struggle!",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "the-further-mis-adventures-of-cliff-booth",
@@ -2963,7 +2963,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
       "synopsis": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
       "rating": 7.2,
-      "voteCount": 601,
+      "voteCount": 612,
       "genre": [
         "Comedy",
         "Crime"
@@ -3026,7 +3026,7 @@
       "source": "discover",
       "tagline": "Penniless, pitiless... principled.",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "pehla-pyaar-doosri-baar",
@@ -3094,7 +3094,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "live-at-the-apollo",
@@ -3133,7 +3133,7 @@
       "tagline": "",
       "isNewSeason": true,
       "seasonNumber": 21,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "g-o-a-t",
@@ -3202,7 +3202,7 @@
       "source": "discover",
       "tagline": "",
       "ottDateSource": "digital_in",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "untold-one-giant-upset",
@@ -3278,12 +3278,12 @@
       ],
       "ottDate": "2026-12-21",
       "tagline": "",
-      "rating": 6.6,
-      "voteCount": 4,
+      "rating": 6.5,
+      "voteCount": 5,
       "ottDateSource": "digital_global",
       "watchLink": "https://www.themoviedb.org/movie/1827575-untold-one-giant-upset/watch?locale=IN",
       "trailerUrl": "https://www.youtube.com/watch?v=z2GG7kWp5P8",
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "the-gilded-age",
@@ -3303,7 +3303,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/afUVsProh46h31w2EvL7qyHXrqj.jpg",
       "synopsis": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
       "rating": 7.7,
-      "voteCount": 323,
+      "voteCount": 324,
       "genre": [
         "Drama"
       ],
@@ -3366,7 +3366,7 @@
       "tagline": "What's your family worth?",
       "isNewSeason": true,
       "seasonNumber": 4,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "saturday-night-live",
@@ -3450,7 +3450,7 @@
       "tagline": "Live from New York, it's Saturday Night!",
       "isNewSeason": true,
       "seasonNumber": 52,
-      "lastVerified": "2027-01-02T07:01:38.326430+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "tulsa-king",
@@ -5784,9 +5784,9 @@
         }
       ],
       "source": "discover",
-      "tagline": "An incredible, amazing, revolutionary non-pollutionary entertainment wonder!",
+      "tagline": "The Digital Circus gang is back!!",
       "isNewSeason": false,
-      "lastVerified": "2027-01-01T10:57:48.945926+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "prahaar-the-untold-story-of-ujjwal-nikam",
@@ -11024,7 +11024,7 @@
       "backdrop": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
       "synopsis": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
       "rating": 7.5,
-      "voteCount": 285,
+      "voteCount": 290,
       "genre": [
         "Animation",
         "Family",
@@ -11059,7 +11059,7 @@
         {
           "name": "Daniel Radcliffe",
           "character": "The Prince (voice)",
-          "photo": "https://image.tmdb.org/t/p/w185/uUFfo8RANo7tuckB6AZAnESne55.jpg"
+          "photo": "https://image.tmdb.org/t/p/w185/iPg0J9UzAlPj1fLEJNllpW9IhGe.jpg"
         },
         {
           "name": "Young Mazino",
@@ -11091,7 +11091,7 @@
       "firstSeenOnOtt": "2026-12-29",
       "tagline": "At midnight, we ride.",
       "ottDateSource": "digital_global",
-      "lastVerified": "2027-01-01T10:57:48.945926+05:30"
+      "lastVerified": "2027-01-02T14:41:13.957007+05:30"
     },
     {
       "id": "haiku",
